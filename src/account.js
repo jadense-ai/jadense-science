@@ -253,7 +253,7 @@ export class Account {
         throw new AccessError('当前账号无法使用所选绘图模型，请重新选择。', 403, detail.code)
       }
       if (detail?.code === 'MEMBER_PLAN_REQUIRED') {
-        throw new AccessError('会员 CDN 需要有效的付费计划。你可以选择 GitHub 下载。', 403, detail.code)
+        throw new AccessError('当前账号暂时无法使用此镜像，可选择 GitHub 下载。', 403, detail.code)
       }
       if (detail?.code === 'insufficient_scope') {
         throw new AccessError('该操作需要额外授权，请在「连接攻玉」点击「重新连接」，并在浏览器确认。', 403, detail.code)
@@ -263,6 +263,9 @@ export class Account {
     if (!response.ok) {
       let code = 'SERVICE_ERROR'
       try { const detail = await response.clone().json(); if (typeof detail?.code === 'string') code = detail.code } catch {}
+      if (response.status === 429 && code === 'CDN_DAILY_LIMIT') {
+        throw new AccessError('今日高速下载额度已用完，可以改用 GitHub 下载。北京时间次日重置。', 429, code)
+      }
       if (code === 'IMAGE_ALREADY_SUBMITTED' || code === 'IMAGE_RESULT_UNCONFIRMED') {
         throw Object.assign(new Error(code === 'IMAGE_ALREADY_SUBMITTED' ? '这次绘图请求已受理，请勿重复提交。' : '本次绘图结果未能确认，请检查原请求记录。'), { status: response.status, code })
       }

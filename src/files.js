@@ -186,10 +186,10 @@ export async function installSkill({ root, source = 'github', descriptor, confir
     const bytes = await archiveBytes(
       await request(descriptor.url, { redirect: 'error', credentials: 'omit', signal: downloadSignal }),
     )
-    // 会员包为当前版本的独立 ZIP，必须在解压及替换本地技能前核对权威收据。
+    // 镜像包为当前版本的独立 ZIP，必须在解压及替换本地技能前核对权威收据。
     if (source === 'cdn' && (descriptor.layout !== 'skill-root' || descriptor.sizeBytes !== bytes.length ||
       createHash('sha256').update(bytes).digest('hex') !== descriptor.sha256)) {
-      throw new Error('会员技能包校验失败，请重新获取该版本。')
+      throw new Error('高速镜像包校验失败，请重新获取该版本。')
     }
     let total = 0
     const files = unzipSync(bytes, {

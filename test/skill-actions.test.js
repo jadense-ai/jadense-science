@@ -46,20 +46,20 @@ test('buildSkillInstallPrompt 覆盖 CDN / GitHub 与项目 / 全局四种组合
   assert.match(ghGlobal, /到DSH 全局。$/)
 })
 
-test('buildSkillMenuOptions 始终保留双途径，CDN 标明订阅可用，GitHub 不带冗余副标，无镜像时置灰说明', () => {
+test('buildSkillMenuOptions 始终保留双途径，CDN 标明登录可用，每日 10 次，GitHub 不带冗余副标，无镜像时置灰说明', () => {
   assert.equal(INSTALL_TARGETS.length, 2)
   const mirrored = { id: 'a', sources: ['github', 'cdn'] }
   const githubOnly = { id: 'b', sources: ['github'] }
 
   const dlReady = buildSkillMenuOptions(mirrored, 'download')
   assert.deepEqual(dlReady.map((item) => ({ id: item.id, title: item.title, badge: item.badge, disabled: item.disabled })), [
-    { id: 'cdn', title: 'CDN 下载', badge: '订阅可用', disabled: false },
+    { id: 'cdn', title: 'CDN 下载', badge: '登录可用，每日 10 次', disabled: false },
     { id: 'github', title: 'GitHub 下载', badge: '', disabled: false },
   ])
 
   const cpReady = buildSkillMenuOptions(mirrored, 'copy')
   assert.deepEqual(cpReady.map((item) => ({ id: item.id, title: item.title, badge: item.badge, disabled: item.disabled })), [
-    { id: 'cdn', title: '复制 CDN 下载指令', badge: '订阅可用', disabled: false },
+    { id: 'cdn', title: '复制 CDN 下载指令', badge: '登录可用，每日 10 次', disabled: false },
     { id: 'github', title: '复制 GitHub 下载指令', badge: '', disabled: false },
   ])
 

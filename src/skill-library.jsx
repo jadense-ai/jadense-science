@@ -76,7 +76,7 @@ function SourceBadges({ cdnReady }) {
   return (
     <span className="jds-source-badges" aria-label={cdnReady ? '支持 CDN 与 GitHub 下载' : '支持 GitHub 下载'}>
       {cdnReady && (
-        <span className="jds-source-icon is-jade" title="支持 CDN 下载（攻玉学术付费会员可用）">
+        <span className="jds-source-icon is-jade" title="登录可用，每个北京时间自然日 10 次，与网站共用">
           <CdnIcon />
         </span>
       )}

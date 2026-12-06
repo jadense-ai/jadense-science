@@ -27,7 +27,7 @@ export const SKILL_TIPS = [
   {
     id: 'cdn-vs-github',
     title: 'CDN 与 GitHub 下载怎么选？',
-    body: '所有开源技能均支持免费的 GitHub 下载；右上角带玉绿云端闪电图标的技能已生成国内镜像，攻玉学术付费会员（GO / PLUS / PRO / MAX）可选 CDN 下载高速直连并自动校验文件完整性。',
+    body: '所有开源技能均支持免费的 GitHub 下载；右上角带玉绿云端闪电图标的技能已生成国内镜像，登录用户可选高速 CDN 下载并自动校验文件完整性。每个账号按北京时间自然日可签发 10 次，网站与 DSH 共用额度。',
   },
   {
     id: 'how-to-invoke',
@@ -160,7 +160,7 @@ export const HELP_PLUGIN_CAPABILITIES = [
   {
     id: 'skill-library',
     title: '科研技能库（直接下载 & 让 AI 帮忙下载）',
-    body: '支持按科研分类筛选与关键词搜索。既可在卡片点「直接下载」安装到当前项目或 DSH 全局，也可复制指令或在对话中让 AI 调用 jadense_search_skills 与 jadense_install_skill 检索安装；个人订阅用户可使用 CDN 高速镜像。',
+    body: '支持按科研分类筛选与关键词搜索。既可在卡片点「直接下载」安装到当前项目或 DSH 全局，也可复制指令或在对话中让 AI 调用 jadense_search_skills 与 jadense_install_skill 检索安装；登录后可使用 CDN 高速镜像，网站与 DSH 每天共用 10 次。',
     example: SKILL_TIP_EXAMPLE,
     exampleButtonLabel: '复制找技能示例',
     action: { label: '浏览开源技能', target: { tab: '技能库', library: '开源项目' } },
@@ -193,7 +193,7 @@ export const HELP_FAQS = [
   {
     id: 'without-login',
     question: '不登录攻玉账号能使用插件吗？',
-    answer: '可以。未登录时仍可使用本地结构化文献库与学术阅读器、浏览技能库并通过 GitHub 下载开源科研技能，以及使用 queryScholar 访问免密钥公开学术源。登录账号后可解锁攻玉模型调用、订阅 CDN 加速下载、个人云盘、论文收藏原文下载、实验资源与每日签到积分。',
+    answer: '可以。未登录时仍可使用本地结构化文献库与学术阅读器、浏览技能库并通过 GitHub 下载开源科研技能，以及使用 queryScholar 访问免密钥公开学术源。登录账号后可解锁攻玉模型调用、每日 10 次 CDN 加速下载、个人云盘、论文收藏原文下载、实验资源与每日签到积分。',
   },
   {
     id: 'slash-menu-refresh',

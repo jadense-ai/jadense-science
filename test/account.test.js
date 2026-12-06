@@ -69,6 +69,8 @@ test('新版功能由服务端决定准入，403 与 402 不会清除已有账�
   await client.run('status')
   responses.set('/new-feature', Response.json({code:'insufficient_scope'}, {status:403}))
   await assert.rejects(client.authorizedFetch('/new-feature'), {status:403,code:'insufficient_scope',message:/重新连接/})
+  responses.set('/new-feature', Response.json({code:'CDN_DAILY_LIMIT'}, {status:429}))
+  await assert.rejects(client.authorizedFetch('/new-feature'), {status:429,code:'CDN_DAILY_LIMIT',message:/GitHub/})
   responses.set('/new-feature', Response.json({}, {status:402}))
   await assert.rejects(client.authorizedFetch('/new-feature'), {status:402,code:'POINTS_INSUFFICIENT'})
   assert.equal((await client.run('status')).user, '读者')

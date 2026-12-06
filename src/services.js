@@ -1088,7 +1088,7 @@ export function registerTools(ctx, services) {
     ],
     [
       'jadense_install_skill',
-      '用户要求安装时，若消息已给出 versionId 可直接调用，否则先用检索结果的 latestVersionId；默认从 GitHub 安装到当前项目。用户指定会员 CDN 时传入 source="cdn"，指定全局安装时传入 target="global"。同名替换由宿主确认。',
+      '用户要求安装时，若消息已给出 versionId 可直接调用，否则先用检索结果的 latestVersionId；默认从 GitHub 安装到当前项目。用户指定高速 CDN 时传入 source="cdn"，指定全局安装时传入 target="global"。同名替换由宿主确认。',
       { versionId: s, target: { type: 'string', enum: ['project', 'global'] }, source: { type: 'string', enum: ['github', 'cdn'] } },
       ['versionId'],
       'install',

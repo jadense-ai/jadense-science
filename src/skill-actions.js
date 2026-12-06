@@ -34,7 +34,7 @@ export function buildSkillMenuOptions(row, mode = 'download') {
     {
       id: 'cdn',
       title: isCopy ? '复制 CDN 下载指令' : 'CDN 下载',
-      badge: cdnReady ? '订阅可用' : '暂未生成 CDN 镜像',
+      badge: cdnReady ? '登录可用，每日 10 次' : '暂未生成 CDN 镜像',
       disabled: !cdnReady,
       disabledReason: cdnReady ? '' : '该版本暂未生成 CDN 镜像，可选择 GitHub 下载',
     },
