@@ -10,7 +10,6 @@
   <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/DeepSeek_Harness-%5E0.2.2--rc.3-0fa76e" alt="DeepSeek Harness ^0.2.2-rc.3"></a>
   <a href="https://github.com/jadense-ai/jadense-science/releases/latest"><img src="https://img.shields.io/github/v/release/jadense-ai/jadense-science?color=0fa76e" alt="GitHub Release"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-475569" alt="AGPL-3.0-only"></a>
-  <a href="#data-and-privacy"><img src="https://img.shields.io/badge/本地优先-免账号可用-0fa76e" alt="本地优先 · 免账号可用"></a>
 </p>
 
 <p align="center">
@@ -33,7 +32,7 @@
   </picture>
 </p>
 
-**攻玉科研（Jadense Science）** 是为科研工作者与高校同学打造的 **DeepSeek Harness（DSH）** 本地科研插件。把课题 PDF 放进工作区，就能一边阅读做笔记、一边向 AI 提问并点击页码跳回原文核对数据，还能把实验结果整理成文字、箭头与曲线分层独立的矢量论文配图。**无需安装 Python 环境，也无需注册账号**，装好即可在本地使用；平时打开普通代码项目写程序时插件会自动静默，互不打扰。
+**攻玉科研（Jadense Science）** 是为科研工作者与高校同学打造的 **DeepSeek Harness（DSH）** 本地科研插件。把课题 PDF 放进工作区，就能一边阅读做笔记、一边向 AI 提问并点击页码跳回原文核对数据，还能把实验结果整理成文字、箭头与曲线分层独立的矢量论文配图。**无需配置 Python 环境**，装好即可在本地工作区直接使用，论文与画板都保存在你的电脑硬盘里；平时打开普通代码项目写程序时插件会自动静默，互不打扰。
 
 ---
 
@@ -57,7 +56,7 @@
 - **个人总库与课题文献分开整理（6 级树形收藏夹与 AI 文献管理）**：常用文献可放入「全局文献库」跨课题复用，当前项目的文献放入「项目文献库」随课题归档；支持 PDF、BibTeX、RIS、CSL-JSON、CSV/TSV 混合导入、6 级树形收藏夹、双向无损同步与 `/jds-library`（`@文献管理`）AI 批量整理。阅读器同时提供 **PDF 原文**与**单栏阅读模式**（保留高清图表与规范三线表），四色划线高亮与 Markdown 读书笔记实时同步。[文献库指南 →](https://jadense-ai.github.io/jadense-science/guide.html#library) · [阅读与批注指南 →](https://jadense-ai.github.io/jadense-science/guide.html#reader)
 - **论文全流程 13 项技能与零 Python 离线 Word 导出**：在对话输入 `/jds-` 即可调用从精读拆解（`/jds-xray`·`/jds-card`·`/jds-exemplar`）、选题开题（`/jds-ideate`·`/jds-proposal`）、起草润色（`/jds-write`·`/jds-polish`）、确定性核查（`/jds-refs`·`/jds-audit`·`/jds-check`）到模拟审稿与返修（`/jds-review`·`/jds-rebuttal`）的完整工作流；`/jds-docx` 可纯本地离线导出含双击可编辑 OMML 公式、三线表、4 套引文格式与高校封面模板的规范 Word（`.docx`）。[论文全流程指南 →](https://jadense-ai.github.io/jadense-science/guide.html#manuscript)
 - **边聊边改的分层科研配图**　输入 `/jds-figure`，AI 会按图型选择指南，先定栏宽、字体、面板编号和图层，再用工作区的 Python、R、JavaScript 或 SVG 绘图。回复里的「打开插图」直达可编辑资产。可在右侧修改文字和矢量图层，从左侧绘图库重开，或本地导出 PNG、SVG 与 PDF。[科研绘图指南 →](https://jadense-ai.github.io/jadense-science/guide.html#figures)
-- **25 源学术检索（含知网 / WoS）与开源科研技能**：输入 `/jds-search` 通过本机网络直连 19 个免密钥公开库与 4 个个人 Key 学术源，并支持通过本机浏览器复用校园网或登录态检索中国知网（CNKI）与 Web of Science；无需登录即可在「科研工坊」从 GitHub 安装开源科研技能。[25 源检索指南 →](https://jadense-ai.github.io/jadense-science/guide.html#search) · [科研工坊指南 →](https://jadense-ai.github.io/jadense-science/guide.html#workshop)
+- **25 源学术检索（含知网 / WoS）与开源科研技能**：输入 `/jds-search` 通过本机网络直连 19 个免密钥公开库与 4 个个人 Key 学术源，并支持通过本机浏览器复用校园网或登录态检索中国知网（CNKI）与 Web of Science；也可在「科研工坊」直接从 GitHub 安装开源科研技能。[25 源检索指南 →](https://jadense-ai.github.io/jadense-science/guide.html#search) · [科研工坊指南 →](https://jadense-ai.github.io/jadense-science/guide.html#workshop)
 - **可选连接云端算力与课题迁移**：需要时可在设置中连接[攻玉中国站](https://jadense.cn)账号，直接使用账号下的对话与生图模型、个人云盘与论文收藏，或将云端研究课题完整下载到本地电脑继续推进（支持大文件断点续传）。不连接账号完全不影响所有本地功能。[课题迁移指南 →](https://jadense-ai.github.io/jadense-science/guide.html#migration) · [完整功能介绍 →](https://jadense-ai.github.io/jadense-science/features.html)
 
 在对话中输入 `/jds-slides`，说明听众、时长和主要结果。技能会帮你安排讲述顺序，为每页选择论据和图表，并按学校或赛事的模板要求检查版式与可读性。制作 PowerPoint 文件时，DSH 可调用宿主内置的 `office-pptx` 技能。读取模板、制作可编辑的 PPTX、预览页面或导出 PDF 取决于当前会话启用的本地工具。[答辩演示指南 →](https://jadense-ai.github.io/jadense-science/guide.html#slides)
@@ -71,7 +70,7 @@
 ### 安装前准备
 
 1. **软件环境**：电脑已安装 [DeepSeek Harness](https://www.deepseek.com/harness/)（兼容 `^0.2.2-rc.3`，已在 `0.2.2-rc.5` 桌面端与本机 Web 版验证）。
-2. **免配环境、免账号**：不用预装 Python，也不用注册攻玉账号，即可使用全部本地文献管理、阅读批注与矢量配图功能。
+2. **免配环境、本地即用**：不用预装 Python，装好即可在本地使用全部文献管理、阅读批注、离线 Word 导出与矢量配图功能。
 3. **对话模型**：论文问答与脚本画图直接沿用你在 DSH 里已经配好的对话模型；如需 AI 生成位图插画，可在设置中填入你自己的 API 密钥（BYOK）或连接攻玉账号。
 
 ### 第一步：安装插件（桌面端 Desktop）
@@ -183,7 +182,7 @@ dsh plugin --profile desktop add "$PWD/jadense-science-1.0.4.tgz"
 
 | 使用方式 | 需要准备什么 | 数据去向与费用说明 |
 | --- | --- | --- |
-| **纯本地使用（默认）** | 不用注册账号、不用额外配密钥 | PDF 文字解析、单栏重排阅读、高亮批注、读书笔记与 PNG / SVG / PDF 配图导出全部在你自己电脑上离线完成。公开文献检索、在线题录补全与 GitHub 技能下载仅由本机直连对应公开网站。 |
+| **纯本地使用（默认）** | 无需额外配置 | PDF 文字解析、单栏重排阅读、高亮批注、读书笔记与 PNG / SVG / PDF 配图导出全部在你自己电脑上离线完成。公开文献检索、在线题录补全与 GitHub 技能下载仅由本机直连对应公开网站。 |
 | **自备生图密钥（BYOK）** | 问答沿用你在 DSH 配好的对话模型；如需 AI 生图，可在「设置 → 图像模型」填入 OpenAI Images 兼容、火山方舟 Seedream 或 Google Gemini 密钥（默认模型在「设置 → 工具管理 → 科研绘图」设定） | API 密钥加密保存在系统凭据库中，不会明文暴露给界面或大模型；请求由本机直连你填写的服务商结算，且付费生图请求失败后**不会自动重试**，避免重复扣费。 |
 | **可选连接攻玉账号** | 在「设置 → 连接攻玉」主动授权登录（目前开放[攻玉中国站](https://jadense.cn)） | 按你勾选的权限使用账号下的对话与生图模型、访问个人云盘与论文收藏、使用会员技能高速镜像，或将云端课题断点续传下载到本地。不登录对本地功能没有任何限制。 |
 

@@ -210,12 +210,12 @@ export function renderHeroBannerSvg(lang, dark, strategyAtlasSvg) {
     ? [
         { icon: 'reader', title: '回答自带页码出处', desc: '点击引用直接跳回 PDF 对应段落核对数据' },
         { icon: 'plotfig', title: '论文配图分层可改', desc: '文字、箭头、曲线独立编辑，直接导出 SVG / PDF' },
-        { icon: 'local', title: '免配环境即装即用', desc: '无需安装 Python，无需注册账号，文献保存在本地' },
+        { icon: 'local', title: '免配环境即装即用', desc: '无需安装 Python，文件留在本地，普通项目自动静默' },
       ]
     : [
         { icon: 'reader', title: 'Every claim linked to its page', desc: 'Click any citation to verify the exact PDF passage' },
         { icon: 'plotfig', title: 'Editable layered vector figures', desc: 'Adjust labels, arrows, and curves; export SVG or PDF' },
-        { icon: 'local', title: 'No Python or account required', desc: 'Runs locally out of the box; your files stay on disk' },
+        { icon: 'local', title: 'Local-first, zero Python setup', desc: 'Runs out of the box on disk; stays quiet in code repos' },
       ]
 
   const pointsSvg = points
@@ -479,7 +479,7 @@ export function renderFeaturePanoramaSvg(lang, dark, ablationSvg) {
             '六大公开库并一键入库；日常打开普通代码',
             '项目写程序时自动静默，互不打扰。',
           ],
-          foot: '免登录安装开源科研技能  ·  可选同步云端课题',
+          foot: 'GitHub 开源科研技能  ·  可选同步云端课题',
           kind: 'workshop',
         },
       ]
@@ -708,8 +708,8 @@ async function renderWorkbenchShowcasePng(lang, font) {
       file: 'skills.png',
       title: zh ? '一键安装常用开源科研技能' : 'Add open-source research skills in one click',
       sub: zh
-        ? '免登录即可从 GitHub 安装文献综述、统计检验、图表自查等实用工具'
-        : 'Install skills for literature screening, statistics, and figure checks without signing in',
+        ? '直接从 GitHub 安装文献综述、统计检验、图表自查等实用开源工具'
+        : 'Install open-source skills for literature screening, statistics, and figure checks from GitHub',
     },
   ]
 

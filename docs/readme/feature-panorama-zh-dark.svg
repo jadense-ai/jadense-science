@@ -1010,7 +1010,7 @@
     <text x="680" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.2" fill="#94A3B8">本机直连检索 arXiv、PubMed、Scholar 等</text>
     <text x="680" y="428" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.2" fill="#94A3B8">六大公开库并一键入库；日常打开普通代码</text>
     <text x="680" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.2" fill="#94A3B8">项目写程序时自动静默，互不打扰。</text>
-    <text x="680" y="504" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.8" fill="#7C8BA1">免登录安装开源科研技能  ·  可选同步云端课题</text>
+    <text x="680" y="504" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.8" fill="#7C8BA1">GitHub 开源科研技能  ·  可选同步云端课题</text>
     <g transform="translate(1028 324)">
       <rect width="212" height="192" rx="10" fill="#0E121A" stroke="#1E2634"/>
       <!-- 搜索框 -->

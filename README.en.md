@@ -10,7 +10,6 @@
   <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/DeepSeek_Harness-%5E0.2.2--rc.3-0fa76e" alt="DeepSeek Harness ^0.2.2-rc.3"></a>
   <a href="https://github.com/jadense-ai/jadense-science/releases/latest"><img src="https://img.shields.io/github/v/release/jadense-ai/jadense-science?color=0fa76e" alt="GitHub Release"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-475569" alt="AGPL-3.0-only"></a>
-  <a href="#data-and-privacy"><img src="https://img.shields.io/badge/Local--First-No_Account_Required-0fa76e" alt="Local-First &amp; No Account Required"></a>
 </p>
 
 <p align="center">
@@ -33,7 +32,7 @@
   </picture>
 </p>
 
-**Jadense Science** is a local research plugin built for scientists, postdocs, and students using **DeepSeek Harness (DSH)**. Drop your project PDFs into a workspace to read and take notes, click inline page citations in AI answers to verify the exact passage in the manuscript, and turn experimental data into layered vector figures you can keep editing. **No Python setup and no account are required**—everything runs locally out of the box, and the plugin automatically stays quiet when you open ordinary coding projects.
+**Jadense Science** is a local research plugin built for scientists, postdocs, and students using **DeepSeek Harness (DSH)**. Drop your project PDFs into a workspace to read and take notes, click inline page citations in AI answers to verify the exact passage in the manuscript, and turn experimental data into layered vector figures you can keep editing. **No Python setup required**—everything runs locally out of the box with your files kept on disk, and the plugin automatically stays quiet when you open ordinary coding projects.
 
 ---
 
@@ -57,7 +56,7 @@
 - **Separate Global & Project Libraries (6-Level Folders & AI Management)**: Keep core references in your Global Library across projects and project-specific PDFs inside each workspace. Import mixed PDF, BibTeX, RIS, CSL-JSON, and CSV/TSV files, organize into 6-level folder trees, sync losslessly between libraries, or manage collections in chat with `/jds-library` (`@文献管理`). Read in **Original PDF** or single-column **Reading Mode** with synced 4-color highlights and Markdown notes. [Library guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#library) · [Reader & notes guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#reader)
 - **13-Skill Manuscript Workflow & Zero-Python Offline Word Export**: Type `/jds-` in chat for close reading (`/jds-xray`, `/jds-card`, `/jds-exemplar`), ideation and proposals (`/jds-ideate`, `/jds-proposal`), drafting and polishing (`/jds-write`, `/jds-polish`), deterministic auditing (`/jds-refs`, `/jds-audit`, `/jds-check`), simulated peer review, and rebuttals (`/jds-review`, `/jds-rebuttal`). Use `/jds-docx` to compile Markdown + BibTeX offline into `.docx` with editable native OMML equations, three-line tables, four citation styles, and university cover templates. [Manuscript guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#manuscript)
 - **Editable scientific figures.** With `/jds-figure`, the AI selects a guide for the figure type, plans the final size, typography and panel labels, then draws a layered SVG in the workspace using Python, R, JavaScript or SVG directly. Click **Open figure** in the reply to edit text and vector layers. Reopen the asset from the Figure Library or export PNG, SVG and PDF locally. [Scientific figures guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#figures)
-- **25-Source Literature Search (Including CNKI & WoS) & Open Skills**: Use `/jds-search` to query 19 open keyless databases and 4 personal-key sources locally, plus CNKI and Web of Science through your local browser with campus access. Install open-source skills from GitHub in **Research Workshop** without signing in. [25-source search guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#search) · [Research workshop guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#workshop)
+- **25-Source Literature Search (Including CNKI & WoS) & Open Skills**: Use `/jds-search` to query 19 open keyless databases and 4 personal-key sources locally, plus CNKI and Web of Science through your local browser with campus access. Install open-source skills directly from GitHub in **Research Workshop**. [25-source search guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#search) · [Research workshop guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#workshop)
 - **Optional Cloud Sync & Project Download**: Connect a [Jadense China](https://jadense.cn) account whenever you want to use account chat/image models, personal cloud files, saved papers, or download existing cloud research projects to your computer with resumable file transfers. Leaving it disconnected has zero impact on local features. [Project migration guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#migration) · [Full feature overview →](https://jadense-ai.github.io/jadense-science/en/features.html)
 
 Use `/jds-slides` in chat with your audience, time limit, and main findings. The skill helps you structure the talk, choose evidence and figures for each slide, and check readability against your university or event template. DSH can use its built-in `office-pptx` skill to work with PowerPoint files. The local tools enabled in your session determine whether you can read a template, create an editable PPTX, preview slides, or export a PDF. [Presentation guide →](https://jadense-ai.github.io/jadense-science/en/guide.html#slides)
@@ -71,7 +70,7 @@ Use `/jds-slides` in chat with your audience, time limit, and main findings. The
 ### Before You Begin
 
 1. **Software**: Install [DeepSeek Harness](https://www.deepseek.com/harness/) (compatible with `^0.2.2-rc.3`, verified on `0.2.2-rc.5` Desktop and local Web Host).
-2. **No Python, no account needed**: PDF parsing, reflowed reading, notes, and vector figure editing all ship offline inside the plugin.
+2. **No Python setup, ready locally**: PDF parsing, reflowed reading, notes, offline Word export, and vector figure editing all ship locally inside the plugin.
 3. **Chat model**: Paper Q&A and script plotting use whichever chat model you already set up in DSH; optional AI bitmap generation supports your own API keys (BYOK) or a Jadense account.
 
 ### Step 1: Install the plugin (Desktop)
@@ -183,7 +182,7 @@ The Figure Library includes **eight original bilingual figure templates** pre-si
 
 | How You Use It | What You Need | Where Data Goes & Billing |
 | --- | --- | --- |
-| **Local-first workflow (Default)** | No account, no extra API keys | PDF parsing, single-column reflow, highlights, Markdown notes, and PNG / SVG / PDF exports run completely offline on your computer. Literature search, metadata lookup, and GitHub skill downloads connect directly from your machine to those public websites. |
+| **Local-first workflow (Default)** | No extra setup | PDF parsing, single-column reflow, highlights, Markdown notes, and PNG / SVG / PDF exports run completely offline on your computer. Literature search, metadata lookup, and GitHub skill downloads connect directly from your machine to those public websites. |
 | **Bring Your Own Key (BYOK)** | Chat uses your DSH model; for AI bitmap images, add OpenAI Images, Seedream, or Gemini keys under **Settings → Image Models** (pick the default under **Settings → Tool Management → Scientific Figures**) | API keys are stored encrypted in your OS credential store (never exposed in plaintext to the UI or model). Requests go straight to your chosen provider, with **no automatic retries on failed paid image calls** to avoid duplicate charges. |
 | **Optional Jadense Account** | Sign in under **Settings → Connect Jadense** (currently serving [Jadense China](https://jadense.cn)) | Access permitted account chat/image models, personal cloud drive, saved papers, subscriber skill mirrors, and resumable cloud-to-local project downloads. Disconnecting has zero effect on local features. |
 

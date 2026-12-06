@@ -8,7 +8,7 @@ export default {
   matrixTitle: 'What can stay on your machine?',
   matrixIntro: 'Choose a connection for the job at hand. Local files, Jadense services, and image providers each have their own access path.',
   matrix: [
-    ['On your machine', 'Offline · no account', 'Import PDFs and citations, reflow double-column text, annotate, and take notes. Edit vector artboards and export PNG, SVG, or PDF locally.'],
+    ['On your machine (default)', 'Local & offline', 'Import PDFs and citations, reflow double-column text, annotate, and take notes. Edit vector artboards and export PNG, SVG, or PDF locally.'],
     ['Jadense China account', 'With your authorization', 'Sync available models, access personal files, favorites, and lab resources, or migrate cloud projects. Image generation uses Jadense credits. Subscribers can use available skill mirrors.'],
     ['Your own API key', 'Billed by the provider', 'Configure OpenAI Images, Seedream, or Gemini under Settings → Image Models. Requests go straight to the selected service; reference-image and editing support vary by model.'],
   ],

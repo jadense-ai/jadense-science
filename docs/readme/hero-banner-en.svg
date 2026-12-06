@@ -59,8 +59,8 @@
       <g transform="translate(0 2) scale(0.7500)"><rect x="3.5" y="4.5" width="17" height="12" rx="2" fill="none" stroke="#0F172A" stroke-width="1.65"/>
       <path d="M2 19.5h20" stroke="#0F172A" stroke-width="1.65" stroke-linecap="round"/>
       <path d="m9.5 10.5 1.8 1.8 3.5-3.6" fill="none" stroke="#0FA76E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
-      <text x="28" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">No Python or account required</text>
-      <text x="28" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.2" fill="#475569">Runs locally out of the box; your files stay on disk</text>
+      <text x="28" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Local-first, zero Python setup</text>
+      <text x="28" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.2" fill="#475569">Runs out of the box on disk; stays quiet in code repos</text>
     </g>
 
   <circle cx="61" cy="541" r="3" fill="#0FA76E"/>

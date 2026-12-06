@@ -76,7 +76,7 @@ export default {
     {
       id: 'quickstart', group: 'start',
       title: 'Five-minute first research loop',
-      intro: 'No Python setup and no account required. Pick one PDF with selectable text and complete these three steps to verify a cited answer locally.',
+      intro: 'No Python setup required—everything runs locally out of the box. Pick one PDF with selectable text and complete these three steps to verify a cited answer locally.',
       steps: [
         'Open <strong>Paper Library</strong> in the left navigation and pick either <strong>Global Library</strong> (reusable across projects) or <strong>Project Libraries</strong> (scoped to the current workspace).',
         'Drag the PDF into the list, select it, and open the <strong>Academic Reader</strong>. Toggle between <strong>Original</strong> and single-column <strong>Reading Mode</strong>.',
@@ -190,7 +190,7 @@ export default {
       title: 'Research workshop: open skills, cloud drive & lab resources',
       intro: 'Click the microscope icon in the conversation header to open Research Workshop on the right, organized into three top tabs: Skills, Cloud Storage, and Account.',
       sections: [
-        ['Install open research skills (Skills: Home | Open source)', 'Browse or search open-source skills for systematic screening, statistical checks, or domain analyses. Choose <strong>Current project</strong> (<code>.dsh/skills/</code>) or <strong>DSH Global</strong> (<code>$DSH_HOME/skills/</code>), then pick Direct download or Ask AI to install. GitHub downloads require no account; cards with the jade lightning badge also offer subscriber CDN mirrors.'],
+        ['Install open research skills (Skills: Home | Open source)', 'Browse or search open-source skills for systematic screening, statistical checks, or domain analyses. Choose <strong>Current project</strong> (<code>.dsh/skills/</code>) or <strong>DSH Global</strong> (<code>$DSH_HOME/skills/</code>), then pick Direct download or Ask AI to install. Public skills download directly from GitHub by default; cards with the jade lightning badge also offer subscriber CDN mirrors.'],
         ['Personal cloud drive & paper favorites (Cloud Storage: Files | Favorites)', 'After connecting an optional Jadense account, upload or download files between your workspace and personal cloud drive, or open Paper Favorites to download PDFs and import entries directly into your library.'],
         ['Lab resource ledger (Cloud Storage: Lab resources)', 'Search instruments, reagents, or dataset notes by name, or let the agent query, create, and safely update entries via <code>jadense_lab_resources</code> with optimistic version checks.'],
       ],
@@ -202,7 +202,7 @@ export default {
     {
       id: 'account', group: 'ecosystem',
       title: 'Connect a Jadense account & capability boundaries',
-      intro: 'Every core local capability works offline with zero sign-in. Connect a Jadense account only when you want Jadense chat/image models, cloud files, subscriber CDN mirrors, or cloud project transfers.',
+      intro: 'All core research capabilities run locally offline by default. Connect a Jadense account only when you want Jadense chat/image models, cloud files, subscriber CDN mirrors, or cloud project transfers.',
       visuals: ['boundaryMatrix'],
       steps: [
         'Open <strong>Settings → Connect Jadense</strong> or <strong>Research Workshop → Account</strong> and click <strong>Connect account</strong>. Your system browser opens Jadense China (<code>jadense.cn</code>) for sign-in and authorization.',
@@ -230,7 +230,7 @@ export default {
         ['CNKI or Web of Science reports the browser is not ready?', 'Open <strong>Settings → Tool Management → Literature Search</strong> and run the local browser check. Ensure you are connected to your campus network/VPN and using either the built-in agent browser or a verified <code>browser-use</code> setup.'],
         ['A newly installed skill didn’t show up under / right away?', 'Sometimes the active session menu has not refreshed yet. Paste the exact <code>/skill-name</code> from the install receipt or start a new session; model-invocable skills also activate automatically from natural-language prompts.'],
         ['Can I keep editing an exported figure later?', 'Reopen the figure from the left Figure Library to edit all layers and saved versions. Exported layered SVGs preserve editable vectors for Illustrator or Inkscape; keep your plotting script and CSV data to regenerate data panels.'],
-        ['What works completely offline without an account?', 'PDF parsing, reflow reading, 4-color highlights, Markdown notes, 6-level folder trees, local 12-axis manuscript audits, offline Word (<code>.docx</code>) export, vector canvas editing, and PNG/SVG/PDF export all run offline without signing in.'],
+        ['What works completely offline?', 'PDF parsing, reflow reading, 4-color highlights, Markdown notes, 6-level folder trees, local 12-axis manuscript audits, offline Word (<code>.docx</code>) export, vector canvas editing, and PNG/SVG/PDF export all run offline on your machine.'],
         ['How do I report an issue?', `Open <a href="${repository}/issues">GitHub Issues</a> with your OS, DSH version, plugin version, profile (<code>desktop</code> or <code>web</code>), and reproduction steps. Never paste private API keys or unpublished manuscripts into public issues.`],
       ],
     },
