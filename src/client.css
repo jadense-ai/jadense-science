@@ -5976,6 +5976,12 @@ a[href^="jadense-cite:"][data-cite-busy="true"] {
   transform: translate(-50%, -50%);
   pointer-events: auto;
 }
+/* 锁定层的 SVG 子元素和扩展热区也必须让点击穿透。 */
+.jds-pf-layer[data-plotfig-locked],
+.jds-pf-layer[data-plotfig-locked] *,
+.jds-pf-layer[data-plotfig-locked]::before {
+  pointer-events: none !important;
+}
 .jds-pf-layer.is-selected {
   outline: 1.8px solid #16cf8c;
   outline-offset: 1px;

@@ -33,6 +33,14 @@ function clamp(val, min, max) {
   return Math.max(min, Math.min(max, val))
 }
 
+function findConnectorNodeAtPoint(layers, x, y, excludedId) {
+  return layers.findLast(layer =>
+    layer && layer.kind !== 'connector' && layer.visible !== false && !layer.locked &&
+    layer.id !== excludedId && x >= layer.x && x <= layer.x + layer.width &&
+    y >= layer.y && y <= layer.y + layer.height,
+  )
+}
+
 export function getEffectiveFigureLayers(item, assets = {}) {
   if (!item) return []
   if (Array.isArray(item.layers) && item.layers.length > 0) {
@@ -104,6 +112,8 @@ export function InfinitePlotfigStage({
   const allItems = canvas?.items || []
   const layers = useMemo(() => getEffectiveFigureLayers(activeItem, canvas?.assets), [activeItem, canvas?.assets])
   const visibleLayers = useMemo(() => layers.filter(l => l && l.visible !== false), [layers])
+  const isSingleImageFigure = activeItem?.kind === 'image' && layers.length <= 1
+  const isSingleImageLocked = isSingleImageFigure && (activeItem.locked || layers[0]?.locked)
   // 只有相邻连线才能合绘在同一 SVG，否则底色形状会遮住上层的曲线、误差棒和箭头。
   const connectorRuns = useMemo(() => {
     const runs = []
@@ -136,6 +146,12 @@ export function InfinitePlotfigStage({
     setLiveConnectorDraft(null)
     setLiveBrushPoints(null)
   }, [activeItem?.id])
+
+  useEffect(() => {
+    if (editingTextLayerId && layers.some(layer => layer?.id === editingTextLayerId && layer.locked)) {
+      setEditingTextLayerId(null)
+    }
+  }, [editingTextLayerId, layers])
 
   useEffect(() => {
     if (!croppingTarget || !activeItem || croppingTarget.itemId !== activeItem.id || interactionLocked) {
@@ -270,7 +286,8 @@ export function InfinitePlotfigStage({
     if (!activeItem) return null
     if (wx < 0 || wx > figWidth || wy < 0 || wy > figHeight) return null
 
-    if (activeItem.kind === 'image' && layers.length <= 1) {
+    if (isSingleImageFigure) {
+      if (isSingleImageLocked || layers[0]?.visible === false) return null
       const assetMeta = canvas?.assets?.[activeItem.assetId]
       return {
         item: activeItem,
@@ -427,10 +444,7 @@ export function InfinitePlotfigStage({
       }
 
       if (activeTool === 'connector') {
-        const hitLayer = layers
-          .slice()
-          .reverse()
-          .find(l => l.kind !== 'connector' && l.visible !== false && localX >= l.x && localX <= l.x + l.width && localY >= l.y && localY <= l.y + l.height)
+        const hitLayer = findConnectorNodeAtPoint(layers, localX, localY)
         interactionRef.current = {
           kind: 'draw-connector',
           fromLayerId: hitLayer?.id || null,
@@ -453,6 +467,7 @@ export function InfinitePlotfigStage({
   }
 
   function startMoveLayer(e, layer) {
+    if (layer.locked) return
     if (spacePressed || activeTool === 'pan') {
       beginPan(e)
       return
@@ -460,10 +475,9 @@ export function InfinitePlotfigStage({
     if (interactionLocked) return
     if (activeTool !== 'select') return
     e.stopPropagation()
-    onSelectLayer?.(layer?.id || null)
-    if (!layer || layer.locked) return
+    onSelectLayer?.(layer.id)
     // 单层位图的主底图固定对齐画幅原点，仅当拆出多图层后才允许自由平移子层
-    if (activeItem?.kind === 'image' && layers.length <= 1 && layer.role === 'base') return
+    if (isSingleImageFigure && layer.role === 'base') return
 
     const world = screenToWorld(e.clientX, e.clientY)
     interactionRef.current = {
@@ -483,7 +497,7 @@ export function InfinitePlotfigStage({
     e.preventDefault()
     if (interactionLocked || !activeItem) return
     const target = layer || activeItem
-    if (target.locked) return
+    if (target.locked || (!layer && isSingleImageLocked)) return
     const world = screenToWorld(e.clientX, e.clientY)
     interactionRef.current = {
       kind: 'resize',
@@ -635,10 +649,7 @@ export function InfinitePlotfigStage({
         const ly = Math.round(world.y)
         onMutateActiveFigure?.(fig => {
           const curLayers = getEffectiveFigureLayers(fig, canvas?.assets)
-          const hitNode = curLayers
-            .slice()
-            .reverse()
-            .find(n => n.kind !== 'connector' && n.visible !== false && lx >= n.x && lx <= n.x + n.width && ly >= n.y && ly <= n.y + n.height)
+          const hitNode = findConnectorNodeAtPoint(curLayers, lx, ly)
           return {
             ...fig,
             layers: curLayers.map(l => {
@@ -758,10 +769,7 @@ export function InfinitePlotfigStage({
         const lx2 = Math.round(world.x)
         const ly2 = Math.round(world.y)
         if (Math.hypot(lx2 - act.startLocal.x, ly2 - act.startLocal.y) < 12) return
-        const hitEnd = layers
-          .slice()
-          .reverse()
-          .find(l => l.kind !== 'connector' && l.visible !== false && l.id !== act.fromLayerId && lx2 >= l.x && lx2 <= l.x + l.width && ly2 >= l.y && ly2 <= l.y + l.height)
+        const hitEnd = findConnectorNodeAtPoint(layers, lx2, ly2, act.fromLayerId)
         const newId = `con-${Math.random().toString(36).slice(2, 8)}`
         const newCon = {
           id: newId,
@@ -841,8 +849,8 @@ export function InfinitePlotfigStage({
   function renderTransformHandles(layer = null) {
     if (interactionLocked || croppingTarget || !activeItem) return null
     const target = layer || activeItem
-    if (target.locked) return null
-    const canRotate = Boolean(layer && !(activeItem.kind === 'image' && layers.length <= 1 && layer.role === 'base'))
+    if (target.locked || (!layer && isSingleImageLocked)) return null
+    const canRotate = Boolean(layer && !(isSingleImageFigure && layer.role === 'base'))
     return (
       <div className="jds-pf-selection-frame" aria-hidden="true">
         {canRotate && (
@@ -903,7 +911,6 @@ export function InfinitePlotfigStage({
   if (!activeItem) return null
 
   const isFigureFrameSelected = !selectedLayerId && !interactionLocked
-  const isSingleImageFigure = activeItem.kind === 'image' && layers.length <= 1
   const isCroppingWholeImage =
     !interactionLocked && croppingTarget?.itemId === activeItem.id && !croppingTarget?.layerId
 
@@ -977,7 +984,7 @@ export function InfinitePlotfigStage({
           }}
           onDoubleClick={e => {
             if (interactionLocked) return
-            if (isSingleImageFigure) {
+            if (isSingleImageFigure && !isSingleImageLocked) {
               e.stopPropagation()
               onFinishCrop?.('start', activeItem.id, null)
             }
@@ -1044,14 +1051,16 @@ export function InfinitePlotfigStage({
                     const sw = Math.max(0, Number(con.strokeWidth ?? 2.2))
                     return (
                       <g key={con.id} opacity={con.opacity ?? 1}>
-                        <path
-                          d={d}
-                          fill="none"
-                          stroke="transparent"
-                          strokeWidth={Math.max(14 / viewport.zoom, sw + 10)}
-                          style={{ pointerEvents: interactionLocked ? 'none' : 'stroke', cursor: interactionLocked ? 'default' : 'pointer' }}
-                          onPointerDown={e => startMoveLayer(e, con)}
-                        />
+                        {!interactionLocked && !con.locked && (
+                          <path
+                            d={d}
+                            fill="none"
+                            stroke="transparent"
+                            strokeWidth={Math.max(14 / viewport.zoom, sw + 10)}
+                            style={{ pointerEvents: 'stroke', cursor: 'pointer' }}
+                            onPointerDown={e => startMoveLayer(e, con)}
+                          />
+                        )}
                         <path
                           d={d}
                           fill="none"
@@ -1105,7 +1114,7 @@ export function InfinitePlotfigStage({
             {visibleLayers.map((layer, zIdx) => {
               if (layer.kind === 'connector') return null
               const isLayerSelected = selectedLayerId === layer.id && !interactionLocked
-              const isEditingThisText = !interactionLocked && editingTextLayerId === layer.id
+              const isEditingThisText = !interactionLocked && !layer.locked && editingTextLayerId === layer.id
               const lw = layerDimension(layer.width, isSingleImageFigure ? figWidth : 160)
               const lh = layerDimension(layer.height, isSingleImageFigure ? figHeight : 80)
               const smallTarget = lw * viewport.zoom < 14 && lh * viewport.zoom < 14
@@ -1128,6 +1137,7 @@ export function InfinitePlotfigStage({
                   <div
                     key={layer.id}
                     data-plotfig-layer={layer.id}
+                    data-plotfig-locked={layer.locked || undefined}
                     title={layer.name}
                     className={'jds-pf-layer is-shape' + (isLayerSelected ? ' is-selected' : '')}
                     data-small-target={smallTarget || undefined}
@@ -1180,6 +1190,7 @@ export function InfinitePlotfigStage({
                   <div
                     key={layer.id}
                     data-plotfig-layer={layer.id}
+                    data-plotfig-locked={layer.locked || isSingleImageLocked || undefined}
                     className={isLayerSelected ? 'jds-pf-layer is-img-layer is-selected' : 'jds-pf-layer is-img-layer'}
                     data-small-target={smallTarget || undefined}
                     style={{ ...boxStyle, overflow: effectiveCrop ? 'hidden' : undefined }}
@@ -1224,6 +1235,7 @@ export function InfinitePlotfigStage({
                   <div
                     key={layer.id}
                     data-plotfig-layer={layer.id}
+                    data-plotfig-locked={layer.locked || undefined}
                     className={isLayerSelected ? 'jds-pf-layer is-text-layer is-selected' : 'jds-pf-layer is-text-layer'}
                     data-small-target={smallTarget && !isEditingThisText || undefined}
                     style={{
@@ -1262,7 +1274,7 @@ export function InfinitePlotfigStage({
                           onMutateActiveFigure?.(fig => ({
                             ...fig,
                             layers: getEffectiveFigureLayers(fig, canvas?.assets).map(l =>
-                              l.id === layer.id ? { ...l, text: val } : l,
+                              l.id === layer.id && !l.locked ? { ...l, text: val } : l,
                             ),
                           }), { commit: true })
                         }}

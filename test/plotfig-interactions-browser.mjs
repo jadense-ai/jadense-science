@@ -1,6 +1,7 @@
 // 在隔离的 DSH 宿主里从绘图库建图，覆盖真实指针、键盘焦点、单图历史和窄栏滚动。
 import assert from 'node:assert/strict'
 import { join } from 'node:path'
+import { encodePngRgba } from '../src/plotfig-pixels.js'
 
 export async function verifyPlotfigInteractions(page, screenshots) {
   await page.getByRole('button', { name: '绘图库', exact: true }).first().click()
@@ -109,4 +110,83 @@ export async function verifyPlotfigInteractions(page, screenshots) {
   await tabs.getByRole('tab', { selected: true }).press('Home')
   assert.equal(await editor.getByRole('button', { name: /撤销上一步/ }).isEnabled(), true)
   assert.equal(await layerCount(), 2)
+
+  await verifyLockedLayers(page, editor, stage, screenshots)
+}
+
+async function verifyLockedLayers(page, editor, stage, screenshots) {
+  const inspector = editor.getByRole('button', { name: '图层与微调', exact: true })
+  if (await inspector.getAttribute('aria-expanded') === 'false') await inspector.click()
+  const list = editor.getByRole('listbox', { name: '当前插图图层栈' })
+  const row = name => list.getByRole('option').filter({ has: page.getByText(name, { exact: true }) })
+  const lock = layer => layer.getByRole('button', { name: '锁定图层', exact: true }).click()
+  const unlock = layer => layer.getByRole('button', { name: '解锁图层', exact: true }).click()
+  const fit = stage.getByRole('button', { name: '适配当前插图到视口' })
+  await fit.click()
+
+  const textLayers = stage.locator('.jds-pf-layer.is-text-layer')
+  const [lowerTextBox, upperTextBox] = await Promise.all([textLayers.first().boundingBox(), textLayers.last().boundingBox()])
+  assert.ok(lowerTextBox && upperTextBox)
+  const textX = upperTextBox.x + upperTextBox.width / 4
+  const textY = (upperTextBox.y + lowerTextBox.y + lowerTextBox.height) / 2
+  const lowerText = row('文本标注')
+  const upperText = row('文本标注 副本')
+  await lock(upperText)
+  await page.mouse.dblclick(textX, textY)
+  assert.equal(await lowerText.getAttribute('aria-selected'), 'true', '双击应穿过锁定的文本层并选中下方文本层')
+  const input = stage.locator('.jds-pf-inline-textarea')
+  assert.equal(await input.inputValue(), '单次文字编辑')
+  await input.press('Escape')
+  await page.mouse.click(textX, upperTextBox.y + upperTextBox.height * 0.75)
+  assert.equal(await list.getByRole('option', { selected: true }).count(), 0, '锁定图层下方无其他图层时应取消选择')
+  await upperText.click()
+  assert.equal(await upperText.getAttribute('aria-selected'), 'true', '图层列表仍可选中锁定层')
+  await unlock(upperText)
+  await lowerText.click()
+  await page.mouse.click(textX, textY)
+  assert.equal(await upperText.getAttribute('aria-selected'), 'true', '解锁后应恢复上层文本的画布命中')
+
+  const addShape = editor.getByRole('button', { name: '+ 模块框', exact: true })
+  await addShape.click()
+  await addShape.click()
+  const shapeRows = row('科研模块框')
+  const lowerShape = shapeRows.last()
+  const upperShape = shapeRows.first()
+  const shapeBox = await stage.locator('.jds-pf-layer.is-shape').first().boundingBox()
+  assert.ok(shapeBox)
+  const shapeX = shapeBox.x + shapeBox.width / 2
+  const shapeY = shapeBox.y + shapeBox.height / 2
+  await lock(upperShape)
+  await page.mouse.click(shapeX, shapeY)
+  assert.equal(await lowerShape.getAttribute('aria-selected'), 'true', '锁定的 SVG 形状应让出其填充区域')
+
+  await editor.getByRole('button', { name: '绘制智能连接箭头 (C)', exact: true }).click()
+  await page.mouse.move(shapeBox.x - 10, shapeY)
+  await page.mouse.down()
+  await page.mouse.move(shapeBox.x + shapeBox.width + 10, shapeY, { steps: 5 })
+  await page.mouse.up()
+  const connector = row('流程连接箭头')
+  await lock(connector)
+  await page.mouse.click(shapeX, shapeY)
+  assert.equal(await lowerShape.getAttribute('aria-selected'), 'true', '点击应穿过锁定的连线和形状')
+  await editor.screenshot({ path: join(screenshots, 'locked-layer-click-through.png'), animations: 'disabled' })
+  await unlock(connector)
+  await page.mouse.click(shapeX, shapeY)
+  assert.equal(await connector.getAttribute('aria-selected'), 'true', '解锁后应恢复连线的命中区域')
+
+  await editor.locator('input[type=file]').setInputFiles({
+    name: '锁定测试图片.png', mimeType: 'image/png', buffer: encodePngRgba(320, 160, Buffer.alloc(320 * 160 * 4, 220)),
+  })
+  const imageLayers = stage.locator('.jds-pf-layer.is-img-layer')
+  await imageLayers.first().waitFor()
+  await list.getByRole('option').first().click()
+  await stage.focus()
+  await page.keyboard.press('Control+d')
+  await imageLayers.nth(1).waitFor()
+  await fit.click()
+  const imageBox = await imageLayers.last().boundingBox()
+  assert.ok(imageBox)
+  await lock(list.getByRole('option').first())
+  await page.mouse.click(imageBox.x + imageBox.width / 2, imageBox.y + imageBox.height / 2)
+  assert.equal(await list.getByRole('option').last().getAttribute('aria-selected'), 'true', '锁定的位图应让出其图像区域')
 }
