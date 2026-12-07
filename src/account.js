@@ -255,6 +255,18 @@ export class Account {
       if (detail?.code === 'MEMBER_PLAN_REQUIRED') {
         throw new AccessError('当前账号暂时无法使用此镜像，可选择 GitHub 下载。', 403, detail.code)
       }
+      if (detail?.code === 'LAB_RESOURCE_RETIRED_READ_ONLY') {
+        const msg = typeof detail.message === 'string' && detail.message.trim()
+          ? detail.message.trim()
+          : '实验资源已停止新增和编辑，仅支持只读查看；完整资料与附件可在攻玉网页端导出 ZIP。'
+        throw new AccessError(msg, 403, detail.code)
+      }
+      if (detail?.code === 'PROJECT_RETIRED_READ_ONLY') {
+        const msg = typeof detail.message === 'string' && detail.message.trim()
+          ? detail.message.trim()
+          : '云端研究项目已转为只读，可使用项目迁移工作台将资料保存至本地。'
+        throw new AccessError(msg, 403, detail.code)
+      }
       if (detail?.code === 'insufficient_scope') {
         throw new AccessError('该操作需要额外授权，请在「连接攻玉」点击「重新连接」，并在浏览器确认。', 403, detail.code)
       }

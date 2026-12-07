@@ -50,6 +50,8 @@ test('帮助文档完整覆盖 DSH 工作台与攻玉插件五大模块，所有
   assert.ok(HELP_PLUGIN_CAPABILITIES.some((item) => item.id === 'editable-plotfig' && item.body.includes('/jds-figure') && item.example?.startsWith('/jds-figure ')))
   assert.ok(HELP_PLUGIN_CAPABILITIES.some((item) => item.id === 'slides-sci' && item.body.includes('/jds-slides') && !item.action && !item.example))
   assert.ok(HELP_PLUGIN_CAPABILITIES.some((item) => item.id === 'paper-harness' && item.body.includes('/jds-write') && item.body.includes('/jds-review') && item.example?.startsWith('/jds-polish ')))
+  const labHelp = HELP_PLUGIN_CAPABILITIES.find((item) => item.id === 'lab-resources')
+  assert.ok(labHelp && /只读/.test(labHelp.body) && /ZIP/.test(labHelp.body) && !/新增或按版本/.test(labHelp.body))
   assert.ok(HELP_FAQS.length >= 4)
 
   const validTabs = new Set(['技能库', '云存储', '账号信息'])

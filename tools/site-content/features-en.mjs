@@ -9,7 +9,7 @@ export default {
   matrixIntro: 'Choose a connection for the job at hand. Local files, Jadense services, and image providers each have their own access path.',
   matrix: [
     ['On your machine (default)', 'Local & offline', 'Import PDFs and citations, reflow double-column text, annotate, and take notes. Edit vector artboards and export PNG, SVG, or PDF locally.'],
-    ['Jadense China account', 'With your authorization', 'Sync available models, access personal files, favorites, and lab resources, or migrate cloud projects. Image generation uses Jadense credits. Subscribers can use available skill mirrors.'],
+    ['Jadense China account', 'With your authorization', 'Sync available models, access personal files, favorites, and historical lab resources, or migrate cloud projects. Image generation uses Jadense credits; signed-in accounts get 10 daily skill CDN mirror downloads.'],
     ['Your own API key', 'Billed by the provider', 'Configure OpenAI Images, Seedream, or Gemini under Settings → Image Models. Requests go straight to the selected service; reference-image and editing support vary by model.'],
   ],
   network: '25-source scholarly search, online metadata enrichment, and GitHub skill downloads use your local network (CNKI and Web of Science use your local browser). Chat questions use the model configured for your session.',
@@ -50,7 +50,7 @@ export default {
   workshopTitle: '25-source search, manuscript workflow, talks & migration',
   workshopLead: 'Connect 17 /jds-* commands and Research Workshop into one local workflow spanning search, manuscript audits, offline Word, defense talks, open skills, and resumable project transfers.',
   workshop: [
-    ['25-source search & open skills', 'Query 19 open keyless databases and 4 personal-key sources directly from your machine, plus CNKI and Web of Science through your local browser using campus access. Install public GitHub skills into a project or DSH globally, with subscriber CDN mirrors where marked.'],
+    ['25-source search & open skills', 'Query 19 open keyless databases and 4 personal-key sources directly from your machine, plus CNKI and Web of Science through your local browser using campus access. Install public GitHub skills into a project or DSH globally, with 10 daily signed-in CDN mirror downloads where marked (shared with the website).'],
     ['Manuscript workflow, Word & talks', 'Thirteen /jds-* paper skills with Light, Balanced, and Rigorous presets run 12-axis audits, DOI checks, blind-review scans, and zero-Python offline Word (.docx) export with editable OMML equations. Use /jds-slides to plan talks alongside DSH’s built-in office-pptx skill and local tools.'],
     ['Resumable transfers & memory', 'Restore cloud projects into native workspaces with project memory backed up in .jadense/project-memory.json. Large files resume via HTTP Range from saved checkpoints after pauses, disconnects, or restarts.'],
   ],
@@ -63,8 +63,8 @@ export default {
     ['jadense_paper_audit', 'Run 12-axis deterministic consistency sweeps, DOI/reference verification, and double-blind or rebuttal checks', 'Pure local Node auditing; online verification is optional and unpublished prose is never sent verbatim'],
     ['jadense_plotfig_generate', 'Generate bitmap elements through a Jadense account or BYOK provider', 'Saves the image in the workspace. The user decides whether to retry a failed paid request.'],
     ['jadense_search_skills', 'Search the public open-source research skill catalog and versions', 'Read-only public catalog access'],
-    ['jadense_install_skill', 'Install a skill version into .dsh/skills/ or DSH globally', 'Host approval required for overwrites; subscriber verification for CDN mirrors'],
+    ['jadense_install_skill', 'Install a skill version into .dsh/skills/ or DSH globally', 'Host approval required for overwrites; signed-in CDN mirrors allow 10 daily downloads (shared with the website)'],
     ['jadense_cloud_files', 'Browse, upload, and download personal cloud drive files', 'Requires account authorization; local paths restricted to the active workspace'],
-    ['jadense_lab_resources', 'Read and update personal cloud lab resource records', 'Requires account authorization with optimistic version checks'],
+    ['jadense_lab_resources', 'Read-only queries for personal historical cloud lab resource records', 'Requires account authorization; read-only (export full ZIP archives on Jadense web)'],
   ],
 }

@@ -447,7 +447,7 @@ export function renderFigureWorkflowVisual(lang) {
       <div class="gv-dual-col">
         <div class="gv-dual-head">${svgIcon('sliders', 16)}<strong>${zh ? '两个相关设置页的区别' : 'Two image-related settings pages'}</strong></div>
         <ul class="gv-bullet">
-          <li>${zh ? '<strong>设置 → 图像模型</strong>：查看攻玉账号可用/订阅锁定图像模型，或点「＋ 添加模型提供商」接入 OpenAI Images、火山方舟 Seedream、Google Gemini（密钥加密存于本机）。' : '<strong>Settings → Image Models</strong>: View Jadense account image models or add BYOK providers (OpenAI Images, Seedream, Gemini) with local credential encryption.'}</li>
+          <li>${zh ? '<strong>设置 → 图像模型</strong>：查看攻玉账号可用图像模型，或点「＋ 添加模型提供商」接入 OpenAI Images、火山方舟 Seedream、Google Gemini（密钥加密存于本机）。' : '<strong>Settings → Image Models</strong>: View Jadense account image models or add BYOK providers (OpenAI Images, Seedream, Gemini) with local credential encryption.'}</li>
           <li>${zh ? '<strong>设置 → 工具管理 → 科研绘图</strong>：选定默认图像生成模型；画幅与风格由 AI 按图件结构自主决定，付费失败<strong>绝不自动重试</strong>。' : '<strong>Settings → Tool Management → Scientific Figures</strong>: Choose the default image model; aspect ratio adapts to the plate, and paid failures <strong>never auto-retry</strong>.'}</li>
         </ul>
       </div>
@@ -482,12 +482,12 @@ export function renderBoundaryMatrix(lang) {
   const cols = zh
     ? [
         { icon: 'local', title: '纯本地使用（默认）', tag: '本地存储 · 离线核心', text: 'PDF 文字提取、双栏重排阅读、四色高亮、Markdown 笔记、树形收藏夹、离线 Word 导出、分层画板编辑与 PNG/SVG/PDF 导出均在本机完成。' },
-        { icon: 'cloud', title: '连接攻玉中国站', tag: '可选按需授权', text: '同步攻玉对话与图像模型、查看积分与每日签到、访问个人云盘/论文收藏/实验资源、使用会员技能 CDN 镜像，或将云端课题断点续传迁回本地。' },
+        { icon: 'cloud', title: '连接攻玉中国站', tag: '可选按需授权', text: '同步攻玉对话与图像模型、查看积分与每日签到、访问个人云盘/论文收藏/历史实验资源、使用登录账号每日 10 次技能 CDN 镜像，或将云端课题断点续传迁回本地。' },
         { icon: 'key', title: '自有生图密钥（BYOK）', tag: '直连供应商结算', text: '在「设置 → 图像模型」添加 OpenAI Images 兼容、火山方舟 Seedream 或 Google Gemini 密钥；密钥加密存本机凭据库，付费失败零自动重试。' },
       ]
     : [
         { icon: 'local', title: 'Local-first (default)', tag: 'Local disk · Offline core', text: 'PDF parsing, reflow reading, 4-color highlights, Markdown notes, 6-level folders, offline Word export, and layered PNG/SVG/PDF export all run on your computer.' },
-        { icon: 'cloud', title: 'Connect Jadense China', tag: 'Optional authorization', text: 'Sync Jadense chat and image models, check credit balance and daily check-in, access cloud files/favorites/lab resources, use subscriber CDN mirrors, or migrate cloud projects.' },
+        { icon: 'cloud', title: 'Connect Jadense China', tag: 'Optional authorization', text: 'Sync Jadense chat and image models, check credit balance and daily check-in, access cloud files/favorites/historical lab resources, use 10 daily signed-in CDN skill mirrors, or migrate cloud projects.' },
         { icon: 'key', title: 'Bring your own key (BYOK)', tag: 'Billed by your provider', text: 'Add OpenAI Images-compatible, Seedream, or Gemini keys under Settings → Image Models. Keys stay encrypted locally and failed paid calls never auto-retry.' },
       ]
 

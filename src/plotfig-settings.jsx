@@ -488,7 +488,7 @@ export function PlotfigByokSettings({ call, onOpenAccountSettings }) {
   const accountSummaryText = accountConnected
     ? [
         `${accountAvailable.length} 个可用`,
-        accountLocked.length > 0 ? `${accountLocked.length} 个订阅锁定` : '',
+        accountLocked.length > 0 ? `${accountLocked.length} 个暂未开放` : '',
       ].filter(Boolean).join(' · ')
     : ''
 
@@ -586,7 +586,7 @@ export function PlotfigByokSettings({ call, onOpenAccountSettings }) {
                   {accountLocked.length > 0 && (
                     <div className="jds-im-account-group" data-account-models="locked">
                       <div className="jds-im-account-group-head">
-                        <span className="jds-im-account-group-title">订阅锁定</span>
+                        <span className="jds-im-account-group-title">暂未开放</span>
                         <span className="jds-im-account-group-count jds-tabular">{accountLocked.length}</span>
                       </div>
                       <div className="jds-im-account-models">

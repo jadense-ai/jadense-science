@@ -4,6 +4,7 @@ import { mkdir, readFile, realpath, stat } from 'node:fs/promises'
 import { setTimeout as delay } from 'node:timers/promises'
 import { randomUUID } from 'node:crypto'
 import { homedir } from 'node:os'
+import { AccessError } from './account.js'
 import { downloadSource, locations, installSkill, localFiles, paperDirectory, paperRoots, transfer } from './files.js'
 import { LiteratureService } from './literature-service.js'
 import { SCHOLAR_ALL_SOURCE_IDS } from './scholar-catalog.js'
@@ -1001,28 +1002,24 @@ export class Services {
     }
     if (method === 'lab') {
       const action = input.action || 'list'
-      const verbs = { list: 'GET', read: 'GET', create: 'POST', update: 'POST', delete: 'DELETE' }
-      if (!Object.hasOwn(verbs, action)) throw new Error('未知实验资源操作。')
+      if (['create', 'update', 'delete'].includes(action)) {
+        throw new AccessError(
+          '实验资源已停止新增和编辑，仅支持只读查看；完整资料与附件请前往攻玉网页端「历史资料迁移」导出 ZIP。',
+          403,
+          'LAB_RESOURCE_RETIRED_READ_ONLY',
+        )
+      }
+      if (!['list', 'read'].includes(action)) throw new Error('未知实验资源操作。')
       const query = new URLSearchParams()
-      if (['read', 'update', 'delete'].includes(action)) {
+      if (action === 'read') {
         if (!input.id) throw new Error('请提供资源 ID。')
         query.set('id', input.id)
       }
       if (input.query) query.set('q', input.query)
-      if (action === 'delete' && input.baseVersion) query.set('baseVersion', input.baseVersion)
       const response = await this.account.authorizedFetch(
         '/api/extension/dsh/service/lab?' + query,
-        {
-          method: verbs[action],
-          signal,
-          ...(verbs[action] === 'POST'
-            ? {
-                headers: { 'content-type': 'application/json' },
-                body: JSON.stringify({ content: input.content, baseVersion: input.baseVersion }),
-              }
-            : {}),
-        },
-        verbs[action] === 'GET' ? 'lab:read' : 'lab:write',
+        { method: 'GET', signal },
+        'lab:read',
       )
       return response.json()
     }
@@ -1142,13 +1139,11 @@ export function registerTools(ctx, services) {
     ],
     [
       'jadense_lab_resources',
-      '查询和编辑个人实验资源。read 返回可编辑的 content 和 version。create 使用 JSON frontmatter（name、resourceType 等）和 Markdown 说明，update 提交完整 content 与读取时的 baseVersion。delete 软删除指定 id，可传入读取时的 baseVersion 检查并发修改。',
+      '只读查询个人云端历史实验资源台账。list 按可选关键词 query 检索列表，read 按 id 读取详情与 Markdown 内容。实验资源已停止新增、编辑和删除；如需完整保存记录与附件，请指引用户前往攻玉网页端「历史资料迁移」导出 ZIP。',
       {
-        action: { type: 'string', enum: ['list', 'read', 'create', 'update', 'delete'] },
+        action: { type: 'string', enum: ['list', 'read'] },
         id: s,
         query: s,
-        content: s,
-        baseVersion: s,
       },
       ['action'],
       'lab',

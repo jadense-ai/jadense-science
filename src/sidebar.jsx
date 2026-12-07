@@ -271,6 +271,9 @@ function Lab({ call }) {
         />
       )}
       <Feedback state={state} />
+      {(state.data?.items?.length > 0 || state.data?.resource) && (
+        <p className="jds-muted">历史实验资源现为只读，完整资料与附件可在攻玉网页端「历史资料迁移」导出 ZIP。</p>
+      )}
       {state.data?.items?.map((r) => (
         <Button key={r.id} onClick={() => select(r.id)}>
           {r.name} · {r.resourceType}
@@ -278,7 +281,7 @@ function Lab({ call }) {
       ))}
       {state.data?.items?.length === 0 && (
         <EmptyState kind={query ? 'search' : 'lab'} title={query ? '没有匹配的资源' : '暂无实验资源'}
-          hint={query ? '可以换个资源名称或标签再试。' : '在攻玉中添加实验资源后，即可在这里查看。'} />
+          hint={query ? '可以换个资源名称或标签再试。' : '历史实验资源现为只读，完整资料与附件可在攻玉网页端导出 ZIP。'} />
       )}
       {state.data?.resource && (
         <>

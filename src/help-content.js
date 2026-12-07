@@ -181,7 +181,7 @@ export const HELP_PLUGIN_CAPABILITIES = [
   {
     id: 'lab-resources',
     title: '实验资源台账（jadense_lab_resources）',
-    body: '在「云存储 → 实验资源」按名称检索并查看仪器、试剂或数据集详情；也可在对话中让 AI 查询、新增或按版本记录安全更新个人实验资源。',
+    body: '在「云存储 → 实验资源」按名称检索并只读查看历史仪器、试剂或数据集详情；对话中也可让 AI 通过 jadense_lab_resources 查询与读取。实验资源已停止新增与编辑，如需完整保存记录与附件，请前往攻玉网页端「历史资料迁移」导出 ZIP。',
     action: { label: '查看实验资源', target: { tab: '云存储', storage: '实验资源' } },
   },
 ]

@@ -140,7 +140,7 @@ export function parseAccountImageCatalog(payload) {
   const notice = available.length
     ? ''
     : planLocked.length
-      ? '当前账号暂无已解锁的攻玉图像模型，升级订阅可解锁更多模型。'
+      ? '当前账号暂无可用的攻玉图像模型，请检查账号权限或前往攻玉查看。'
       : '当前账号暂无可用的攻玉图像模型。'
 
   return {

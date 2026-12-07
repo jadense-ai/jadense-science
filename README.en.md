@@ -184,7 +184,7 @@ The Figure Library includes **eight original bilingual figure templates** pre-si
 | --- | --- | --- |
 | **Local-first workflow (Default)** | No extra setup | PDF parsing, single-column reflow, highlights, Markdown notes, and PNG / SVG / PDF exports run completely offline on your computer. Literature search, metadata lookup, and GitHub skill downloads connect directly from your machine to those public websites. |
 | **Bring Your Own Key (BYOK)** | Chat uses your DSH model; for AI bitmap images, add OpenAI Images, Seedream, or Gemini keys under **Settings → Image Models** (pick the default under **Settings → Tool Management → Scientific Figures**) | API keys are stored encrypted in your OS credential store (never exposed in plaintext to the UI or model). Requests go straight to your chosen provider, with **no automatic retries on failed paid image calls** to avoid duplicate charges. |
-| **Optional Jadense Account** | Sign in under **Settings → Connect Jadense** (currently serving [Jadense China](https://jadense.cn)) | Access permitted account chat/image models, personal cloud drive, saved papers, subscriber skill mirrors, and resumable cloud-to-local project downloads. Disconnecting has zero effect on local features. |
+| **Optional Jadense Account** | Sign in under **Settings → Connect Jadense** (currently serving [Jadense China](https://jadense.cn)) | Access permitted account chat/image models, personal cloud drive, saved papers, 10 daily signed-in skill CDN mirror downloads, and resumable cloud-to-local project downloads. Disconnecting has zero effect on local features. |
 
 **Where your local files are stored (plain, portable files you can back up anytime):**
 
@@ -231,9 +231,9 @@ npm pack
 | `jadense_paper_audit` | Run deterministic 12-axis consistency &amp; statistics sweeps, DOI/reference checks, and double-blind or rebuttal pre-submission audits | Pure local Node auditing; online verification can be disabled and unpublished prose is never sent verbatim |
 | `jadense_plotfig_generate` | Generate bitmap elements in the workspace through an account image model or BYOK provider | Returns a local asset path for the drawing script. The user decides whether to retry a failed paid request |
 | `jadense_search_skills` | Browse and search the open-source research skill catalog | Read-only public catalog query |
-| `jadense_install_skill` | Install a skill into the current workspace or globally | Overwriting an existing skill requires user `approval`; CDN mirror checks subscriber status |
+| `jadense_install_skill` | Install a skill into the current workspace or globally | Overwriting an existing skill requires user `approval`; fast CDN mirrors allow 10 daily downloads per signed-in account (Beijing calendar day, shared with the website) |
 | `jadense_cloud_files` | Browse, upload, and download personal Jadense cloud files | Requires explicit account sign-in; local file access confined to authorized workspaces |
-| `jadense_lab_resources` | Read and update personal cloud lab resource records | Requires explicit account sign-in with version checks to prevent concurrent overwrites |
+| `jadense_lab_resources` | Read-only queries for personal historical cloud lab resource records | Requires explicit account sign-in; read-only (export full records and attachments as ZIP on Jadense web) |
 
 </details>
 

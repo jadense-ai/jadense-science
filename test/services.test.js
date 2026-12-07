@@ -550,3 +550,45 @@ test('科研演示只提供技能指导，文献库 RPC 校验工作区边界并
     /未在当前 DSH 工作区或会话中授权/,
   )
 })
+
+test('实验资源工具与服务仅开放只读查询，写操作本地拦截且不发起网络请求', async () => {
+  const calls = []
+  const account = {
+    async authorizedFetch(path, init, scope) {
+      calls.push({ path, init, scope })
+      if (path.includes('id=res-1')) return Response.json({ resource: { id: 'res-1', name: '光谱仪' }, content: '# 光谱仪' })
+      return Response.json({ items: [{ id: 'res-1', name: '光谱仪' }] })
+    },
+  }
+  const tools = new Map()
+  const ctx = {
+    tools: { register(def) { tools.set(def.name, def); return () => {} } },
+    effect() {},
+    get: () => undefined,
+  }
+  const services = new Services(ctx, account, '')
+  registerTools(ctx, services)
+
+  const labTool = tools.get('jadense_lab_resources')
+  assert.ok(labTool)
+  assert.deepEqual(labTool.parameters.properties.action.enum, ['list', 'read'])
+  assert.equal(Object.hasOwn(labTool.parameters.properties, 'content'), false)
+  assert.equal(Object.hasOwn(labTool.parameters.properties, 'baseVersion'), false)
+  assert.match(labTool.description, /只读/)
+
+  const listed = await services.run('lab', { action: 'list', query: '光谱' })
+  assert.equal(listed.items.length, 1)
+  const detail = await services.run('lab', { action: 'read', id: 'res-1' })
+  assert.equal(detail.resource.id, 'res-1')
+  assert.equal(calls.length, 2)
+  assert.ok(calls.every(call => call.init.method === 'GET' && call.scope === 'lab:read'))
+
+  for (const action of ['create', 'update', 'delete']) {
+    await assert.rejects(
+      services.run('lab', { action, id: 'res-1', content: '# x', baseVersion: '1' }),
+      { status: 403, code: 'LAB_RESOURCE_RETIRED_READ_ONLY', message: /只读|停止新增/ },
+    )
+  }
+  assert.equal(calls.length, 2, '已退役的实验资源写操作应在本地直接拒绝，不发送请求')
+  await assert.rejects(services.run('lab', { action: 'other' }), /未知实验资源操作/)
+})

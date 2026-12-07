@@ -190,9 +190,9 @@ export default {
       title: 'Research workshop: open skills, cloud drive & lab resources',
       intro: 'Click the microscope icon in the conversation header to open Research Workshop on the right, organized into three top tabs: Skills, Cloud Storage, and Account.',
       sections: [
-        ['Install open research skills (Skills: Home | Open source)', 'Browse or search open-source skills for systematic screening, statistical checks, or domain analyses. Choose <strong>Current project</strong> (<code>.dsh/skills/</code>) or <strong>DSH Global</strong> (<code>$DSH_HOME/skills/</code>), then pick Direct download or Ask AI to install. Public skills download directly from GitHub by default; cards with the jade lightning badge also offer subscriber CDN mirrors.'],
+        ['Install open research skills (Skills: Home | Open source)', 'Browse or search open-source skills for systematic screening, statistical checks, or domain analyses. Choose <strong>Current project</strong> (<code>.dsh/skills/</code>) or <strong>DSH Global</strong> (<code>$DSH_HOME/skills/</code>), then pick Direct download or Ask AI to install. Public skills download directly from GitHub by default; cards with the jade lightning badge also offer fast CDN mirrors (10 daily downloads per signed-in account, Beijing calendar day, shared with the website).'],
         ['Personal cloud drive & paper favorites (Cloud Storage: Files | Favorites)', 'After connecting an optional Jadense account, upload or download files between your workspace and personal cloud drive, or open Paper Favorites to download PDFs and import entries directly into your library.'],
-        ['Lab resource ledger (Cloud Storage: Lab resources)', 'Search instruments, reagents, or dataset notes by name, or let the agent query, create, and safely update entries via <code>jadense_lab_resources</code> with optimistic version checks.'],
+        ['Historical lab resource ledger (Cloud Storage: Lab resources)', 'Read-only search of historical instruments, reagents, or dataset notes by name, or let the agent query and read entries via <code>jadense_lab_resources</code>. Creating and editing lab resources has been retired; export full records and attachments as ZIP on Jadense web.'],
       ],
       images: ['favorites'],
       prompts: [
@@ -202,7 +202,7 @@ export default {
     {
       id: 'account', group: 'ecosystem',
       title: 'Connect a Jadense account & capability boundaries',
-      intro: 'All core research capabilities run locally offline by default. Connect a Jadense account only when you want Jadense chat/image models, cloud files, subscriber CDN mirrors, or cloud project transfers.',
+      intro: 'All core research capabilities run locally offline by default. Connect a Jadense account only when you want Jadense chat/image models, cloud files, daily CDN skill mirrors, or cloud project transfers.',
       visuals: ['boundaryMatrix'],
       steps: [
         'Open <strong>Settings → Connect Jadense</strong> or <strong>Research Workshop → Account</strong> and click <strong>Connect account</strong>. Your system browser opens Jadense China (<code>jadense.cn</code>) for sign-in and authorization.',

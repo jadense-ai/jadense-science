@@ -86,12 +86,12 @@ test('Bilingual HTML is complete, public, linked symmetrically and independent o
       assert.equal(elements(mapEl, 'button').filter(el => el.hasAttribute('data-spot-trigger')).length, 6)
       for (const cmd of SCIENCE_COMMANDS) assert.ok(rawHtml.includes(cmd.slashTrigger), `${page} missing ${cmd.slashTrigger}`)
       for (const src of SCHOLAR_SOURCES) assert.ok(rawHtml.includes(src.name), `${page} missing scholar source ${src.name}`)
-      assert.doesNotMatch(rawHtml, /绘图配置|新会话默认科研模式|六个学术来源|Search six academic sources|Image configuration/)
+      assert.doesNotMatch(rawHtml, /绘图配置|新会话默认科研模式|六个学术来源|Search six academic sources|Image configuration|攻玉付费会员 CDN|会员技能 CDN 镜像|会员技能镜像|subscriber CDN mirrors|订阅锁定图像模型/)
       const guideShots = new Set(elements(doc, 'img').map(img => img.getAttribute('src')).filter(src => src?.includes('screenshots/')))
       assert.equal(guideShots.size, 3, `${page} should only embed verified current screenshots`)
     }
     if (file === 'features.html') {
-      assert.doesNotMatch(rawHtml, /绘图配置|九项受控 Agent 工具|Nine tools available|六个学术来源/)
+      assert.doesNotMatch(rawHtml, /绘图配置|九项受控 Agent 工具|Nine tools available|六个学术来源|会员可选技能 CDN 镜像|会员可选带闪电标记的 CDN 镜像|CDN 核验会员资格|subscriber CDN mirrors|subscriber verification for CDN|读写个人云端实验资源台账|Read and update personal cloud lab/)
       const toolRows = elements(doc.getElementById('agent-tools'), 'tbody')[0]
       assert.equal(elements(toolRows, 'tr').length, 10, `${page} should list all 10 controlled Agent tools`)
       assert.ok(toolRows.textContent.includes('jadense_plotfig_generate'))
