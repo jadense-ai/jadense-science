@@ -141,6 +141,8 @@ export function apply(ctx) {
   ctx.connection.fetch.register({
     path: '/api/jadensePlotfig/asset',
     methods: ['GET'],
+    // DSH 0.2.2 otherwise attaches a stream body to GET, which Request rejects.
+    requestBody: 'buffered',
     async fetch(request) {
       try {
         const { searchParams } = new URL(request.url, 'http://127.0.0.1')
