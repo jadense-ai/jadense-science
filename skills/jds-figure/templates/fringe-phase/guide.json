@@ -1,0 +1,77 @@
+{
+  "id": "fringe-phase",
+  "discipline": {
+    "id": "physics",
+    "en": "Physics & Optics",
+    "zh": "物理与光学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "双光束干涉与相位移动",
+  "question": "光程差怎样移动干涉条纹",
+  "composition": "a 交叉平面波。b 相位差。c 相位差。d 相对强度。e 可见度。等振幅时 I = (1 + cos φ)/2。可见度曲线采用振幅比为 r 的相干光束。 教学示意与模拟数据。",
+  "slots": "相位、光程差、振幅比和相机强度",
+  "avoid": "条纹可见度与相位不能互换",
+  "code": "../atlas/physics.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "双光束干涉与相位移动，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 相位、光程差、振幅比和相机强度 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Crossing plane waves. b, Phase offset. c, Phase offset. d, Relative intensity. e, Visibility. Equal amplitudes give I = (1 + cos φ)/2. The visibility curve assumes coherent beams with amplitude ratio r. Synthetic data and schematic illustrations.",
+    "zh": "a 交叉平面波。b 相位差。c 相位差。d 相对强度。e 可见度。等振幅时 I = (1 + cos φ)/2。可见度曲线采用振幅比为 r 的相干光束。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.366,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.687,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.006,
+      "y": 0.516
+    },
+    {
+      "letter": "e",
+      "x": 0.666,
+      "y": 0.516
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Phase shifts in two-beam interference"
+}

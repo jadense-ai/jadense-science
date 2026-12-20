@@ -1,0 +1,176 @@
+{
+  "id": "conf-neurips-2026-main",
+  "name": "NeurIPS 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "NeurIPS 2026 · Main Track · 正文图",
+  "columnWidthsMm": {
+    "single": 139.7,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "review",
+    "notes": "作者对图件等全部内容负责。研究方法中重大、原创或非常规的 AI 使用应在方法中披露。装饰图的具体许可另核。"
+  },
+  "notes": [
+    "使用本届匿名样式，正文 9 页含图表。图注放在图下，线条要清晰，黑白打印也应能理解。"
+  ],
+  "sources": [
+    {
+      "url": "https://neurips.cc/Conferences/2026/MainTrackHandbook",
+      "scope": "Author instructions · Main Track / formatting / AI policy"
+    },
+    {
+      "url": "https://media.neurips.cc/Conferences/NeurIPS2026/Formatting_Instructions_For_NeurIPS_2026.zip",
+      "scope": "neurips_2026.sty / Figures"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "NeurIPS 2026 · Main Track · 正文图",
+      "level": "recommended",
+      "condition": "单栏版心宽 5.5 in × 25.4 mm/in",
+      "details": {
+        "single": 139.7,
+        "double": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "NeurIPS 2026 · Main Track · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 139.7
+        },
+        "double": {
+          "max": null
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "NeurIPS 2026 · Main Track · 正文图",
+      "level": "required",
+      "condition": "图号与图注紧跟图形，前后各留一行",
+      "details": {
+        "position": "below",
+        "sequential": true
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "NeurIPS 2026 · Main Track · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "使用本届匿名样式，正文 9 页含图表。图注放在图下，线条要清晰，黑白打印也应能理解。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "NeurIPS 2026 · Main Track · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "使用本届终稿样式，正文上限 10 页。图注留在图下，复核彩色与黑白版本。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "NeurIPS 2026 · Main Track · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "review",
+        "notes": "作者对图件等全部内容负责。研究方法中重大、原创或非常规的 AI 使用应在方法中披露。装饰图的具体许可另核。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "series": "neurips",
+  "year": 2026,
+  "track": "Main Track",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "使用本届终稿样式，正文上限 10 页。图注留在图下，复核彩色与黑白版本。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 139.7
+    },
+    "double": {
+      "max": null
+    }
+  }
+}

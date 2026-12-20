@@ -1,0 +1,116 @@
+{
+  "id": "conf-ndss-2026-main",
+  "name": "NDSS 2026",
+  "stage": "review",
+  "scope": "NDSS 2026 · Technical Papers · 正文图",
+  "columnWidthsMm": {
+    "single": 88.57,
+    "double": 181.35
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "CFP 单栏上限 3.5 in，使用双栏 US Letter。建议非照片图用矢量格式，图注置于图后并检查黑白打印效果。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.ndss-symposium.org/ndss2026/submissions/call-for-papers/",
+      "scope": "Author instructions · Technical Papers / formatting"
+    },
+    {
+      "url": "https://www.ndss-symposium.org/ndss2026/submissions/templates/",
+      "scope": "Paper Formatting Instructions · IEEEtran-4.cls"
+    },
+    {
+      "url": "https://www.ndss-symposium.org/wp-content/uploads/bare_conf_NDSS2026.pdf",
+      "scope": "NDSS paper template · figures"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "review",
+      "appliesTo": "NDSS 2026 · Technical Papers · 正文图",
+      "level": "recommended",
+      "condition": "模板单栏 21 pc、版心 43 pc，按 1 pc = 12 TeX pt、72.27 pt/in 换算",
+      "details": {
+        "single": 88.57,
+        "double": 181.35
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": "review",
+      "appliesTo": "NDSS 2026 · Technical Papers · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 88.57
+        },
+        "double": {
+          "max": 181.35
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "NDSS 2026 · Technical Papers · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "CFP 单栏上限 3.5 in，使用双栏 US Letter。建议非照片图用矢量格式，图注置于图后并检查黑白打印效果。"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "series": "ndss",
+  "year": 2026,
+  "track": "Technical Papers",
+  "stages": [
+    "review"
+  ],
+  "widthRangeMm": {
+    "single": {
+      "max": 88.57
+    },
+    "double": {
+      "max": 181.35
+    }
+  }
+}

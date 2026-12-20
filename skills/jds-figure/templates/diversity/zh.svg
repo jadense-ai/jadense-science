@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>三类生境的群落多样性</title>
+  <desc>a 类群计数。b 相对丰度。c 物种丰富度。d 香农指数。矩阵为 16 个类群的计数。排序曲线使用相对丰度，丰富度为非零物种数，香农指数采用自然对数。 教学示意与模拟数据。</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · 类群计数">
+  <g id="diversity-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="diversity-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">丰度</text>
+  <path id="diversity-shape-3" d="M132 57 L159.94 57 L159.94 100 L132 100 Z M132 102 L159.94 102 L159.94 145 L132 145 Z M132 147 L159.94 147 L159.94 190 L132 190 Z" fill="#271d53" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-4" d="M161.94 57 L189.88 57 L189.88 100 L161.94 100 Z" fill="#284884" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-5" d="M191.88 57 L219.81 57 L219.81 100 L191.88 100 Z" fill="#257094" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-6" d="M221.81 57 L249.75 57 L249.75 100 L221.81 100 Z" fill="#218c95" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-7" d="M251.75 57 L279.69 57 L279.69 100 L251.75 100 Z" fill="#40a8a0" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-8" d="M281.69 57 L309.63 57 L309.63 100 L281.69 100 Z" fill="#5cb9ab" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-9" d="M311.63 57 L339.56 57 L339.56 100 L311.63 100 Z" fill="#78c9b5" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-10" d="M341.56 57 L369.5 57 L369.5 100 L341.56 100 Z M461.31 102 L489.25 102 L489.25 145 L461.31 145 Z" fill="#94d8be" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-11" d="M371.5 57 L399.44 57 L399.44 100 L371.5 100 Z M491.25 102 L519.19 102 L519.19 145 L491.25 145 Z" fill="#a3dcc0" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-12" d="M401.44 57 L429.38 57 L429.38 100 L401.44 100 Z" fill="#aadec2" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-13" d="M431.38 57 L459.31 57 L459.31 100 L431.38 100 Z" fill="#bfe5c6" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-14" d="M461.31 57 L489.25 57 L489.25 100 L461.31 100 Z M491.25 57 L519.19 57 L519.19 100 L491.25 100 Z M521.19 57 L549.12 57 L549.12 100 L521.19 100 Z M551.13 57 L579.06 57 L579.06 100 L551.13 100 Z M581.06 57 L609 57 L609 100 L581.06 100 Z" fill="#cde9c8" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-15" d="M161.94 102 L189.88 102 L189.88 145 L161.94 145 Z" fill="#283c76" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-16" d="M191.88 102 L219.81 102 L219.81 145 L191.88 145 Z" fill="#285491" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-17" d="M221.81 102 L249.75 102 L249.75 145 L221.81 145 Z M341.56 147 L369.5 147 L369.5 190 L341.56 190 Z" fill="#256c94" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-18" d="M251.75 102 L279.69 102 L279.69 145 L251.75 145 Z" fill="#238095" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-19" d="M281.69 102 L309.63 102 L309.63 145 L281.69 145 Z" fill="#219095" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-20" d="M311.63 102 L339.56 102 L339.56 145 L311.63 145 Z" fill="#32a09b" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-21" d="M341.56 102 L369.5 102 L369.5 145 L341.56 145 Z" fill="#4eb0a6" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-22" d="M371.5 102 L399.44 102 L399.44 145 L371.5 145 Z" fill="#63bdad" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-23" d="M401.44 102 L429.38 102 L429.38 145 L401.44 145 Z" fill="#71c5b2" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-24" d="M431.38 102 L459.31 102 L459.31 145 L431.38 145 Z" fill="#7fcdb7" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-25" d="M521.19 102 L549.12 102 L549.12 145 L521.19 145 Z M551.12 102 L579.06 102 L579.06 145 L551.12 145 Z M581.06 102 L609 102 L609 145 L581.06 145 Z M431.38 147 L459.31 147 L459.31 190 L431.38 190 Z M461.31 147 L489.25 147 L489.25 190 L461.31 190 Z M491.25 147 L519.19 147 L519.19 190 L491.25 190 Z M521.19 147 L549.12 147 L549.12 190 L521.19 190 Z M551.12 147 L579.06 147 L579.06 190 L551.12 190 Z M581.06 147 L609 147 L609 190 L581.06 190 Z" fill="#fff8d1" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-26" d="M161.94 147 L189.88 147 L189.88 190 L161.94 190 Z" fill="#272961" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-27" d="M191.88 147 L219.81 147 L219.81 190 L191.88 190 Z" fill="#27356e" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-28" d="M221.81 147 L249.75 147 L249.75 190 L221.81 190 Z" fill="#28447f" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-29" d="M251.75 147 L279.69 147 L279.69 190 L251.75 190 Z" fill="#284c88" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-30" d="M281.69 147 L309.63 147 L309.63 190 L281.69 190 Z" fill="#285894" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-31" d="M311.63 147 L339.56 147 L339.56 190 L311.63 190 Z" fill="#276094" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-32" d="M371.5 147 L399.44 147 L399.44 190 L371.5 190 Z" fill="#247494" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-33" d="M401.44 147 L429.38 147 L429.38 190 L401.44 190 Z" fill="#237c95" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="diversity-text-34" x="75" y="83.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#2863a2">林地</text>
+  <text id="diversity-text-35" x="75" y="128.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#c34d32">草甸</text>
+  <text id="diversity-text-36" x="75" y="173.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#007e79">湿地</text>
+  <text id="diversity-text-37" x="147" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">A</text>
+  <text id="diversity-text-38" x="176.94" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">B</text>
+  <text id="diversity-text-39" x="206.88" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">C</text>
+  <text id="diversity-text-40" x="236.82" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">D</text>
+  <text id="diversity-text-41" x="266.76" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">E</text>
+  <text id="diversity-text-42" x="296.70000000000005" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">F</text>
+  <text id="diversity-text-43" x="326.64" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">G</text>
+  <text id="diversity-text-44" x="356.58000000000004" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">H</text>
+  <text id="diversity-text-45" x="386.52" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">I</text>
+  <text id="diversity-text-46" x="416.46000000000004" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">J</text>
+  <text id="diversity-text-47" x="446.40000000000003" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">K</text>
+  <text id="diversity-text-48" x="476.34000000000003" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">L</text>
+  <text id="diversity-text-49" x="506.28000000000003" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">M</text>
+  <text id="diversity-text-50" x="536.22" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">N</text>
+  <text id="diversity-text-51" x="566.1600000000001" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">O</text>
+  <text id="diversity-text-52" x="596.1" y="216.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">P</text>
+  <path id="diversity-shape-53" d="M185 239 L191.25 239 L191.25 248 L185 248 Z" fill="#fff8d1" fill-rule="evenodd" stroke="#fff8d1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-54" d="M191.25 239 L197.5 239 L197.5 248 L191.25 248 Z" fill="#f8f6d0" fill-rule="evenodd" stroke="#f8f6d0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-55" d="M197.5 239 L203.75 239 L203.75 248 L197.5 248 Z" fill="#f1f4ce" fill-rule="evenodd" stroke="#f1f4ce" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-56" d="M203.75 239 L210 239 L210 248 L203.75 248 Z" fill="#eaf2cd" fill-rule="evenodd" stroke="#eaf2cd" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-57" d="M210 239 L216.25 239 L216.25 248 L210 248 Z" fill="#e3efcc" fill-rule="evenodd" stroke="#e3efcc" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-58" d="M216.25 239 L222.5 239 L222.5 248 L216.25 248 Z" fill="#dbedcb" fill-rule="evenodd" stroke="#dbedcb" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-59" d="M222.5 239 L228.75 239 L228.75 248 L222.5 248 Z" fill="#d4ebc9" fill-rule="evenodd" stroke="#d4ebc9" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-60" d="M228.75 239 L235 239 L235 248 L228.75 248 Z" fill="#cde9c8" fill-rule="evenodd" stroke="#cde9c8" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-61" d="M235 239 L241.25 239 L241.25 248 L235 248 Z" fill="#bfe5c6" fill-rule="evenodd" stroke="#bfe5c6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-62" d="M241.25 239 L247.5 239 L247.5 248 L241.25 248 Z" fill="#b8e2c4" fill-rule="evenodd" stroke="#b8e2c4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-63" d="M247.5 239 L253.75 239 L253.75 248 L247.5 248 Z" fill="#b1e0c3" fill-rule="evenodd" stroke="#b1e0c3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-64" d="M253.75 239 L260 239 L260 248 L253.75 248 Z" fill="#aadec2" fill-rule="evenodd" stroke="#aadec2" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-65" d="M260 239 L266.25 239 L266.25 248 L260 248 Z" fill="#a3dcc0" fill-rule="evenodd" stroke="#a3dcc0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-66" d="M266.25 239 L272.5 239 L272.5 248 L266.25 248 Z" fill="#9bdabf" fill-rule="evenodd" stroke="#9bdabf" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-67" d="M272.5 239 L278.75 239 L278.75 248 L272.5 248 Z" fill="#94d8be" fill-rule="evenodd" stroke="#94d8be" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-68" d="M278.75 239 L285 239 L285 248 L278.75 248 Z" fill="#8dd5bc" fill-rule="evenodd" stroke="#8dd5bc" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-69" d="M285 239 L291.25 239 L291.25 248 L285 248 Z" fill="#86d1ba" fill-rule="evenodd" stroke="#86d1ba" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-70" d="M291.25 239 L297.5 239 L297.5 248 L291.25 248 Z" fill="#7fcdb7" fill-rule="evenodd" stroke="#7fcdb7" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-71" d="M297.5 239 L303.75 239 L303.75 248 L297.5 248 Z" fill="#78c9b5" fill-rule="evenodd" stroke="#78c9b5" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-72" d="M303.75 239 L310 239 L310 248 L303.75 248 Z" fill="#71c5b2" fill-rule="evenodd" stroke="#71c5b2" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-73" d="M310 239 L316.25 239 L316.25 248 L310 248 Z" fill="#6ac1b0" fill-rule="evenodd" stroke="#6ac1b0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-74" d="M316.25 239 L322.5 239 L322.5 248 L316.25 248 Z" fill="#63bdad" fill-rule="evenodd" stroke="#63bdad" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-75" d="M322.5 239 L328.75 239 L328.75 248 L322.5 248 Z" fill="#5cb9ab" fill-rule="evenodd" stroke="#5cb9ab" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-76" d="M328.75 239 L335 239 L335 248 L328.75 248 Z" fill="#4eb0a6" fill-rule="evenodd" stroke="#4eb0a6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-77" d="M335 239 L341.25 239 L341.25 248 L335 248 Z" fill="#47aca3" fill-rule="evenodd" stroke="#47aca3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-78" d="M341.25 239 L347.5 239 L347.5 248 L341.25 248 Z" fill="#40a8a0" fill-rule="evenodd" stroke="#40a8a0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-79" d="M347.5 239 L353.75 239 L353.75 248 L347.5 248 Z" fill="#39a49e" fill-rule="evenodd" stroke="#39a49e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-80" d="M353.75 239 L360 239 L360 248 L353.75 248 Z" fill="#32a09b" fill-rule="evenodd" stroke="#32a09b" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-81" d="M360 239 L366.25 239 L366.25 248 L360 248 Z" fill="#2b9c99" fill-rule="evenodd" stroke="#2b9c99" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-82" d="M366.25 239 L372.5 239 L372.5 248 L366.25 248 Z" fill="#249896" fill-rule="evenodd" stroke="#249896" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-83" d="M372.5 239 L378.75 239 L378.75 248 L372.5 248 Z" fill="#209495" fill-rule="evenodd" stroke="#209495" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-84" d="M378.75 239 L385 239 L385 248 L378.75 248 Z" fill="#219095" fill-rule="evenodd" stroke="#219095" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-85" d="M385 239 L391.25 239 L391.25 248 L385 248 Z" fill="#218c95" fill-rule="evenodd" stroke="#218c95" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-86" d="M391.25 239 L397.5 239 L397.5 248 L391.25 248 Z" fill="#228895" fill-rule="evenodd" stroke="#228895" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-87" d="M397.5 239 L403.75 239 L403.75 248 L397.5 248 Z" fill="#228495" fill-rule="evenodd" stroke="#228495" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-88" d="M403.75 239 L410 239 L410 248 L403.75 248 Z" fill="#238095" fill-rule="evenodd" stroke="#238095" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-89" d="M410 239 L416.25 239 L416.25 248 L410 248 Z" fill="#237c95" fill-rule="evenodd" stroke="#237c95" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-90" d="M416.25 239 L422.5 239 L422.5 248 L416.25 248 Z" fill="#247494" fill-rule="evenodd" stroke="#247494" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-91" d="M422.5 239 L428.75 239 L428.75 248 L422.5 248 Z" fill="#257094" fill-rule="evenodd" stroke="#257094" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-92" d="M428.75 239 L435 239 L435 248 L428.75 248 Z" fill="#256c94" fill-rule="evenodd" stroke="#256c94" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-93" d="M435 239 L441.25 239 L441.25 248 L435 248 Z" fill="#266894" fill-rule="evenodd" stroke="#266894" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-94" d="M441.25 239 L447.5 239 L447.5 248 L441.25 248 Z" fill="#266494" fill-rule="evenodd" stroke="#266494" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-95" d="M447.5 239 L453.75 239 L453.75 248 L447.5 248 Z" fill="#276094" fill-rule="evenodd" stroke="#276094" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-96" d="M453.75 239 L460 239 L460 248 L453.75 248 Z" fill="#275c94" fill-rule="evenodd" stroke="#275c94" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-97" d="M460 239 L466.25 239 L466.25 248 L460 248 Z" fill="#285894" fill-rule="evenodd" stroke="#285894" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-98" d="M466.25 239 L472.5 239 L472.5 248 L466.25 248 Z" fill="#285491" fill-rule="evenodd" stroke="#285491" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-99" d="M472.5 239 L478.75 239 L478.75 248 L472.5 248 Z" fill="#28508c" fill-rule="evenodd" stroke="#28508c" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-100" d="M478.75 239 L485 239 L485 248 L478.75 248 Z" fill="#284c88" fill-rule="evenodd" stroke="#284c88" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-101" d="M485 239 L491.25 239 L491.25 248 L485 248 Z" fill="#284884" fill-rule="evenodd" stroke="#284884" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-102" d="M491.25 239 L497.5 239 L497.5 248 L491.25 248 Z" fill="#28447f" fill-rule="evenodd" stroke="#28447f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-103" d="M497.5 239 L503.75 239 L503.75 248 L497.5 248 Z" fill="#28407b" fill-rule="evenodd" stroke="#28407b" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-104" d="M503.75 239 L510 239 L510 248 L503.75 248 Z" fill="#283c76" fill-rule="evenodd" stroke="#283c76" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-105" d="M510 239 L516.25 239 L516.25 248 L510 248 Z" fill="#27356e" fill-rule="evenodd" stroke="#27356e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-106" d="M516.25 239 L522.5 239 L522.5 248 L516.25 248 Z" fill="#273169" fill-rule="evenodd" stroke="#273169" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-107" d="M522.5 239 L528.75 239 L528.75 248 L522.5 248 Z" fill="#272d65" fill-rule="evenodd" stroke="#272d65" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-108" d="M528.75 239 L535 239 L535 248 L528.75 248 Z" fill="#272961" fill-rule="evenodd" stroke="#272961" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-109" d="M535 239 L541.25 239 L541.25 248 L535 248 Z" fill="#27255c" fill-rule="evenodd" stroke="#27255c" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-110" d="M541.25 239 L547.5 239 L547.5 248 L541.25 248 Z" fill="#272158" fill-rule="evenodd" stroke="#272158" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-111" d="M547.5 239 L553.75 239 L553.75 248 L547.5 248 Z" fill="#271d53" fill-rule="evenodd" stroke="#271d53" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="diversity-shape-112" d="M553.75 239 L560 239 L560 248 L553.75 248 Z" fill="#27194f" fill-rule="evenodd" stroke="#27194f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="diversity-text-113" x="185" y="265.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <text id="diversity-text-114" x="560" y="265.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <text id="diversity-text-115" x="372.5" y="265.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">计数 (平方根色阶)</text>
+  </g>
+  <g id="import-group-115" aria-label="B · 相对丰度">
+  <g id="diversity-text-116">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="656" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="diversity-text-117" x="679" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">相对丰度</text>
+  <g id="diversity-connector-118">
+    <path d="M 692 243 L 697 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-119" x="688" y="247.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="diversity-connector-120">
+    <path d="M 697 200 L 1097 200" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-121">
+    <path d="M 692 200 L 697 200" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-122" x="688" y="204.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.1</text>
+  <g id="diversity-connector-123">
+    <path d="M 697 157 L 1097 157" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-124">
+    <path d="M 692 157 L 697 157" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-125" x="688" y="161.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.2</text>
+  <g id="diversity-connector-126">
+    <path d="M 697 114 L 1097 114" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-127">
+    <path d="M 692 114 L 697 114" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-128" x="688" y="118.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.3</text>
+  <g id="diversity-connector-129">
+    <path d="M 697 71.00000000000003 L 1097 71.00000000000003" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-130">
+    <path d="M 692 71.00000000000003 L 697 71.00000000000003" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-131" x="688" y="75.55000000000003" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.4</text>
+  <g id="diversity-connector-132">
+    <path d="M 697 71 L 697 243" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-133">
+    <path d="M 697 243 L 1097 243" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-134">
+    <path d="M 697 243 L 697 248" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-135" x="697" y="264.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="diversity-connector-136">
+    <path d="M 777 243 L 777 248" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-137" x="777" y="264.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="diversity-connector-138">
+    <path d="M 883.6666666666666 243 L 883.6666666666666 248" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-139" x="883.6666666666666" y="264.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="diversity-connector-140">
+    <path d="M 990.3333333333333 243 L 990.3333333333333 248" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-141" x="990.3333333333333" y="264.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <g id="diversity-connector-142">
+    <path d="M 1097 243 L 1097 248" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-143" x="1097" y="264.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">16</text>
+  <text id="diversity-text-144" x="897" y="286.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">物种排序</text>
+  <g id="diversity-connector-145">
+    <path d="M 683 43 L 705 43" fill="none" stroke="#2863a2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-146" x="711" y="47.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">林地</text>
+  <g id="diversity-connector-147">
+    <path d="M 818 43 L 840 43" fill="none" stroke="#c34d32" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6.300000000000001 4.2" />
+  </g>
+  <text id="diversity-text-148" x="846" y="47.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">草甸</text>
+  <g id="diversity-connector-149">
+    <path d="M 953 43 L 975 43" fill="none" stroke="#007e79" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-150" x="981" y="47.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">湿地</text>
+  <path id="diversity-shape-151" d="M697 102.92 L723.67 148.53 L750.33 181.11 L777 200.65 L803.67 215.31 L830.33 223.45 L857 229.97 L883.67 234.86 L910.33 236.49 L937 238.11 L963.67 239.74 L990.33 241.37 L1017 241.37 L1043.67 241.37 L1070.33 241.37 L1097 241.37" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="diversity-shape-152">
+    <ellipse cx="697" cy="102.92424242424244" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-153">
+    <ellipse cx="723.6666666666666" cy="148.53030303030303" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-154">
+    <ellipse cx="750.3333333333334" cy="181.10606060606062" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-155">
+    <ellipse cx="777" cy="200.65151515151516" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-156">
+    <ellipse cx="803.6666666666666" cy="215.31060606060606" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-157">
+    <ellipse cx="830.3333333333334" cy="223.45454545454547" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-158">
+    <ellipse cx="857" cy="229.96969696969697" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-159">
+    <ellipse cx="883.6666666666666" cy="234.8560606060606" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-160">
+    <ellipse cx="910.3333333333334" cy="236.4848484848485" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-161">
+    <ellipse cx="937" cy="238.11363636363637" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-162">
+    <ellipse cx="963.6666666666667" cy="239.74242424242425" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-163">
+    <ellipse cx="990.3333333333333" cy="241.37121212121212" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-164">
+    <ellipse cx="1017" cy="241.37121212121212" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-165">
+    <ellipse cx="1043.6666666666667" cy="241.37121212121212" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-166">
+    <ellipse cx="1070.3333333333333" cy="241.37121212121212" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-167">
+    <ellipse cx="1097" cy="241.37121212121212" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <path id="diversity-shape-168" d="M697 142.78 L723.67 164.92 L750.33 182.4 L777 196.39 L803.67 206.88 L830.33 215.03 L857 220.86 L883.67 226.69 L910.33 230.18 L937 232.51 L963.67 234.84 L990.33 237.17 L1017 238.34" fill="none" fill-rule="evenodd" stroke="#c34d32" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6.300000000000001 4.2" />
+  <g id="diversity-shape-169">
+    <ellipse cx="697" cy="142.78319783197833" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-170">
+    <ellipse cx="723.6666666666666" cy="164.92411924119241" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-171">
+    <ellipse cx="750.3333333333334" cy="182.40379403794037" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-172">
+    <ellipse cx="777" cy="196.38753387533876" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-173">
+    <ellipse cx="803.6666666666666" cy="206.87533875338755" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-174">
+    <ellipse cx="830.3333333333334" cy="215.03252032520325" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-175">
+    <ellipse cx="857" cy="220.8590785907859" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-176">
+    <ellipse cx="883.6666666666666" cy="226.68563685636857" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-177">
+    <ellipse cx="910.3333333333334" cy="230.18157181571814" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-178">
+    <ellipse cx="937" cy="232.5121951219512" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-179">
+    <ellipse cx="963.6666666666667" cy="234.84281842818427" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-180">
+    <ellipse cx="990.3333333333333" cy="237.17344173441734" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-181">
+    <ellipse cx="1017" cy="238.33875338753387" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="diversity-shape-182" d="M697 176.37 L723.67 182.57 L750.33 188.77 L777 194.96 L803.67 199.61 L830.33 204.26 L857 208.14 L883.67 212.01 L910.33 215.11 L937 218.21" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="diversity-shape-183">
+    <ellipse cx="697" cy="176.36936936936937" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-184">
+    <ellipse cx="723.6666666666666" cy="182.56756756756755" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-185">
+    <ellipse cx="750.3333333333334" cy="188.76576576576576" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-186">
+    <ellipse cx="777" cy="194.96396396396398" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-187">
+    <ellipse cx="803.6666666666666" cy="199.61261261261262" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-188">
+    <ellipse cx="830.3333333333334" cy="204.26126126126127" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-189">
+    <ellipse cx="857" cy="208.13513513513513" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-190">
+    <ellipse cx="883.6666666666666" cy="212.00900900900902" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-191">
+    <ellipse cx="910.3333333333334" cy="215.1081081081081" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="diversity-shape-192">
+    <ellipse cx="937" cy="218.2072072072072" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  </g>
+  <g id="import-group-192" aria-label="C · 物种丰富度">
+  <g id="diversity-text-193">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="332.2726168791743">c</tspan>
+    </text>
+  </g>
+  <text id="diversity-text-194" x="34" y="332.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">物种丰富度</text>
+  <g id="diversity-connector-195">
+    <path d="M 47 536 L 52 536" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-196" x="43" y="540.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="diversity-connector-197">
+    <path d="M 52 500.6 L 525 500.6" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-198">
+    <path d="M 47 500.6 L 52 500.6" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-199" x="43" y="505.15000000000003" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="diversity-connector-200">
+    <path d="M 52 465.2 L 525 465.2" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-201">
+    <path d="M 47 465.2 L 52 465.2" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-202" x="43" y="469.75" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="diversity-connector-203">
+    <path d="M 52 429.8 L 525 429.8" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-204">
+    <path d="M 47 429.8 L 52 429.8" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-205" x="43" y="434.35" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <g id="diversity-connector-206">
+    <path d="M 52 394.4 L 525 394.4" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-207">
+    <path d="M 47 394.4 L 52 394.4" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-208" x="43" y="398.95" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">16</text>
+  <g id="diversity-connector-209">
+    <path d="M 52 359 L 525 359" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-210">
+    <path d="M 47 359 L 52 359" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-211" x="43" y="363.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">20</text>
+  <g id="diversity-connector-212">
+    <path d="M 52 359 L 52 536" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-213">
+    <path d="M 52 536 L 525 536" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-214">
+    <path d="M 130.83333333333331 536 L 130.83333333333331 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-215" x="130.83333333333331" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">林地</text>
+  <g id="diversity-connector-216">
+    <path d="M 288.5 536 L 288.5 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-217" x="288.5" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">草甸</text>
+  <g id="diversity-connector-218">
+    <path d="M 446.1666666666667 536 L 446.1666666666667 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-219" x="446.1666666666667" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">湿地</text>
+  <g id="diversity-shape-220">
+    <rect x="93.83333333333331" y="394.4" width="74" height="141.60000000000002" rx="0" ry="0" fill="#8faecf" stroke="#2863a2" stroke-width="1" />
+  </g>
+  <text id="diversity-text-221" x="130.83333333333331" y="386.29999999999995" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">16</text>
+  <g id="diversity-shape-222">
+    <rect x="251.5" y="420.95" width="74" height="115.05000000000001" rx="0" ry="0" fill="#e0a294" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <text id="diversity-text-223" x="288.5" y="412.84999999999997" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">13</text>
+  <g id="diversity-shape-224">
+    <rect x="409.1666666666667" y="447.5" width="74" height="88.5" rx="0" ry="0" fill="#7abcb9" stroke="#007e79" stroke-width="1" />
+  </g>
+  <text id="diversity-text-225" x="446.1666666666667" y="439.4" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">10</text>
+  </g>
+  <g id="import-group-225" aria-label="D · 香农指数">
+  <g id="diversity-text-226">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="571" y="332.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="diversity-text-227" x="594" y="332.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">香农指数</text>
+  <g id="diversity-connector-228">
+    <path d="M 607 536 L 612 536" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-229" x="603" y="540.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="diversity-connector-230">
+    <path d="M 612 477 L 1085 477" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-231">
+    <path d="M 607 477 L 612 477" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-232" x="603" y="481.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="diversity-connector-233">
+    <path d="M 612 418 L 1085 418" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-234">
+    <path d="M 607 418 L 612 418" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-235" x="603" y="422.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="diversity-connector-236">
+    <path d="M 612 359 L 1085 359" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-237">
+    <path d="M 607 359 L 612 359" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-238" x="603" y="363.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <g id="diversity-connector-239">
+    <path d="M 612 359 L 612 536" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-240">
+    <path d="M 612 536 L 1085 536" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="diversity-connector-241">
+    <path d="M 690.8333333333334 536 L 690.8333333333334 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-242" x="690.8333333333334" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">林地</text>
+  <g id="diversity-connector-243">
+    <path d="M 848.5 536 L 848.5 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-244" x="848.5" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">草甸</text>
+  <g id="diversity-connector-245">
+    <path d="M 1006.1666666666667 536 L 1006.1666666666667 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="diversity-text-246" x="1006.1666666666667" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">湿地</text>
+  <g id="diversity-shape-247">
+    <rect x="653.8333333333334" y="420.31559805950184" width="74" height="115.68440194049816" rx="0" ry="0" fill="#8faecf" stroke="#2863a2" stroke-width="1" />
+  </g>
+  <text id="diversity-text-248" x="690.8333333333334" y="412.2155980595018" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1.96</text>
+  <g id="diversity-shape-249">
+    <rect x="811.5" y="405.8015195306257" width="74" height="130.19848046937432" rx="0" ry="0" fill="#e0a294" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <text id="diversity-text-250" x="848.5" y="397.70151953062566" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">2.21</text>
+  <g id="diversity-shape-251">
+    <rect x="969.1666666666667" y="403.00367951561316" width="74" height="132.99632048438684" rx="0" ry="0" fill="#7abcb9" stroke="#007e79" stroke-width="1" />
+  </g>
+  <text id="diversity-text-252" x="1006.1666666666667" y="394.90367951561313" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">2.25</text>
+  </g>
+</svg>

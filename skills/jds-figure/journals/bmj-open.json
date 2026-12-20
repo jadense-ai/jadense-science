@@ -1,0 +1,164 @@
+{
+  "id": "bmj-open",
+  "name": "BMJ Open",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "BMJ Open · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "byType": {
+      "photo": 300,
+      "lineArt": 1200
+    }
+  },
+  "formats": {
+    "accepted": [
+      "TIFF",
+      "JPEG",
+      "EPS",
+      "PDF"
+    ],
+    "tiff": "仅单层",
+    "eps": "文字转轮廓"
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "在贡献声明中说明工具、使用原因和任务。研究用途另在方法中详述。编辑部决定使用是否适当，作者须核验结果。"
+  },
+  "notes": [
+    "组合图合并为一个独立图件，图注置于稿末。图像清理或增强处理需在投稿说明和图注中披露。"
+  ],
+  "sources": [
+    {
+      "url": "https://bmjopen.bmj.com/pages/authors",
+      "scope": "Authors · Original research"
+    },
+    {
+      "url": "https://authors.bmj.com/writing-and-formatting/formatting-your-paper/",
+      "scope": "BMJ Author Hub · Figures and illustrations / File types"
+    },
+    {
+      "url": "https://authors.bmj.com/policies/ai-use/",
+      "scope": "BMJ · Transparent reporting / Responsibility"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "BMJ Open · 正文科研图",
+      "level": "required",
+      "condition": "BMJ 通则，非矢量照片与线稿分别核对",
+      "details": {
+        "photographMinDpi": 300,
+        "byType": {
+          "photo": 300,
+          "lineArt": 1200
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "BMJ Open · 正文科研图",
+      "level": "see_details",
+      "condition": "普通图片，特殊图种另核",
+      "details": {
+        "accepted": [
+          "TIFF",
+          "JPEG",
+          "EPS",
+          "PDF"
+        ],
+        "tiff": "仅单层",
+        "eps": "文字转轮廓"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "BMJ Open · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "组合图合并为一个独立图件，图注置于稿末。图像清理或增强处理需在投稿说明和图注中披露。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "displayItems",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "BMJ Open · 正文科研图",
+      "level": "required",
+      "condition": "Original research 的表与图合计，非单图面板数",
+      "details": {
+        "max": 8
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "BMJ Open · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "在贡献声明中说明工具、使用原因和任务。研究用途另在方法中详述。编辑部决定使用是否适当，作者须核验结果。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ]
+}

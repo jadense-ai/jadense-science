@@ -1,0 +1,339 @@
+{
+  "id": "nature",
+  "name": "Nature",
+  "stage": "final_submission",
+  "scope": "Nature 主刊，研究论文正文主图",
+  "columnWidthsMm": {
+    "single": 89,
+    "double": 183
+  },
+  "maxHeightMm": 170,
+  "typography": {
+    "fontFamilies": [
+      "Arial",
+      "Helvetica"
+    ],
+    "fontPt": {
+      "min": 5,
+      "max": 7,
+      "default": null
+    },
+    "panelLabelPt": 8
+  },
+  "linePt": {
+    "min": 0.25,
+    "max": 1
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "photo": {
+      "requiredMin": 300,
+      "recommendedRange": [
+        300,
+        600
+      ]
+    },
+    "lineArt": {
+      "value": null,
+      "required": "保留可编辑矢量"
+    },
+    "combination": {
+      "value": null,
+      "recommended": "矢量文件嵌入高分辨率照片"
+    }
+  },
+  "formats": {
+    "preferredVector": [
+      "AI",
+      "EPS",
+      "PDF"
+    ],
+    "otherEditable": [
+      "PS",
+      "SVG",
+      "PSD",
+      "Excel"
+    ],
+    "photo": [
+      "PSD",
+      "TIFF"
+    ],
+    "conditional": [
+      "PPT转可编辑PDF",
+      "高质量JPEG仅作照片备选"
+    ],
+    "required": "保留可编辑图层，文字不得栅格化或转曲"
+  },
+  "panelLabels": {
+    "case": "lower",
+    "example": [
+      "a",
+      "b",
+      "c"
+    ],
+    "fontPt": 8,
+    "bold": true,
+    "italic": false,
+    "level": "recommended"
+  },
+  "aiImagePolicy": {
+    "ref": "springer_nature",
+    "scope": "Springer Nature集团稿件准备政策，结合Nature Portfolio通则",
+    "generative": "conditional",
+    "permittedWhen": [
+      "原始数据、素材、方法或计算结果可核查且来源明确",
+      "作者完成适当的人工复核和验证",
+      "准确体现原始证据并符合版权及许可要求"
+    ],
+    "prohibited": [
+      "缺乏可独立验证依据的生成式视觉内容",
+      "将虚构图像或数据冒充实证结果",
+      "深度伪造图像"
+    ],
+    "nonGenerative": "可追溯且不歪曲原图时可有条件使用，应披露",
+    "disclosure": "稿件AI声明说明系统、用途和贡献程度，并在相应图注具体披露",
+    "notes": "集团FAQ仍表述为原则禁止生成式图片并设有限例外。专门的稿件准备政策进一步明确可验证输入的条件许可，未确认两刊存在更宽松的独立许可。",
+    "sources": {
+      "portfolio": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+      "manuscriptPolicy": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation",
+      "groupFAQ": "https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers"
+    }
+  },
+  "notes": [
+    "初投稿不强制高分辨率，建议嵌入Word或PDF。初投稿指南另列90/180 mm作为预制参考。",
+    "247 mm为整页深度，正文主图最大高度以专用制图指南170 mm为准。",
+    "终稿网页允许TIFF照片，专用指南不接受JPEG、TIFF、PNG作为完整主图文件，需区分照片素材与组装主图。",
+    "Extended Data另行适用RGB、最高300 ppi、每文件不超过10 MB、JPEG优先或TIFF/EPS。"
+  ],
+  "sources": [
+    {
+      "scope": "final",
+      "url": "https://www.nature.com/nature/for-authors/final-submission"
+    },
+    {
+      "scope": "figureGuide",
+      "url": "https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/"
+    },
+    {
+      "scope": "specifications",
+      "url": "https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/"
+    },
+    {
+      "scope": "initial",
+      "url": "https://www.nature.com/nature/for-authors/initial-submission"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "recommended": {
+          "single": 89,
+          "double": 183
+        },
+        "conditional": {
+          "oneAndHalf": {
+            "min": 120,
+            "max": 136
+          }
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "required": 170
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "required": {
+          "min": 5,
+          "max": 7
+        },
+        "excludes": "panelLabels"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "recommended": [
+          "Arial",
+          "Helvetica"
+        ],
+        "category": "sans-serif",
+        "special": {
+          "aminoAcidSequence": "Courier"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "recommended": {
+          "min": 0.25,
+          "max": 1
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photo": {
+          "requiredMin": 300,
+          "recommendedRange": [
+            300,
+            600
+          ]
+        },
+        "lineArt": {
+          "value": null,
+          "required": "保留可编辑矢量"
+        },
+        "combination": {
+          "value": null,
+          "recommended": "矢量文件嵌入高分辨率照片"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "preferredVector": [
+          "AI",
+          "EPS",
+          "PDF"
+        ],
+        "otherEditable": [
+          "PS",
+          "SVG",
+          "PSD",
+          "Excel"
+        ],
+        "photo": [
+          "PSD",
+          "TIFF"
+        ],
+        "conditional": [
+          "PPT转可编辑PDF",
+          "高质量JPEG仅作照片备选"
+        ],
+        "required": "保留可编辑图层，文字不得栅格化或转曲"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "case": "lower",
+        "example": [
+          "a",
+          "b",
+          "c"
+        ],
+        "fontPt": 8,
+        "bold": true,
+        "italic": false,
+        "level": "recommended"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "final_submission",
+      "appliesTo": "Nature 主刊，研究论文正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "ref": "springer_nature",
+        "scope": "集团通则及Nature Portfolio政策"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

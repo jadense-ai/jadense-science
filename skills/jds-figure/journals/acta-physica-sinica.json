@@ -1,0 +1,183 @@
+{
+  "id": "acta-physica-sinica",
+  "name": "物理学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "物理学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 600,
+    "outputMinDpi": 600
+  },
+  "formats": {
+    "preferredVector": [
+      "EPS",
+      "PDF",
+      "AI",
+      "CDR"
+    ],
+    "raster": [
+      "PNG",
+      "TIFF",
+      "JPG"
+    ]
+  },
+  "panelLabels": {
+    "pattern": "(a)",
+    "case": "lower"
+  },
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "按正文引用顺序编号并在对应位置插图，图题和表题提供中英文对照。"
+  ],
+  "sources": [
+    {
+      "url": "https://wulixb.iphy.ac.cn/fileWLXB/cms/news/info/upload/4fd2b34a-0822-43ce-837a-aa200f6e26dc.pdf",
+      "scope": "投稿须知 · 图题与插图"
+    },
+    {
+      "url": "https://wulixb.iphy.ac.cn/fileWLXB/cms/news/info/upload/对图的要求.doc",
+      "scope": "对图的要求 · 第 2–7 条"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "物理学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "按正文引用顺序编号并在对应位置插图，图题和表题提供中英文对照。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "物理学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "pattern": "(a)",
+        "case": "lower"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "物理学报 · 正文科研图",
+      "level": "recommended",
+      "condition": "半栏宜为 6–7 cm，通栏宜为 13–14 cm",
+      "details": {
+        "single": {
+          "min": 60,
+          "max": 70
+        },
+        "double": {
+          "min": 130,
+          "max": 140
+        }
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "物理学报 · 正文科研图",
+      "level": "required",
+      "condition": "录用后提交的照片和位图",
+      "details": {
+        "photographMinDpi": 600,
+        "outputMinDpi": 600
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "物理学报 · 正文科研图",
+      "level": "recommended",
+      "condition": "保留可编辑信息",
+      "details": {
+        "preferredVector": [
+          "EPS",
+          "PDF",
+          "AI",
+          "CDR"
+        ],
+        "raster": [
+          "PNG",
+          "TIFF",
+          "JPG"
+        ]
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "widthRangeMm": {
+    "single": {
+      "min": 60,
+      "max": 70
+    },
+    "double": {
+      "min": 130,
+      "max": 140
+    }
+  },
+  "stages": [
+    "final",
+    "review"
+  ],
+  "stageOverrides": {
+    "review": {
+      "formats": {},
+      "resolution": {
+        "photographMinDpi": null
+      }
+    }
+  }
+}

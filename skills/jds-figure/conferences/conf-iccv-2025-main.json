@@ -1,0 +1,159 @@
+{
+  "id": "conf-iccv-2025-main",
+  "name": "ICCV 2025",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "ICCV 2025 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 83.34,
+    "double": 174.625
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "使用当届匿名审稿模板，8 页含图表。图居中，图内标注在最终尺寸下应清晰，曲线使用颜色外的第二种区分方式。"
+  ],
+  "sources": [
+    {
+      "url": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
+      "scope": "Author instructions · 主会论文 / formatting"
+    },
+    {
+      "url": "https://media.eventhosts.cc/Conferences/ICCV2025/ICCV2025-Author-Kit-Feb.zip",
+      "scope": "iccv.sty / Type style and fonts / Illustrations"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICCV 2025 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "双栏。版心宽 6.875 in，栏距 0.3125 in，每栏 3.28125 in",
+      "details": {
+        "single": 83.34,
+        "double": 174.625
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICCV 2025 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 83.34
+        },
+        "double": {
+          "max": 174.625
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICCV 2025 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": "图注字号不套用于图内标注",
+      "details": {
+        "position": "below",
+        "fontPt": 9
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "ICCV 2025 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "使用当届匿名审稿模板，8 页含图表。图居中，图内标注在最终尺寸下应清晰，曲线使用颜色外的第二种区分方式。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "ICCV 2025 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "移除 review 选项，保留当届模板的栏宽和图下注释。打印时检查线宽及标注可读性。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "series": "iccv",
+  "year": 2025,
+  "track": "主会论文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "移除 review 选项，保留当届模板的栏宽和图下注释。打印时检查线宽及标注可读性。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 83.34
+    },
+    "double": {
+      "max": 174.625
+    }
+  }
+}

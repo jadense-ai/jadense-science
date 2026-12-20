@@ -1,5 +1,5 @@
 // 复刻 DSH 原生模型选择栏（Menu + MenuGroup + 粘性分组头 + 条件搜索）的图像模型下拉选择器，
-// 供会话快捷弹窗、设置「默认绘图模型」与画布 AI 生图条统一复用。
+// 供会话快捷弹窗和「默认绘图模型」设置复用。
 import React, { useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import {
   Button,

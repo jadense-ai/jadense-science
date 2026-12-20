@@ -1,0 +1,72 @@
+{
+  "id": "path-model",
+  "discipline": {
+    "id": "social",
+    "en": "Social Sciences",
+    "zh": "社会科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "社区参与的直接与间接路径",
+  "question": "如何分解直接路径与中介路径",
+  "composition": "a 路径模型。b 标准化系数。c 抽样分布。d 间接路径。间接系数为 a × b，总系数为 c′ + a × b。密度曲线为模拟抽样分布，热图独立改变 a 与 b。 教学示意与模拟数据。",
+  "slots": "标准化系数、变量定义和抽样分布",
+  "avoid": "方向由假设设定，不代表观察数据证明因果",
+  "code": "../atlas/social.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "社区参与的直接与间接路径，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 标准化系数、变量定义和抽样分布 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Path diagram. b, Coefficient. c, Sampling distributions. d, Indirect path. The indirect coefficient is a × b and the total is c′ + a × b. Density curves are illustrative sampling distributions. The heatmap varies a and b independently. Synthetic data and schematic illustrations.",
+    "zh": "a 路径模型。b 标准化系数。c 抽样分布。d 间接路径。间接系数为 a × b，总系数为 c′ + a × b。密度曲线为模拟抽样分布，热图独立改变 a 与 b。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.93
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.613,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.54
+    },
+    {
+      "letter": "d",
+      "x": 0.613,
+      "y": 0.54
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Direct and mediated paths to participation"
+}

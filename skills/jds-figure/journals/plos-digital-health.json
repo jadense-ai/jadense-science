@@ -1,0 +1,248 @@
+{
+  "id": "plos-digital-health",
+  "name": "PLOS Digital Health",
+  "stage": "final",
+  "scope": "PLOS Digital Health · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": 222.3,
+  "typography": {
+    "fontFamilies": [
+      "Arial",
+      "Times",
+      "Symbol"
+    ],
+    "fontPt": {
+      "min": 8,
+      "max": 12,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "outputMinDpi": 300,
+    "maxDpi": 600
+  },
+  "formats": {
+    "requiredOneOf": [
+      "TIFF",
+      "EPS"
+    ]
+  },
+  "panelLabels": {
+    "pattern": "(a)",
+    "allowedCase": [
+      "upper",
+      "lower"
+    ]
+  },
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "AI 作图须在图注披露，核实准确性与许可，不得歪曲原始结果或泄露敏感数据。"
+  },
+  "notes": [
+    "正文主图按成品尺寸准备，嵌入字体或转轮廓。涉及印迹或凝胶时另核原始图像提交要求。"
+  ],
+  "sources": [
+    {
+      "url": "https://journals.plos.org/digitalhealth/s/figures",
+      "scope": "Figures · Figure file requirements / Dimensions / Text within figures"
+    },
+    {
+      "url": "https://journals.plos.org/plosmedicine/s/ethical-publishing-practice",
+      "scope": "PLOS · Artificial Intelligence Tools and Technologies"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "widthRangeMm",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": "完整图宽 6.68–19.05 cm。对齐正文栏时不宽于 132 mm",
+      "details": {
+        "any": {
+          "min": 66.8,
+          "max": 190.5
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": "整图不含图注",
+      "details": 222.3,
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "min": 8,
+        "max": 12,
+        "default": null
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": [
+        "Arial",
+        "Times",
+        "Symbol"
+      ],
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredOneOf": [
+          "TIFF",
+          "EPS"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "photographMinDpi": 300,
+        "outputMinDpi": 300,
+        "maxDpi": 600
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "recommended",
+      "condition": "大写或小写均可，保持一致",
+      "details": {
+        "pattern": "(a)",
+        "allowedCase": [
+          "upper",
+          "lower"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "正文主图按成品尺寸准备，嵌入字体或转轮廓。涉及印迹或凝胶时另核原始图像提交要求。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "收到 provisional Editorial Accept 前，该刊暂免格式要求。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "final",
+        "review"
+      ],
+      "appliesTo": "PLOS Digital Health · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "AI 作图须在图注披露，核实准确性与许可，不得歪曲原始结果或泄露敏感数据。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "stages": [
+    "final",
+    "review"
+  ],
+  "widthRangeMm": {
+    "any": {
+      "min": 66.8,
+      "max": 190.5
+    }
+  },
+  "stageOverrides": {
+    "review": {
+      "stage": "review",
+      "widthRangeMm": null,
+      "maxHeightMm": null,
+      "typography": {
+        "fontFamilies": null,
+        "fontPt": {
+          "min": null,
+          "max": null,
+          "default": null
+        },
+        "panelLabelPt": null
+      },
+      "formats": {},
+      "resolution": {
+        "photographMinDpi": null
+      },
+      "panelLabels": {},
+      "notes": [
+        "收到 provisional Editorial Accept 前，该刊暂免格式要求。"
+      ]
+    }
+  }
+}

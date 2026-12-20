@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>Survey responses on a five-point scale</title>
+  <desc>a, Response distribution. b, Mean score. c, Agreement (%). d, Agreement (%). Each question has 100 responses. Neutral responses straddle zero in the diverging bars. Scores run from 1 to 5. Dots compare the two most positive categories combined. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · Response distribution">
+  <g id="survey-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="survey-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Responses (%)</text>
+  <g id="survey-shape-3">
+    <rect x="112" y="53" width="28" height="14" rx="0" ry="0" fill="#a73737" stroke="none" stroke-width="0" />
+  </g>
+  <text id="survey-text-4" x="161" y="64.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1</text>
+  <g id="survey-shape-5">
+    <rect x="201" y="53" width="28" height="14" rx="0" ry="0" fill="#de8861" stroke="none" stroke-width="0" />
+  </g>
+  <text id="survey-text-6" x="250" y="64.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">2</text>
+  <g id="survey-shape-7">
+    <rect x="290" y="53" width="28" height="14" rx="0" ry="0" fill="#dce1e3" stroke="none" stroke-width="0" />
+  </g>
+  <text id="survey-text-8" x="339" y="64.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">3</text>
+  <g id="survey-shape-9">
+    <rect x="379" y="53" width="28" height="14" rx="0" ry="0" fill="#66b9b0" stroke="none" stroke-width="0" />
+  </g>
+  <text id="survey-text-10" x="428" y="64.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">4</text>
+  <g id="survey-shape-11">
+    <rect x="468" y="53" width="28" height="14" rx="0" ry="0" fill="#116867" stroke="none" stroke-width="0" />
+  </g>
+  <text id="survey-text-12" x="517" y="64.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">5</text>
+  <g id="survey-connector-13">
+    <path d="M 95.75 94 L 95.75 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-14" x="95.75" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">75</text>
+  <g id="survey-connector-15">
+    <path d="M 178.5 94 L 178.5 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-16" x="178.5" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="survey-connector-17">
+    <path d="M 261.25 94 L 261.25 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-18" x="261.25" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="survey-connector-19">
+    <path d="M 344 94 L 344 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-20" x="344" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="survey-connector-21">
+    <path d="M 426.75 94 L 426.75 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-22" x="426.75" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="survey-connector-23">
+    <path d="M 509.5 94 L 509.5 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-24" x="509.5" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="survey-connector-25">
+    <path d="M 592.25 94 L 592.25 501" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-26" x="592.25" y="528.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">75</text>
+  <text id="survey-text-27" x="48" y="126.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q1</text>
+  <g id="survey-shape-28">
+    <rect x="281.11" y="105" width="13.24" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-shape-29">
+    <rect x="294.35" y="105" width="29.79" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-shape-30">
+    <rect x="324.14" y="105" width="39.72" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-31" x="344" y="126.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">12</text>
+  <g id="survey-shape-32">
+    <rect x="363.86" y="105" width="105.92" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-33" x="416.82" y="126.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">32</text>
+  <g id="survey-shape-34">
+    <rect x="469.78" y="105" width="142.33" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-35" x="540.9449999999999" y="126.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">43</text>
+  <text id="survey-text-36" x="48" y="175.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q2</text>
+  <g id="survey-shape-37">
+    <rect x="252.975" y="154" width="26.48" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-shape-38">
+    <rect x="279.455" y="154" width="29.79" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-shape-39">
+    <rect x="309.245" y="154" width="69.51" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-40" x="344" y="175.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">21</text>
+  <g id="survey-shape-41">
+    <rect x="378.755" y="154" width="129.09" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-42" x="443.3" y="175.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">39</text>
+  <g id="survey-shape-43">
+    <rect x="507.845" y="154" width="76.13" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-44" x="545.91" y="175.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">23</text>
+  <text id="survey-text-45" x="48" y="224.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q3</text>
+  <g id="survey-shape-46">
+    <rect x="214.91" y="203" width="29.79" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-shape-47">
+    <rect x="244.7" y="203" width="59.58" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-48" x="274.49" y="224.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">18</text>
+  <g id="survey-shape-49">
+    <rect x="304.28" y="203" width="79.44" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-50" x="344" y="224.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">24</text>
+  <g id="survey-shape-51">
+    <rect x="383.72" y="203" width="95.99" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-52" x="431.71500000000003" y="224.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">29</text>
+  <g id="survey-shape-53">
+    <rect x="479.71000000000004" y="203" width="66.2" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-54" x="512.81" y="224.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">20</text>
+  <text id="survey-text-55" x="48" y="273.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q4</text>
+  <g id="survey-shape-56">
+    <rect x="198.35999999999999" y="252" width="52.96" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-57" x="224.84" y="273.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">16</text>
+  <g id="survey-shape-58">
+    <rect x="251.32" y="252" width="72.82000000000001" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-59" x="287.73" y="273.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">22</text>
+  <g id="survey-shape-60">
+    <rect x="324.14" y="252" width="39.72" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-61" x="344" y="273.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">12</text>
+  <g id="survey-shape-62">
+    <rect x="363.86" y="252" width="76.13" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-63" x="401.925" y="273.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">23</text>
+  <g id="survey-shape-64">
+    <rect x="439.99" y="252" width="89.37" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-65" x="484.675" y="273.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">27</text>
+  <text id="survey-text-66" x="48" y="322.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q5</text>
+  <g id="survey-shape-67">
+    <rect x="166.915" y="301" width="46.34" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-68" x="190.085" y="322.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">14</text>
+  <g id="survey-shape-69">
+    <rect x="213.255" y="301" width="89.37" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-70" x="257.94" y="322.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">27</text>
+  <g id="survey-shape-71">
+    <rect x="302.625" y="301" width="82.75" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-72" x="344" y="322.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">25</text>
+  <g id="survey-shape-73">
+    <rect x="385.375" y="301" width="66.2" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-74" x="418.475" y="322.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">20</text>
+  <g id="survey-shape-75">
+    <rect x="451.575" y="301" width="46.34" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-76" x="474.745" y="322.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">14</text>
+  <text id="survey-text-77" x="48" y="371.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q6</text>
+  <g id="survey-shape-78">
+    <rect x="163.605" y="350" width="19.86" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-shape-79">
+    <rect x="183.465" y="350" width="102.61" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-80" x="234.76999999999998" y="371.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">31</text>
+  <g id="survey-shape-81">
+    <rect x="286.075" y="350" width="115.85000000000001" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-82" x="344" y="371.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">35</text>
+  <g id="survey-shape-83">
+    <rect x="401.925" y="350" width="76.13" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-84" x="439.99" y="371.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">23</text>
+  <g id="survey-shape-85">
+    <rect x="478.055" y="350" width="16.55" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-86" x="48" y="420.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q7</text>
+  <g id="survey-shape-87">
+    <rect x="142.09" y="399" width="69.51" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-88" x="176.845" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">21</text>
+  <g id="survey-shape-89">
+    <rect x="211.6" y="399" width="109.23" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-90" x="266.21500000000003" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">33</text>
+  <g id="survey-shape-91">
+    <rect x="320.83" y="399" width="46.34" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-92" x="344" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">14</text>
+  <g id="survey-shape-93">
+    <rect x="367.17" y="399" width="69.51" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-94" x="401.925" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">21</text>
+  <g id="survey-shape-95">
+    <rect x="436.68" y="399" width="36.410000000000004" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-96" x="454.885" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">11</text>
+  <text id="survey-text-97" x="48" y="469.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">Q8</text>
+  <g id="survey-shape-98">
+    <rect x="113.95499999999998" y="448" width="102.61" height="34" rx="0" ry="0" fill="#a73737" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-99" x="165.26" y="469.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#ffffff">31</text>
+  <g id="survey-shape-100">
+    <rect x="216.565" y="448" width="89.37" height="34" rx="0" ry="0" fill="#de8861" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-101" x="261.25" y="469.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">27</text>
+  <g id="survey-shape-102">
+    <rect x="305.935" y="448" width="76.13" height="34" rx="0" ry="0" fill="#dce1e3" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-103" x="344" y="469.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">23</text>
+  <g id="survey-shape-104">
+    <rect x="382.065" y="448" width="39.72" height="34" rx="0" ry="0" fill="#66b9b0" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <text id="survey-text-105" x="401.925" y="469.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">12</text>
+  <g id="survey-shape-106">
+    <rect x="421.78499999999997" y="448" width="23.17" height="34" rx="0" ry="0" fill="#116867" stroke="#ffffff" stroke-width="0.85" />
+  </g>
+  <g id="survey-connector-107">
+    <path d="M 344 85 L 344 101" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" />
+  </g>
+  <text id="survey-text-108" x="181" y="557.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#c34d32">Disagree</text>
+  <text id="survey-text-109" x="496" y="557.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#007e79">Agree</text>
+  </g>
+  <g id="import-group-109" aria-label="B · Mean score">
+  <g id="survey-text-110">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="670" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="survey-text-111" x="693" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Mean score</text>
+  <g id="survey-connector-112">
+    <path d="M 706 168 L 711 168" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-113" x="702" y="172.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="survey-connector-114">
+    <path d="M 711 137.75 L 1088 137.75" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-115">
+    <path d="M 706 137.75 L 711 137.75" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-116" x="702" y="142.3" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="survey-connector-117">
+    <path d="M 711 107.5 L 1088 107.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-118">
+    <path d="M 706 107.5 L 711 107.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-119" x="702" y="112.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <g id="survey-connector-120">
+    <path d="M 711 77.25 L 1088 77.25" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-121">
+    <path d="M 706 77.25 L 711 77.25" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-122" x="702" y="81.8" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="survey-connector-123">
+    <path d="M 711 47 L 1088 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-124">
+    <path d="M 706 47 L 711 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-125" x="702" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5</text>
+  <g id="survey-connector-126">
+    <path d="M 711 47 L 711 168" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-127">
+    <path d="M 711 168 L 1088 168" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-128">
+    <path d="M 711 168 L 711 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-129" x="711" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q1</text>
+  <g id="survey-connector-130">
+    <path d="M 764.8571428571429 168 L 764.8571428571429 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-131" x="764.8571428571429" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q2</text>
+  <g id="survey-connector-132">
+    <path d="M 818.7142857142857 168 L 818.7142857142857 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-133" x="818.7142857142857" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q3</text>
+  <g id="survey-connector-134">
+    <path d="M 872.5714285714286 168 L 872.5714285714286 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-135" x="872.5714285714286" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q4</text>
+  <g id="survey-connector-136">
+    <path d="M 926.4285714285714 168 L 926.4285714285714 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-137" x="926.4285714285714" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q5</text>
+  <g id="survey-connector-138">
+    <path d="M 980.2857142857142 168 L 980.2857142857142 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-139" x="980.2857142857142" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q6</text>
+  <g id="survey-connector-140">
+    <path d="M 1034.142857142857 168 L 1034.142857142857 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-141" x="1034.142857142857" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q7</text>
+  <g id="survey-connector-142">
+    <path d="M 1088 168 L 1088 173" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-143" x="1088" y="189.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q8</text>
+  <path id="survey-shape-144" d="M711 107.5 L1088 107.5" fill="none" fill-rule="evenodd" stroke="#526878" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" />
+  <g id="survey-shape-145">
+    <ellipse cx="711" cy="76.9475" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-146">
+    <ellipse cx="764.8571428571429" cy="89.35" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-147">
+    <ellipse cx="818.7142857142857" cy="97.5175" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-148">
+    <ellipse cx="872.5714285714286" cy="100.5425" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-149">
+    <ellipse cx="926.4285714285714" cy="109.61749999999999" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-150">
+    <ellipse cx="980.2857142857142" cy="110.525" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-151">
+    <ellipse cx="1034.142857142857" cy="117.17999999999999" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-152">
+    <ellipse cx="1088" cy="126.5575" rx="5" ry="5" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  </g>
+  <g id="import-group-152" aria-label="C · Agreement (%)">
+  <g id="survey-text-153">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="670" y="221.27261687917425">c</tspan>
+    </text>
+  </g>
+  <text id="survey-text-154" x="693" y="221.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Agreement (%)</text>
+  <g id="survey-connector-155">
+    <path d="M 706 352 L 711 352" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-156" x="702" y="356.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="survey-connector-157">
+    <path d="M 711 326 L 1088 326" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-158">
+    <path d="M 706 326 L 711 326" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-159" x="702" y="330.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="survey-connector-160">
+    <path d="M 711 300 L 1088 300" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-161">
+    <path d="M 706 300 L 711 300" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-162" x="702" y="304.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="survey-connector-163">
+    <path d="M 711 274 L 1088 274" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-164">
+    <path d="M 706 274 L 711 274" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-165" x="702" y="278.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">75</text>
+  <g id="survey-connector-166">
+    <path d="M 711 248 L 1088 248" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-167">
+    <path d="M 706 248 L 711 248" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-168" x="702" y="252.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">100</text>
+  <g id="survey-connector-169">
+    <path d="M 711 248 L 711 352" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-170">
+    <path d="M 711 352 L 1088 352" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-171">
+    <path d="M 711 352 L 711 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-172" x="711" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q1</text>
+  <g id="survey-connector-173">
+    <path d="M 764.8571428571429 352 L 764.8571428571429 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-174" x="764.8571428571429" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q2</text>
+  <g id="survey-connector-175">
+    <path d="M 818.7142857142857 352 L 818.7142857142857 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-176" x="818.7142857142857" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q3</text>
+  <g id="survey-connector-177">
+    <path d="M 872.5714285714286 352 L 872.5714285714286 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-178" x="872.5714285714286" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q4</text>
+  <g id="survey-connector-179">
+    <path d="M 926.4285714285714 352 L 926.4285714285714 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-180" x="926.4285714285714" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q5</text>
+  <g id="survey-connector-181">
+    <path d="M 980.2857142857142 352 L 980.2857142857142 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-182" x="980.2857142857142" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q6</text>
+  <g id="survey-connector-183">
+    <path d="M 1034.142857142857 352 L 1034.142857142857 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-184" x="1034.142857142857" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q7</text>
+  <g id="survey-connector-185">
+    <path d="M 1088 352 L 1088 357" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-186" x="1088" y="373.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">Q8</text>
+  <g id="survey-connector-187">
+    <path d="M 711 352 L 711 274" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-188">
+    <ellipse cx="711" cy="274" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-189">
+    <path d="M 764.8571428571429 352 L 764.8571428571429 287.52" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-190">
+    <ellipse cx="764.8571428571429" cy="287.52" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-191">
+    <path d="M 818.7142857142857 352 L 818.7142857142857 301.04" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-192">
+    <ellipse cx="818.7142857142857" cy="301.04" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-193">
+    <path d="M 872.5714285714286 352 L 872.5714285714286 300" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-194">
+    <ellipse cx="872.5714285714286" cy="300" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-195">
+    <path d="M 926.4285714285714 352 L 926.4285714285714 316.64" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-196">
+    <ellipse cx="926.4285714285714" cy="316.64" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-197">
+    <path d="M 980.2857142857142 352 L 980.2857142857142 322.88" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-198">
+    <ellipse cx="980.2857142857142" cy="322.88" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-199">
+    <path d="M 1034.142857142857 352 L 1034.142857142857 318.72" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-200">
+    <ellipse cx="1034.142857142857" cy="318.72" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="survey-connector-201">
+    <path d="M 1088 352 L 1088 332.24" fill="none" stroke="#007e79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-shape-202">
+    <ellipse cx="1088" cy="332.24" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  </g>
+  <g id="import-group-202" aria-label="D · Agreement (%)">
+  <g id="survey-text-203">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="670" y="413.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="survey-text-204" x="693" y="413.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Agreement (%)</text>
+  <g id="survey-connector-205">
+    <path d="M 706 525 L 711 525" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-206" x="702" y="529.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="survey-connector-207">
+    <path d="M 711 482.5 L 1088 482.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-208">
+    <path d="M 706 482.5 L 711 482.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-209" x="702" y="487.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">40</text>
+  <g id="survey-connector-210">
+    <path d="M 711 440 L 1088 440" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-211">
+    <path d="M 706 440 L 711 440" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-212" x="702" y="444.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">80</text>
+  <g id="survey-connector-213">
+    <path d="M 711 440 L 711 525" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-214">
+    <path d="M 711 525 L 1088 525" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="survey-connector-215">
+    <path d="M 711 525 L 711 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-216" x="711" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="survey-connector-217">
+    <path d="M 786.4 525 L 786.4 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-218" x="786.4" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2.5</text>
+  <g id="survey-connector-219">
+    <path d="M 861.8 525 L 861.8 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-220" x="861.8" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <g id="survey-connector-221">
+    <path d="M 937.2 525 L 937.2 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-222" x="937.2" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3.5</text>
+  <g id="survey-connector-223">
+    <path d="M 1012.6 525 L 1012.6 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-224" x="1012.6" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="survey-connector-225">
+    <path d="M 1088 525 L 1088 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="survey-text-226" x="1088" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4.5</text>
+  <text id="survey-text-227" x="899.5" y="568.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Mean score</text>
+  <g id="survey-shape-228">
+    <ellipse cx="1014.108" cy="445.3125" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-229">
+    <ellipse cx="952.28" cy="459.125" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-230">
+    <ellipse cx="911.5640000000001" cy="472.9375" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-231">
+    <ellipse cx="896.4839999999999" cy="471.875" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-232">
+    <ellipse cx="851.244" cy="488.875" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-233">
+    <ellipse cx="846.72" cy="495.25" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-234">
+    <ellipse cx="813.544" cy="491" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="survey-shape-235">
+    <ellipse cx="766.796" cy="504.8125" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,158 @@
+{
+  "id": "bmc-bioinformatics",
+  "name": "BMC Bioinformatics",
+  "stage": "final",
+  "scope": "BMC Bioinformatics · 正文科研图",
+  "columnWidthsMm": {
+    "single": 85,
+    "double": 170
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "recommended": 300
+  },
+  "formats": {
+    "preferredVector": [
+      "PDF"
+    ],
+    "embedFonts": true,
+    "maxFileMB": 10
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "集团 FAQ 原则上限制生成图。稿件政策对有可核查来源、方法和人工复核的视觉内容列出条件，须披露模型、用途和贡献，核实授权及期刊更严格的条款。不得将纯提示生成的图像当研究证据。"
+  },
+  "notes": [
+    "多面板合成一个文件，嵌入字体。成品线条应大于 0.25 pt。网页预览的像素尺寸不能作为印刷宽度。"
+  ],
+  "sources": [
+    {
+      "url": "https://link.springer.com/journal/12859/submission-guidelines#cms-Preparing-illustrations-and-figures",
+      "scope": "Preparing illustrations and figures · Figure size and resolution"
+    },
+    {
+      "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation",
+      "scope": "AI Use in Manuscript Preparation · Visual content"
+    },
+    {
+      "url": "https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers",
+      "scope": "Group FAQ · Generative AI images"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "recommended",
+      "condition": "最终 PDF 半页宽或整页宽，网页另按像素显示",
+      "details": {
+        "single": 85,
+        "double": 170
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "heightWithCaptionMm",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "required",
+      "condition": "含图注",
+      "details": 225,
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "recommended",
+      "condition": "最终尺寸下约 300 dpi",
+      "details": {
+        "photographMinDpi": null,
+        "recommended": 300
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "recommended",
+      "condition": "按成品宽度检查，严格大于，不等同于最小值",
+      "details": {
+        "greaterThan": 0.25
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "preferredVector": [
+          "PDF"
+        ],
+        "embedFonts": true,
+        "maxFileMB": 10
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "多面板合成一个文件，嵌入字体。成品线条应大于 0.25 pt。网页预览的像素尺寸不能作为印刷宽度。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "final",
+      "appliesTo": "BMC Bioinformatics · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "集团 FAQ 原则上限制生成图。稿件政策对有可核查来源、方法和人工复核的视觉内容列出条件，须披露模型、用途和贡献，核实授权及期刊更严格的条款。不得将纯提示生成的图像当研究证据。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "heightWithCaptionMm": 225
+}

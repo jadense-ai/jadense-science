@@ -1,4 +1,6 @@
 # The site generator writes LF on every platform. Preserve its byte-for-byte outputs on checkout.
+/skills/jds-figure/scripts/jds-figure text eol=lf
+/skills/jds-figure/templates/**/*.svg text eol=lf
 /docs/*.html text eol=lf
 /docs/en/*.html text eol=lf
 /docs/samples/catalog.json text eol=lf

@@ -1,0 +1,166 @@
+{
+  "id": "pra",
+  "name": "Physical Review A",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Physical Review A · 正文科研图",
+  "columnWidthsMm": {
+    "single": 85,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.5,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {
+    "case": "lower",
+    "pattern": "(a)"
+  },
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "生成图件或进行图像分析等实质性用途须在 AI Use Disclosure 说明工具、版本、使用与复核方式。核验数据准确性和授权，建议在图注说明。"
+  },
+  "notes": [
+    "检查大写字母与数字实际高度至少 2 mm，数据点直径至少 1 mm。坐标单位放在圆括号内，检查灰度下是否可读。"
+  ],
+  "sources": [
+    {
+      "url": "https://journals.aps.org/pra/authors",
+      "scope": "Information for Authors · Style / Tables and figures"
+    },
+    {
+      "url": "https://journals.aps.org/authors/style-basics#tables",
+      "scope": "APS Style Basics · Tables and figures"
+    },
+    {
+      "url": "https://journals.aps.org/authors/appropriate-use-ai-tools",
+      "scope": "APS · Appropriate Use of AI Tools / Disclosure"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Physical Review A · 正文科研图",
+      "level": "recommended",
+      "condition": "单栏 8.5 cm，复杂图可跨 1.5 或 2 栏，未据此推算整页宽度",
+      "details": {
+        "single": 85,
+        "double": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Physical Review A · 正文科研图",
+      "level": "recommended",
+      "condition": "曲线线宽至少 0.18 mm（原文同时给出 0.5 pt）",
+      "details": {
+        "min": 0.5,
+        "max": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Physical Review A · 正文科研图",
+      "level": "recommended",
+      "condition": "每个面板在图注中逐一说明",
+      "details": {
+        "case": "lower",
+        "pattern": "(a)"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "printedMarks",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Physical Review A · 正文科研图",
+      "level": "recommended",
+      "condition": "按最终实物尺寸核对",
+      "details": {
+        "minCapitalHeightMm": 2,
+        "minDigitHeightMm": 2,
+        "minPointDiameterMm": 1
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Physical Review A · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "text": "检查大写字母与数字实际高度至少 2 mm，数据点直径至少 1 mm。坐标单位放在圆括号内，检查灰度下是否可读。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Physical Review A · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "生成图件或进行图像分析等实质性用途须在 AI Use Disclosure 说明工具、版本、使用与复核方式。核验数据准确性和授权，建议在图注说明。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ]
+}

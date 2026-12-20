@@ -1,0 +1,108 @@
+{
+  "id": "acta-geographica-sinica",
+  "name": "地理学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "地理学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "conversionDpi": 600
+  },
+  "formats": {
+    "charts": "Excel",
+    "maps": [
+      "JPG",
+      "TIF"
+    ]
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "图件转换精度设为 600 dpi。图中文字一般用五号、小五号或六号。附图另交，地图需核对底图。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.geog.com.cn/CN/column/column2269.shtml",
+      "scope": "投稿须知 · 论文附图"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "地理学报 · 正文科研图",
+      "level": "see_details",
+      "condition": "柱状图、曲线图和地图",
+      "details": {
+        "charts": "Excel",
+        "maps": [
+          "JPG",
+          "TIF"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "地理学报 · 正文科研图",
+      "level": "required",
+      "condition": "仅图件转换精度",
+      "details": {
+        "photographMinDpi": null,
+        "conversionDpi": 600
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "地理学报 · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "图件转换精度设为 600 dpi。图中文字一般用五号、小五号或六号。附图另交，地图需核对底图。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

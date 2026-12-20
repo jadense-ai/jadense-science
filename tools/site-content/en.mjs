@@ -57,7 +57,7 @@ export default {
       ],
     },
   },
-  storage: 'Your global library and figures stay on this machine', storageNote: 'PDF parsing, annotations and canvas export work offline.', storageLink: 'Find the local folders',
+  storage: 'Your global library and figures stay on this machine', storageNote: 'PDF parsing, annotations and figure export work offline.', storageLink: 'Find the local folders',
   download: 'Download .tgz',
   installPlugin: 'Installation guide',
 }

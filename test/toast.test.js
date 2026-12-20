@@ -212,7 +212,7 @@ test('客户端构建产物中 ToastViewport 与可配置胶囊按钮组交互�
   assert.equal(findByClass(renderedLib, /jds-lib-notice/).length, 0, '文献库不应存在常驻 jds-lib-notice 节点')
   assert.equal(insertedText, '')
 
-  // 直接通过绘图库主视图触发可编辑插图副本通知或校验 ToastCapsule 渲染树
+  // 绘图库也复用全局提示
   const plotLibSlot = registeredSlots.find(s => s.spec.name === 'main' && s.spec.key === 'jadense-plotfig')
   const renderedPlotLib = plotLibSlot.component(plotLibSlot.spec.inject())
   const plotLibDom = renderedPlotLib.type(renderedPlotLib.props)
@@ -235,10 +235,10 @@ test('客户端构建产物中 ToastViewport 与可配置胶囊按钮组交互�
     assert.equal(findByClass(settingsDom, /jds-(lib-notice|detail-status|reader-toast)/).length, 0)
     assert.ok(registeredSlots.find(s => s.spec.name === 'settings.section.icon' && s.spec.id === slot.spec.id))
   }
-  const openDrawingSettings = plotLibSlot.spec.inject().onOpenSettings
+  const openDrawingSettings = settingsSlots[3].spec.inject().onOpenDrawingSettings
   assert.equal(await openDrawingSettings(), true)
   settingsAvailable = false
-  assert.equal(await openDrawingSettings(), false, '宿主无法导航时原入口应打开内联表单')
+  assert.equal(await openDrawingSettings(), false, '宿主无法导航时工具设置应收到失败状态')
   assert.deepEqual(requestedSettings, [settingsSlots[2].spec.id, settingsSlots[2].spec.id])
 
   for (const tabKey of ['jadense-in-dsh:library', 'jadense-in-dsh:plotfig', 'jadense-in-dsh:research', 'jadense-in-dsh:help']) {

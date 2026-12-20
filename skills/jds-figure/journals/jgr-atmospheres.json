@@ -1,0 +1,136 @@
+{
+  "id": "jgr-atmospheres",
+  "name": "Journal of Geophysical Research: Atmospheres",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Journal of Geophysical Research: Atmospheres · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {
+    "preferred": [
+      "JPG",
+      "TIFF",
+      "EPS",
+      "PS",
+      "PDF"
+    ]
+  },
+  "panelLabels": {
+    "case": "lower"
+  },
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "使用 AI 生成图像、图形元素或处理数据时，在材料与方法或同等章节说明工具及用法。作者对结果负责。"
+  },
+  "notes": [
+    "初投稿内嵌图件，修回时单独上传。每幅组合图合成一个文件，图题和图注留在文稿中。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.agu.org/publications/authors/journals/text-graphics-requirements",
+      "scope": "AGU · Figures / Authorship and AI Tools"
+    },
+    {
+      "url": "https://www.agu.org/publications/authors/journals/journal-statistics",
+      "scope": "AGU Journals Statistics · Journal of Geophysical Research: Atmospheres"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Journal of Geophysical Research: Atmospheres · 正文科研图",
+      "level": "recommended",
+      "condition": "AGU 正文图",
+      "details": {
+        "preferred": [
+          "JPG",
+          "TIFF",
+          "EPS",
+          "PS",
+          "PDF"
+        ]
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Journal of Geophysical Research: Atmospheres · 正文科研图",
+      "level": "required",
+      "condition": "不用阿拉伯或罗马数字",
+      "details": {
+        "case": "lower"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Journal of Geophysical Research: Atmospheres · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "初投稿内嵌图件，修回时单独上传。每幅组合图合成一个文件，图题和图注留在文稿中。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Journal of Geophysical Research: Atmospheres · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "使用 AI 生成图像、图形元素或处理数据时，在材料与方法或同等章节说明工具及用法。作者对结果负责。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

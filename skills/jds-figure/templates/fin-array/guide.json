@@ -1,0 +1,77 @@
+{
+  "id": "fin-array",
+  "discipline": {
+    "id": "energy",
+    "en": "Energy & Engineering",
+    "zh": "能源工程"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "翅片阵列与气流换热",
+  "question": "散热片间距如何影响流通与散热面积",
+  "composition": "a 翅片散热器。b 通道俯视图。c 气温 (°C)。d 相对面积。e 相对流量。流线表示气流方向，温度场沿八条通道展开。末两图给出独立归一化的面积和流通模型。 教学示意与模拟数据。",
+  "slots": "翅片间距、流速、温度和几何参数",
+  "avoid": "不同尺寸散热器之间不能直接比较总热流",
+  "code": "../atlas/energy.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "翅片阵列与气流换热，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 翅片间距、流速、温度和几何参数 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Finned heat sink. b, Channels viewed from above. c, Air temperature (°C). d, Relative area. e, Relative flow. The streamlines indicate flow direction. The map shows temperature along eight channels. The final two panels compare independent normalized area and flow models. Synthetic data and schematic illustrations.",
+    "zh": "a 翅片散热器。b 通道俯视图。c 气温 (°C)。d 相对面积。e 相对流量。流线表示气流方向，温度场沿八条通道展开。末两图给出独立归一化的面积和流通模型。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.522,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.541
+    },
+    {
+      "letter": "d",
+      "x": 0.356,
+      "y": 0.541
+    },
+    {
+      "letter": "e",
+      "x": 0.686,
+      "y": 0.541
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Airflow through a fin array"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "seismic-array",
+  "discipline": {
+    "id": "earth",
+    "en": "Earth Science",
+    "zh": "地球科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "地震台阵波形与走时",
+  "question": "如何从多台记录中识别传播速度",
+  "composition": "a 垂向位移记录。b 时间与距离剖面。c 到时 (s)。d S − P (s)。两列脉冲在均匀介质中的速度为 6 与 3.5 km/s。振幅场和波形使用同一脉冲模型。 教学示意与模拟数据。",
+  "slots": "台站间距、震相拾取与时间窗",
+  "avoid": "交叉走时或反射波存在时不能直接外推速度",
+  "code": "../atlas/earth.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "地震台阵波形与走时，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 台站间距、震相拾取与时间窗 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Vertical displacement traces. b, Time–distance section. c, Arrival (s). d, S − P (s). The two pulses travel at 6 and 3.5 km s⁻¹ in a uniform medium. The amplitude field and traces use the same pulse model. Synthetic data and schematic illustrations.",
+    "zh": "a 垂向位移记录。b 时间与距离剖面。c 到时 (s)。d S − P (s)。两列脉冲在均匀介质中的速度为 6 与 3.5 km/s。振幅场和波形使用同一脉冲模型。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.513,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.512,
+      "y": 0.498
+    },
+    {
+      "letter": "d",
+      "x": 0.804,
+      "y": 0.498
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Wave arrivals across a seismic array"
+}

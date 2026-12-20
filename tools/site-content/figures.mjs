@@ -21,8 +21,8 @@ const galleryCopy = {
   zh: {
     heading: '八幅可以拆开编辑的科研插图',
     homeHeading: '八幅科研图例，打开就能改',
-    homeIntro: '从机理剖面到定量结果组合图，选择一种构图，放大查看标注与面板细节。在插件绘图库里选择同名样例，即可用自己的数据继续编辑。',
-    intro: '这些图与插件绘图库使用同一组矢量图层。选一幅，切换语言，放大查看线条与排版。',
+    homeIntro: '从机理剖面到定量结果组合图，选择一种构图，放大查看标注与面板细节。在 jds-figure 工作台选择同名样例，即可用自己的数据继续编辑。',
+    intro: '这些图与 jds-figure 工作台使用同一组矢量图层。选一幅，切换语言，放大查看线条与排版。',
     types: '选择图型', edition: '图内文字', full: '放大查看', captions: '面板图注与数据说明',
     source: '图型参考', figure: '图', supplement: '补充图', synthetic: '原创示意与模拟数据',
     index: '图例', layers: '个可编辑图层', width: '双栏印刷宽度', cardTitle: '全部图例',
@@ -30,8 +30,8 @@ const galleryCopy = {
   en: {
     heading: 'Eight figures you can take apart',
     homeHeading: 'Eight editable figures to start from',
-    homeIntro: 'Pick a layout, from a mechanism diagram to a multi-panel results figure. Zoom in to inspect its labels and panels, then open the same example in the plugin gallery to edit it with your data.',
-    intro: 'Each figure uses the same vector layers as the plugin gallery. Pick a figure, switch its language, or zoom in to inspect the artwork.',
+    homeIntro: 'Pick a layout, from a mechanism diagram to a multi-panel results figure. Zoom in to inspect its labels and panels, then open the same example in jds-figure Studio to edit it with your data.',
+    intro: 'Each figure uses the same vector layers as jds-figure Studio. Pick a figure, switch its language, or zoom in to inspect the artwork.',
     types: 'Choose a figure type', edition: 'Figure language', full: 'Enlarge figure', captions: 'Panel captions and data notes',
     source: 'Figure format reference', figure: 'Fig.', supplement: 'Supplementary Fig.', synthetic: 'Original schematics and simulated data',
     index: 'Figure', layers: 'editable layers', width: 'double-column print width', cardTitle: 'All eight figures',

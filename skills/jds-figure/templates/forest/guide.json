@@ -1,0 +1,72 @@
+{
+  "id": "forest",
+  "discipline": {
+    "id": "medicine",
+    "en": "Medicine",
+    "zh": "医学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "八项研究的效应量森林图",
+  "question": "单项研究如何影响合并效应量",
+  "composition": "a 森林图。b 漏斗图。c 权重 (%)。d 剔除后风险比。菱形为逆方差固定效应合并值，横线为 95% 区间。漏斗边界为正负 1.96 倍标准误，敏感性图逐次剔除一项研究。 教学示意与模拟数据。",
+  "slots": "对数效应量、标准误与独立研究编号",
+  "avoid": "置信区间和模型权重按同一尺度计算",
+  "code": "../atlas/medicine.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "八项研究的效应量森林图，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 对数效应量、标准误与独立研究编号 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Forest plot. b, Funnel plot. c, Weight (%). d, RR after omission. The diamond is the inverse-variance fixed-effect estimate. Whiskers represent 95% intervals. The funnel limits use ±1.96 standard errors. Each sensitivity point omits one study. Synthetic data and schematic illustrations.",
+    "zh": "a 森林图。b 漏斗图。c 权重 (%)。d 剔除后风险比。菱形为逆方差固定效应合并值，横线为 95% 区间。漏斗边界为正负 1.96 倍标准误，敏感性图逐次剔除一项研究。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.65
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.617,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.619,
+      "y": 0.512
+    },
+    {
+      "letter": "d",
+      "x": 0.619,
+      "y": 0.764
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Effect estimates across eight studies"
+}

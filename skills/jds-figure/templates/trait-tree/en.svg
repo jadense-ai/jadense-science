@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>Branching lineages and leaf traits</title>
+  <desc>a, Lineages. b, Trait matrix. c, Width (cm). d, Area (cm²). The topology is illustrative. Colours indicate four clades. Trait columns are normalized independently and the silhouettes use the same length-to-width ratios. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · Lineages">
+  <g id="trait-tree-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="trait-tree-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Lineage</text>
+  <g id="trait-tree-connector-3">
+    <path d="M 108 107 L 198 107" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-4">
+    <path d="M 198 64 L 198 128.5" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-5">
+    <path d="M 198 64 L 332 64" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-6">
+    <path d="M 198 128.5 L 262 128.5" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-7">
+    <path d="M 262 107 L 262 150" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-8">
+    <path d="M 262 107 L 332 107" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-9">
+    <path d="M 262 150 L 332 150" fill="none" stroke="#2863a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-10" x="355" y="69.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#2863a2">A</text>
+  <path id="trait-tree-shape-11" d="M391 64 Q423 41.6 455 64 Q423 86.4 391 64" fill="#a0bad6" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-12">
+    <path d="M 381 64 L 448 64" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-13" x="355" y="112.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#2863a2">B</text>
+  <path id="trait-tree-shape-14" d="M391 107 Q423 77.51 455 107 Q423 136.49 391 107" fill="#a0bad6" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-15">
+    <path d="M 381 107 L 448 107" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-16" x="355" y="155.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#2863a2">C</text>
+  <path id="trait-tree-shape-17" d="M391 150 Q423 111.96 455 150 Q423 188.04 391 150" fill="#a0bad6" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-18">
+    <path d="M 381 150 L 448 150" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-19">
+    <path d="M 108 236 L 198 236" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-20">
+    <path d="M 198 193 L 198 257.5" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-21">
+    <path d="M 198 193 L 332 193" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-22">
+    <path d="M 198 257.5 L 262 257.5" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-23">
+    <path d="M 262 236 L 262 279" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-24">
+    <path d="M 262 236 L 332 236" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-25">
+    <path d="M 262 279 L 332 279" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-26" x="355" y="198.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#c34d32">D</text>
+  <path id="trait-tree-shape-27" d="M391 193 Q423 168.12 455 193 Q423 217.88 391 193" fill="#e5b1a5" fill-rule="evenodd" stroke="#c34d32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-28">
+    <path d="M 381 193 L 448 193" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-29" x="355" y="241.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#c34d32">E</text>
+  <path id="trait-tree-shape-30" d="M391 236 Q423 196.68 455 236 Q423 275.32 391 236" fill="#e5b1a5" fill-rule="evenodd" stroke="#c34d32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-31">
+    <path d="M 381 236 L 448 236" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-32" x="355" y="284.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#c34d32">F</text>
+  <path id="trait-tree-shape-33" d="M391 279 Q423 229.95 455 279 Q423 328.05 391 279" fill="#e5b1a5" fill-rule="evenodd" stroke="#c34d32" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-34">
+    <path d="M 381 279 L 448 279" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-35">
+    <path d="M 108 365 L 198 365" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-36">
+    <path d="M 198 322 L 198 386.5" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-37">
+    <path d="M 198 322 L 332 322" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-38">
+    <path d="M 198 386.5 L 262 386.5" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-39">
+    <path d="M 262 365 L 262 408" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-40">
+    <path d="M 262 365 L 332 365" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-41">
+    <path d="M 262 408 L 332 408" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-42" x="355" y="327.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#007e79">G</text>
+  <path id="trait-tree-shape-43" d="M391 322 Q423 293.68 455 322 Q423 350.32 391 322" fill="#8fc6c4" fill-rule="evenodd" stroke="#007e79" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-44">
+    <path d="M 381 322 L 448 322" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-45" x="355" y="370.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#007e79">H</text>
+  <path id="trait-tree-shape-46" d="M391 365 Q423 333.44 455 365 Q423 396.56 391 365" fill="#8fc6c4" fill-rule="evenodd" stroke="#007e79" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-47">
+    <path d="M 381 365 L 448 365" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-48" x="355" y="413.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#007e79">I</text>
+  <path id="trait-tree-shape-49" d="M391 408 Q423 371.98 455 408 Q423 444.02 391 408" fill="#8fc6c4" fill-rule="evenodd" stroke="#007e79" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-50">
+    <path d="M 381 408 L 448 408" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-51">
+    <path d="M 108 494 L 198 494" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-52">
+    <path d="M 198 451 L 198 515.5" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-53">
+    <path d="M 198 451 L 332 451" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-54">
+    <path d="M 198 515.5 L 262 515.5" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-55">
+    <path d="M 262 494 L 262 537" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-56">
+    <path d="M 262 494 L 332 494" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-57">
+    <path d="M 262 537 L 332 537" fill="none" stroke="#76559b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-58" x="355" y="456.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#76559b">J</text>
+  <path id="trait-tree-shape-59" d="M391 451 Q423 423.94 455 451 Q423 478.06 391 451" fill="#c3b4d3" fill-rule="evenodd" stroke="#76559b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-60">
+    <path d="M 381 451 L 448 451" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-61" x="355" y="499.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#76559b">K</text>
+  <path id="trait-tree-shape-62" d="M391 494 Q423 457.87 455 494 Q423 530.13 391 494" fill="#c3b4d3" fill-rule="evenodd" stroke="#76559b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-63">
+    <path d="M 381 494 L 448 494" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-64" x="355" y="542.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#76559b">L</text>
+  <path id="trait-tree-shape-65" d="M391 537 Q423 493.47 455 537 Q423 580.53 391 537" fill="#c3b4d3" fill-rule="evenodd" stroke="#76559b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="trait-tree-connector-66">
+    <path d="M 381 537 L 448 537" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-67">
+    <path d="M 108 107 L 108 236" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-68">
+    <path d="M 44 171.5 L 108 171.5" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-69">
+    <path d="M 108 365 L 108 494" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-70">
+    <path d="M 44 429.5 L 108 429.5" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-71">
+    <path d="M 44 171.5 L 44 429.5" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  </g>
+  <g id="import-group-71" aria-label="B · Trait matrix">
+  <g id="trait-tree-text-72">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="493" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="trait-tree-text-73" x="535" y="25.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">L</text>
+  <text id="trait-tree-text-74" x="586" y="25.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">W</text>
+  <text id="trait-tree-text-75" x="637" y="25.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">L/W</text>
+  <text id="trait-tree-text-76" x="688" y="25.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">A</text>
+  <path id="trait-tree-shape-77" d="M510 42.5 L559 42.5 L559 83.5 L510 83.5 Z M561 42.5 L610 42.5 L610 83.5 L561 83.5 Z M663 42.5 L712 42.5 L712 83.5 L663 83.5 Z M612 257.5 L661 257.5 L661 298.5 L612 298.5 Z" fill="#fff8d1" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-78" d="M612 42.5 L661 42.5 L661 83.5 L612 83.5 Z M510 386.5 L559 386.5 L559 427.5 L510 427.5 Z M510 429.5 L559 429.5 L559 470.5 L510 470.5 Z M561 515.5 L610 515.5 L610 556.5 L561 556.5 Z M663 515.5 L712 515.5 L712 556.5 L663 556.5 Z" fill="#27194f" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-79" d="M510 85.5 L559 85.5 L559 126.5 L510 126.5 Z M663 214.5 L712 214.5 L712 255.5 L663 255.5 Z" fill="#8dd5bc" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-80" d="M561 85.5 L610 85.5 L610 126.5 L561 126.5 Z M612 128.5 L661 128.5 L661 169.5 L612 169.5 Z" fill="#94d8be" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-81" d="M612 85.5 L661 85.5 L661 126.5 L612 126.5 Z M510 300.5 L559 300.5 L559 341.5 L510 341.5 Z" fill="#228895" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-82" d="M663 85.5 L712 85.5 L712 126.5 L663 126.5 Z" fill="#b8e2c4" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-83" d="M510 128.5 L559 128.5 L559 169.5 L510 169.5 Z" fill="#55b4a8" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-84" d="M561 128.5 L610 128.5 L610 169.5 L561 169.5 Z M612 343.5 L661 343.5 L661 384.5 L612 384.5 Z" fill="#32a09b" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-85" d="M663 128.5 L712 128.5 L712 169.5 L663 169.5 Z M663 300.5 L712 300.5 L712 341.5 L663 341.5 Z" fill="#71c5b2" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-86" d="M510 171.5 L559 171.5 L559 212.5 L510 212.5 Z M510 257.5 L559 257.5 L559 298.5 L510 298.5 Z" fill="#6ac1b0" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-87" d="M561 171.5 L610 171.5 L610 212.5 L561 212.5 Z" fill="#b1e0c3" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-88" d="M612 171.5 L661 171.5 L661 212.5 L612 212.5 Z" fill="#284884" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-89" d="M663 171.5 L712 171.5 L712 212.5 L663 212.5 Z" fill="#bfe5c6" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-90" d="M510 214.5 L559 214.5 L559 255.5 L510 255.5 Z" fill="#86d1ba" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-91" d="M561 214.5 L610 214.5 L610 255.5 L561 255.5 Z" fill="#47aca3" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-92" d="M612 214.5 L661 214.5 L661 255.5 L612 255.5 Z" fill="#a3dcc0" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-93" d="M561 257.5 L610 257.5 L610 298.5 L561 298.5 Z M663 429.5 L712 429.5 L712 470.5 L663 470.5 Z" fill="#247494" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-94" d="M663 257.5 L712 257.5 L712 298.5 L663 298.5 Z" fill="#4eb0a6" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-95" d="M561 300.5 L610 300.5 L610 341.5 L561 341.5 Z" fill="#5cb9ab" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-96" d="M612 300.5 L661 300.5 L661 341.5 L612 341.5 Z" fill="#247895" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-97" d="M510 343.5 L559 343.5 L559 384.5 L510 384.5 Z" fill="#28407b" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-98" d="M561 343.5 L610 343.5 L610 384.5 L561 384.5 Z" fill="#238095" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-99" d="M663 343.5 L712 343.5 L712 384.5 L663 384.5 Z" fill="#237c95" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-100" d="M561 386.5 L610 386.5 L610 427.5 L561 427.5 Z" fill="#28447f" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-101" d="M612 386.5 L661 386.5 L661 427.5 L612 427.5 Z M612 472.5 L661 472.5 L661 513.5 L612 513.5 Z" fill="#78c9b5" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-102" d="M663 386.5 L712 386.5 L712 427.5 L663 427.5 Z" fill="#27356e" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-103" d="M561 429.5 L610 429.5 L610 470.5 L561 470.5 Z" fill="#218c95" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-104" d="M612 429.5 L661 429.5 L661 470.5 L612 470.5 Z" fill="#266894" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-105" d="M510 472.5 L559 472.5 L559 513.5 L510 513.5 Z" fill="#272d65" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-106" d="M561 472.5 L610 472.5 L610 513.5 L561 513.5 Z" fill="#285491" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-107" d="M663 472.5 L712 472.5 L712 513.5 L663 513.5 Z" fill="#284c88" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-108" d="M510 515.5 L559 515.5 L559 556.5 L510 556.5 Z" fill="#272961" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="trait-tree-shape-109" d="M612 515.5 L661 515.5 L661 556.5 L612 556.5 Z" fill="#cde9c8" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="import-group-109" aria-label="C · Width (cm)">
+  <g id="trait-tree-text-110">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="753" y="20.272616879174254">c</tspan>
+    </text>
+  </g>
+  <text id="trait-tree-text-111" x="776" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Width (cm)</text>
+  <g id="trait-tree-connector-112">
+    <path d="M 789 226 L 794 226" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-113" x="785" y="230.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="trait-tree-connector-114">
+    <path d="M 794 181.25 L 1097 181.25" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-115">
+    <path d="M 789 181.25 L 794 181.25" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-116" x="785" y="185.8" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="trait-tree-connector-117">
+    <path d="M 794 136.5 L 1097 136.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-118">
+    <path d="M 789 136.5 L 794 136.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-119" x="785" y="141.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="trait-tree-connector-120">
+    <path d="M 794 91.75 L 1097 91.75" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-121">
+    <path d="M 789 91.75 L 794 91.75" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-122" x="785" y="96.3" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <g id="trait-tree-connector-123">
+    <path d="M 794 47 L 1097 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-124">
+    <path d="M 789 47 L 794 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-125" x="785" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="trait-tree-connector-126">
+    <path d="M 794 47 L 794 226" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-127">
+    <path d="M 794 226 L 1097 226" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-128">
+    <path d="M 794 226 L 794 231" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-129" x="794" y="247.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <g id="trait-tree-connector-130">
+    <path d="M 869.75 226 L 869.75 231" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-131" x="869.75" y="247.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5</text>
+  <g id="trait-tree-connector-132">
+    <path d="M 945.5 226 L 945.5 231" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-133" x="945.5" y="247.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">7</text>
+  <g id="trait-tree-connector-134">
+    <path d="M 1021.25 226 L 1021.25 231" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-135" x="1021.25" y="247.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">9</text>
+  <g id="trait-tree-connector-136">
+    <path d="M 1097 226 L 1097 231" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-137" x="1097" y="247.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">11</text>
+  <text id="trait-tree-text-138" x="945.5" y="269.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Length (cm)</text>
+  <g id="trait-tree-shape-139">
+    <ellipse cx="831.875" cy="194.675" rx="5" ry="5" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-140">
+    <ellipse cx="884.1982135495991" cy="170.51" rx="5" ry="5" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-141">
+    <ellipse cx="907.2196400410227" cy="146.345" rx="5" ry="5" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-142">
+    <ellipse cx="898.5774203052674" cy="175.88" rx="5" ry="5" fill="#c34d32" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-143">
+    <ellipse cx="885.0211054902122" cy="151.71499999999997" rx="5" ry="5" fill="#c34d32" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-144">
+    <ellipse cx="897.8182430971336" cy="127.55" rx="5" ry="5" fill="#c34d32" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-145">
+    <ellipse cx="944.0071380057157" cy="157.08499999999998" rx="5" ry="5" fill="#007e79" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-146">
+    <ellipse cx="999.9258674264742" cy="132.92000000000002" rx="5" ry="5" fill="#007e79" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-147">
+    <ellipse cx="1032.9669435908606" cy="108.755" rx="5" ry="5" fill="#007e79" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-148">
+    <ellipse cx="1031.5564876285316" cy="138.29" rx="5" ry="5" fill="#76559b" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-149">
+    <ellipse cx="1015.7952004250651" cy="114.125" rx="5" ry="5" fill="#76559b" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-150">
+    <ellipse cx="1018.9778709268921" cy="89.96000000000001" rx="5" ry="5" fill="#76559b" stroke="#ffffff" stroke-width="1" />
+  </g>
+  </g>
+  <g id="import-group-150" aria-label="D · Area (cm²)">
+  <g id="trait-tree-text-151">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="753" y="308.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="trait-tree-text-152" x="776" y="308.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Area (cm²)</text>
+  <g id="trait-tree-connector-153">
+    <path d="M 789 514 L 794 514" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-154" x="785" y="518.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="trait-tree-connector-155">
+    <path d="M 794 454.3333333333333 L 1097 454.3333333333333" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-156">
+    <path d="M 789 454.3333333333333 L 794 454.3333333333333" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-157" x="785" y="458.8833333333333" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">15</text>
+  <g id="trait-tree-connector-158">
+    <path d="M 794 394.6666666666667 L 1097 394.6666666666667" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-159">
+    <path d="M 789 394.6666666666667 L 794 394.6666666666667" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-160" x="785" y="399.2166666666667" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="trait-tree-connector-161">
+    <path d="M 794 335 L 1097 335" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-162">
+    <path d="M 789 335 L 794 335" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-163" x="785" y="339.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">45</text>
+  <g id="trait-tree-connector-164">
+    <path d="M 794 335 L 794 514" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-165">
+    <path d="M 794 514 L 1097 514" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="trait-tree-connector-166">
+    <path d="M 794 514 L 794 519" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-167" x="794" y="535.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <g id="trait-tree-connector-168">
+    <path d="M 869.75 514 L 869.75 519" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-169" x="869.75" y="535.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5</text>
+  <g id="trait-tree-connector-170">
+    <path d="M 945.5 514 L 945.5 519" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-171" x="945.5" y="535.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">7</text>
+  <g id="trait-tree-connector-172">
+    <path d="M 1021.25 514 L 1021.25 519" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-173" x="1021.25" y="535.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">9</text>
+  <g id="trait-tree-connector-174">
+    <path d="M 1097 514 L 1097 519" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="trait-tree-text-175" x="1097" y="535.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">11</text>
+  <text id="trait-tree-text-176" x="945.5" y="557.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Length (cm)</text>
+  <g id="trait-tree-shape-177">
+    <ellipse cx="831.875" cy="498.85262222222224" rx="5" ry="5" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-178">
+    <ellipse cx="884.1982135495991" cy="477.90042293974165" rx="5" ry="5" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-179">
+    <ellipse cx="907.2196400410227" cy="456.3266327390251" rx="5" ry="5" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-180">
+    <ellipse cx="898.5774203052674" cy="479.09365552592124" rx="5" ry="5" fill="#c34d32" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-181">
+    <ellipse cx="885.0211054902122" cy="465.4780376688863" rx="5" ry="5" fill="#c34d32" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-182">
+    <ellipse cx="897.8182430971336" cy="445.6725234651731" rx="5" ry="5" fill="#c34d32" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-183">
+    <ellipse cx="944.0071380057157" cy="456.0109683483907" rx="5" ry="5" fill="#007e79" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-184">
+    <ellipse cx="999.9258674264742" cy="419.0641769646317" rx="5" ry="5" fill="#007e79" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-185">
+    <ellipse cx="1032.9669435908606" cy="382.0527144559567" rx="5" ry="5" fill="#007e79" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-186">
+    <ellipse cx="1031.5564876285316" cy="415.6862029526085" rx="5" ry="5" fill="#76559b" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-187">
+    <ellipse cx="1015.7952004250651" cy="394.22780551305044" rx="5" ry="5" fill="#76559b" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="trait-tree-shape-188">
+    <ellipse cx="1018.9778709268921" cy="366.97506240629815" rx="5" ry="5" fill="#76559b" stroke="#ffffff" stroke-width="1" />
+  </g>
+  </g>
+</svg>

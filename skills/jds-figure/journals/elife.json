@@ -1,0 +1,200 @@
+{
+  "id": "elife",
+  "name": "eLife",
+  "stage": "Version of Record正式版文件准备，Reviewed Preprint阶段尽量减少格式调整",
+  "scope": "生命科学及医学，正文图、补充图及附录图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "halftone": {
+      "requiredMin": 300
+    },
+    "combination": {
+      "requiredMin": 300
+    },
+    "lineArt": {
+      "requiredMin": 300
+    },
+    "condition": "作者指南统一规定，未另分图种"
+  },
+  "formats": {
+    "authorGuide": {
+      "accepted": [
+        "TIFF",
+        "JPG",
+        "EPS",
+        "AI",
+        "PDF"
+      ],
+      "tiffBits": 8,
+      "pdfRequired": "矢量PDF"
+    },
+    "vorChecklist": {
+      "accepted": [
+        "PDF",
+        "EPS",
+        "AI",
+        "JPEG",
+        "PNG",
+        "TIFF"
+      ],
+      "tiffBits": 16
+    },
+    "conflict": "正式版清单另列PNG及16位TIFF，作者指南列8位TIFF，未确认优先级"
+  },
+  "panelLabels": {
+    "case": null,
+    "style": null,
+    "required": "每幅图及补充图独立上传，分面预先合并成单个图文件"
+  },
+  "aiImagePolicy": {
+    "mainFigure": null,
+    "general": "使用生成式AI须在材料与方法中明确说明，作者对准确性和科研诚信负责",
+    "strikingImage": "明确禁止AI生成的宣传精选图"
+  },
+  "notes": [
+    "要求RGB，减少多余白边，关闭隐藏图层，不支持多页图文件。",
+    "建议主图及其图注合计不超过一个PDF页面，未规定毫米高度。",
+    "正式版清单禁止在图文件中加入图号、标题或作者姓名。",
+    "补充图须关联主图，每幅主图下从1重新编号。",
+    "凝胶和印迹图须提供原始未编辑图及标注相关条带的未裁剪图。"
+  ],
+  "sources": [
+    {
+      "scope": "eLife官方投稿系统作者指南及AI政策",
+      "url": "https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html"
+    },
+    {
+      "scope": "eLife正式版文件清单，官方DOCX",
+      "url": "https://elife-cdn.s3.amazonaws.com/xpub/guides/VOR_checklist.docx"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "Version of Record正式版文件准备，Reviewed Preprint阶段尽量减少格式调整",
+      "appliesTo": "生命科学及医学，正文图、补充图及附录图",
+      "level": "see_details",
+      "condition": "按300 dpi上传的物理宽度下限",
+      "details": {
+        "fixedColumns": null,
+        "uploadRequiredMin": 100,
+        "fullPageUploadRequiredMin": 200,
+        "condition": "按300 dpi上传的物理宽度下限"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "Version of Record正式版文件准备，Reviewed Preprint阶段尽量减少格式调整",
+      "appliesTo": "生命科学及医学，正文图、补充图及附录图",
+      "level": "see_details",
+      "condition": "作者指南统一规定，未另分图种",
+      "details": {
+        "halftone": {
+          "requiredMin": 300
+        },
+        "combination": {
+          "requiredMin": 300
+        },
+        "lineArt": {
+          "requiredMin": 300
+        },
+        "condition": "作者指南统一规定，未另分图种"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "Version of Record正式版文件准备，Reviewed Preprint阶段尽量减少格式调整",
+      "appliesTo": "生命科学及医学，正文图、补充图及附录图",
+      "level": "conflict",
+      "condition": null,
+      "details": {
+        "authorGuide": {
+          "accepted": [
+            "TIFF",
+            "JPG",
+            "EPS",
+            "AI",
+            "PDF"
+          ],
+          "tiffBits": 8,
+          "pdfRequired": "矢量PDF"
+        },
+        "vorChecklist": {
+          "accepted": [
+            "PDF",
+            "EPS",
+            "AI",
+            "JPEG",
+            "PNG",
+            "TIFF"
+          ],
+          "tiffBits": 16
+        },
+        "conflict": "正式版清单另列PNG及16位TIFF，作者指南列8位TIFF，未确认优先级"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "Version of Record正式版文件准备，Reviewed Preprint阶段尽量减少格式调整",
+      "appliesTo": "生命科学及医学，正文图、补充图及附录图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "case": null,
+        "style": null,
+        "required": "每幅图及补充图独立上传，分面预先合并成单个图文件"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "Version of Record正式版文件准备，Reviewed Preprint阶段尽量减少格式调整",
+      "appliesTo": "生命科学及医学，正文图、补充图及附录图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "mainFigure": null,
+        "general": "使用生成式AI须在材料与方法中明确说明，作者对准确性和科研诚信负责",
+        "strikingImage": "明确禁止AI生成的宣传精选图"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ]
+}

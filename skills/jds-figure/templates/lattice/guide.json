@@ -1,0 +1,72 @@
+{
+  "id": "lattice",
+  "discipline": {
+    "id": "chemistry",
+    "en": "Chemistry",
+    "zh": "化学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "从立方晶胞到粉末衍射谱",
+  "question": "晶格常数如何影响粉末衍射峰位",
+  "composition": "a 简单立方点阵。b 光程差。c 强度 (a.u.)。d 2θ (°)。简单立方模型，晶格常数为 0.42 nm，波长为 0.154 nm。峰心按布拉格定律计算，峰强为示意。 教学示意与模拟数据。",
+  "slots": "晶格常数、波长、晶面指数和峰强",
+  "avoid": "球半径和相对峰高为示意，不能据此定相",
+  "code": "../atlas/chemistry.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "从立方晶胞到粉末衍射谱，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 晶格常数、波长、晶面指数和峰强 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Simple cubic lattice. b, Path difference. c, Intensity (a.u.). d, 2θ (°). Primitive cubic model with a = 0.42 nm and wavelength 0.154 nm. Peak centres follow Bragg’s law. Relative intensities are illustrative. Synthetic data and schematic illustrations.",
+    "zh": "a 简单立方点阵。b 光程差。c 强度 (a.u.)。d 2θ (°)。简单立方模型，晶格常数为 0.42 nm，波长为 0.154 nm。峰心按布拉格定律计算，峰强为示意。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      5.56,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.379,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.579
+    },
+    {
+      "letter": "d",
+      "x": 0.653,
+      "y": 0.579
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "From a cubic cell to a powder pattern"
+}

@@ -1,0 +1,1826 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>From a cubic cell to a powder pattern</title>
+  <desc>a, Simple cubic lattice. b, Path difference. c, Intensity (a.u.). d, 2θ (°). Primitive cubic model with a = 0.42 nm and wavelength 0.154 nm. Peak centres follow Bragg’s law. Relative intensities are illustrative. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · Simple cubic lattice">
+  <g id="lattice-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <g id="lattice-connector-2">
+    <path d="M 160 181 L 259 199" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-3">
+    <path d="M 160 181 L 112 208" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-4">
+    <path d="M 160 181 L 160 101" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-5">
+    <ellipse cx="160" cy="181" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-6">
+    <ellipse cx="160" cy="181" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-7">
+    <ellipse cx="159.232" cy="180.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-8">
+    <ellipse cx="158.464" cy="179.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-9">
+    <ellipse cx="157.696" cy="178.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-10">
+    <ellipse cx="156.928" cy="177.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-11">
+    <ellipse cx="156.16" cy="176.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-12">
+    <path d="M 259 199 L 358 217" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-13">
+    <path d="M 259 199 L 211 226" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-14">
+    <path d="M 259 199 L 259 119" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-15">
+    <ellipse cx="259" cy="199" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-16">
+    <ellipse cx="259" cy="199" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-17">
+    <ellipse cx="258.232" cy="198.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-18">
+    <ellipse cx="257.464" cy="197.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-19">
+    <ellipse cx="256.696" cy="196.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-20">
+    <ellipse cx="255.928" cy="195.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-21">
+    <ellipse cx="255.16" cy="194.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-22">
+    <path d="M 358 217 L 310 244" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-23">
+    <path d="M 358 217 L 358 137" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-24">
+    <ellipse cx="358" cy="217" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-25">
+    <ellipse cx="358" cy="217" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-26">
+    <ellipse cx="357.232" cy="216.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-27">
+    <ellipse cx="356.464" cy="215.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-28">
+    <ellipse cx="355.696" cy="214.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-29">
+    <ellipse cx="354.928" cy="213.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-30">
+    <ellipse cx="354.16" cy="212.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-31">
+    <path d="M 160 101 L 259 119" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-32">
+    <path d="M 160 101 L 112 128" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-33">
+    <path d="M 160 101 L 160 21" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-34">
+    <ellipse cx="160" cy="101" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-35">
+    <ellipse cx="160" cy="101" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-36">
+    <ellipse cx="159.232" cy="100.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-37">
+    <ellipse cx="158.464" cy="99.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-38">
+    <ellipse cx="157.696" cy="98.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-39">
+    <ellipse cx="156.928" cy="97.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-40">
+    <ellipse cx="156.16" cy="96.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-41">
+    <path d="M 259 119 L 358 137" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-42">
+    <path d="M 259 119 L 211 146" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-43">
+    <path d="M 259 119 L 259 39" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-44">
+    <ellipse cx="259" cy="119" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-45">
+    <ellipse cx="259" cy="119" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-46">
+    <ellipse cx="258.232" cy="118.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-47">
+    <ellipse cx="257.464" cy="117.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-48">
+    <ellipse cx="256.696" cy="116.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-49">
+    <ellipse cx="255.928" cy="115.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-50">
+    <ellipse cx="255.16" cy="114.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-51">
+    <path d="M 358 137 L 310 164" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-52">
+    <path d="M 358 137 L 358 57" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-53">
+    <ellipse cx="358" cy="137" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-54">
+    <ellipse cx="358" cy="137" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-55">
+    <ellipse cx="357.232" cy="136.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-56">
+    <ellipse cx="356.464" cy="135.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-57">
+    <ellipse cx="355.696" cy="134.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-58">
+    <ellipse cx="354.928" cy="133.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-59">
+    <ellipse cx="354.16" cy="132.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-60">
+    <path d="M 160 21 L 259 39" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-61">
+    <path d="M 160 21 L 112 48" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-62">
+    <ellipse cx="160" cy="21" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-63">
+    <ellipse cx="160" cy="21" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-64">
+    <ellipse cx="159.232" cy="20.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-65">
+    <ellipse cx="158.464" cy="19.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-66">
+    <ellipse cx="157.696" cy="18.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-67">
+    <ellipse cx="156.928" cy="17.496000000000002" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-68">
+    <ellipse cx="156.16" cy="16.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-69">
+    <path d="M 259 39 L 358 57" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-70">
+    <path d="M 259 39 L 211 66" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-71">
+    <ellipse cx="259" cy="39" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-72">
+    <ellipse cx="259" cy="39" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-73">
+    <ellipse cx="258.232" cy="38.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-74">
+    <ellipse cx="257.464" cy="37.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-75">
+    <ellipse cx="256.696" cy="36.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-76">
+    <ellipse cx="255.928" cy="35.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-77">
+    <ellipse cx="255.16" cy="34.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-78">
+    <path d="M 358 57 L 310 84" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-79">
+    <ellipse cx="358" cy="57" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-80">
+    <ellipse cx="358" cy="57" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-81">
+    <ellipse cx="357.232" cy="56.12400000000001" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-82">
+    <ellipse cx="356.464" cy="55.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-83">
+    <ellipse cx="355.696" cy="54.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-84">
+    <ellipse cx="354.928" cy="53.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-85">
+    <ellipse cx="354.16" cy="52.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-86">
+    <path d="M 112 208 L 211 226" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-87">
+    <path d="M 112 208 L 64 235" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-88">
+    <path d="M 112 208 L 112 128" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-89">
+    <ellipse cx="112" cy="208" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-90">
+    <ellipse cx="112" cy="208" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-91">
+    <ellipse cx="111.232" cy="207.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-92">
+    <ellipse cx="110.464" cy="206.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-93">
+    <ellipse cx="109.696" cy="205.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-94">
+    <ellipse cx="108.928" cy="204.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-95">
+    <ellipse cx="108.16" cy="203.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-96">
+    <path d="M 211 226 L 310 244" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-97">
+    <path d="M 211 226 L 163 253" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-98">
+    <path d="M 211 226 L 211 146" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-99">
+    <ellipse cx="211" cy="226" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-100">
+    <ellipse cx="211" cy="226" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-101">
+    <ellipse cx="210.232" cy="225.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-102">
+    <ellipse cx="209.464" cy="224.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-103">
+    <ellipse cx="208.696" cy="223.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-104">
+    <ellipse cx="207.928" cy="222.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-105">
+    <ellipse cx="207.16" cy="221.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-106">
+    <path d="M 310 244 L 262 271" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-107">
+    <path d="M 310 244 L 310 164" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-108">
+    <ellipse cx="310" cy="244" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-109">
+    <ellipse cx="310" cy="244" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-110">
+    <ellipse cx="309.232" cy="243.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-111">
+    <ellipse cx="308.464" cy="242.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-112">
+    <ellipse cx="307.696" cy="241.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-113">
+    <ellipse cx="306.928" cy="240.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-114">
+    <ellipse cx="306.16" cy="239.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-115">
+    <path d="M 112 128 L 211 146" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-116">
+    <path d="M 112 128 L 64 155" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-117">
+    <path d="M 112 128 L 112 48" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-118">
+    <ellipse cx="112" cy="128" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-119">
+    <ellipse cx="112" cy="128" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-120">
+    <ellipse cx="111.232" cy="127.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-121">
+    <ellipse cx="110.464" cy="126.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-122">
+    <ellipse cx="109.696" cy="125.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-123">
+    <ellipse cx="108.928" cy="124.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-124">
+    <ellipse cx="108.16" cy="123.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-125">
+    <path d="M 211 146 L 310 164" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-126">
+    <path d="M 211 146 L 163 173" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-127">
+    <path d="M 211 146 L 211 66" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-128">
+    <ellipse cx="211" cy="146" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-129">
+    <ellipse cx="211" cy="146" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-130">
+    <ellipse cx="210.232" cy="145.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-131">
+    <ellipse cx="209.464" cy="144.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-132">
+    <ellipse cx="208.696" cy="143.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-133">
+    <ellipse cx="207.928" cy="142.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-134">
+    <ellipse cx="207.16" cy="141.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-135">
+    <path d="M 310 164 L 262 191" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-136">
+    <path d="M 310 164 L 310 84" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-137">
+    <ellipse cx="310" cy="164" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-138">
+    <ellipse cx="310" cy="164" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-139">
+    <ellipse cx="309.232" cy="163.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-140">
+    <ellipse cx="308.464" cy="162.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-141">
+    <ellipse cx="307.696" cy="161.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-142">
+    <ellipse cx="306.928" cy="160.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-143">
+    <ellipse cx="306.16" cy="159.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-144">
+    <path d="M 112 48 L 211 66" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-145">
+    <path d="M 112 48 L 64 75" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-146">
+    <ellipse cx="112" cy="48" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-147">
+    <ellipse cx="112" cy="48" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-148">
+    <ellipse cx="111.232" cy="47.12400000000001" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-149">
+    <ellipse cx="110.464" cy="46.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-150">
+    <ellipse cx="109.696" cy="45.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-151">
+    <ellipse cx="108.928" cy="44.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-152">
+    <ellipse cx="108.16" cy="43.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-153">
+    <path d="M 211 66 L 310 84" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-154">
+    <path d="M 211 66 L 163 93" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-155">
+    <ellipse cx="211" cy="66" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-156">
+    <ellipse cx="211" cy="66" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-157">
+    <ellipse cx="210.232" cy="65.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-158">
+    <ellipse cx="209.464" cy="64.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-159">
+    <ellipse cx="208.696" cy="63.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-160">
+    <ellipse cx="207.928" cy="62.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-161">
+    <ellipse cx="207.16" cy="61.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-162">
+    <path d="M 310 84 L 262 111" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-163">
+    <ellipse cx="310" cy="84" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-164">
+    <ellipse cx="310" cy="84" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-165">
+    <ellipse cx="309.232" cy="83.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-166">
+    <ellipse cx="308.464" cy="82.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-167">
+    <ellipse cx="307.696" cy="81.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-168">
+    <ellipse cx="306.928" cy="80.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-169">
+    <ellipse cx="306.16" cy="79.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-170">
+    <path d="M 64 235 L 163 253" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-171">
+    <path d="M 64 235 L 64 155" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-172">
+    <ellipse cx="64" cy="235" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-173">
+    <ellipse cx="64" cy="235" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-174">
+    <ellipse cx="63.232" cy="234.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-175">
+    <ellipse cx="62.464" cy="233.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-176">
+    <ellipse cx="61.696" cy="232.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-177">
+    <ellipse cx="60.928" cy="231.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-178">
+    <ellipse cx="60.16" cy="230.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-179">
+    <path d="M 163 253 L 262 271" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-180">
+    <path d="M 163 253 L 163 173" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-181">
+    <ellipse cx="163" cy="253" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-182">
+    <ellipse cx="163" cy="253" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-183">
+    <ellipse cx="162.232" cy="252.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-184">
+    <ellipse cx="161.464" cy="251.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-185">
+    <ellipse cx="160.696" cy="250.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-186">
+    <ellipse cx="159.928" cy="249.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-187">
+    <ellipse cx="159.16" cy="248.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-188">
+    <path d="M 262 271 L 262 191" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-189">
+    <ellipse cx="262" cy="271" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-190">
+    <ellipse cx="262" cy="271" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-191">
+    <ellipse cx="261.232" cy="270.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-192">
+    <ellipse cx="260.464" cy="269.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-193">
+    <ellipse cx="259.696" cy="268.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-194">
+    <ellipse cx="258.928" cy="267.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-195">
+    <ellipse cx="258.16" cy="266.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-196">
+    <path d="M 64 155 L 163 173" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-197">
+    <path d="M 64 155 L 64 75" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-198">
+    <ellipse cx="64" cy="155" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-199">
+    <ellipse cx="64" cy="155" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-200">
+    <ellipse cx="63.232" cy="154.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-201">
+    <ellipse cx="62.464" cy="153.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-202">
+    <ellipse cx="61.696" cy="152.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-203">
+    <ellipse cx="60.928" cy="151.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-204">
+    <ellipse cx="60.16" cy="150.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-205">
+    <path d="M 163 173 L 262 191" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-206">
+    <path d="M 163 173 L 163 93" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-207">
+    <ellipse cx="163" cy="173" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-208">
+    <ellipse cx="163" cy="173" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-209">
+    <ellipse cx="162.232" cy="172.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-210">
+    <ellipse cx="161.464" cy="171.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-211">
+    <ellipse cx="160.696" cy="170.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-212">
+    <ellipse cx="159.928" cy="169.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-213">
+    <ellipse cx="159.16" cy="168.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-214">
+    <path d="M 262 191 L 262 111" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-215">
+    <ellipse cx="262" cy="191" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-216">
+    <ellipse cx="262" cy="191" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-217">
+    <ellipse cx="261.232" cy="190.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-218">
+    <ellipse cx="260.464" cy="189.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-219">
+    <ellipse cx="259.696" cy="188.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-220">
+    <ellipse cx="258.928" cy="187.496" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-221">
+    <ellipse cx="258.16" cy="186.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-222">
+    <path d="M 64 75 L 163 93" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-223">
+    <ellipse cx="64" cy="75" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-224">
+    <ellipse cx="64" cy="75" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-225">
+    <ellipse cx="63.232" cy="74.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-226">
+    <ellipse cx="62.464" cy="73.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-227">
+    <ellipse cx="61.696" cy="72.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-228">
+    <ellipse cx="60.928" cy="71.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-229">
+    <ellipse cx="60.16" cy="70.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-230">
+    <path d="M 163 93 L 262 111" fill="none" stroke="#526878" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-231">
+    <ellipse cx="163" cy="93" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-232">
+    <ellipse cx="163" cy="93" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-233">
+    <ellipse cx="162.232" cy="92.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-234">
+    <ellipse cx="161.464" cy="91.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-235">
+    <ellipse cx="160.696" cy="90.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-236">
+    <ellipse cx="159.928" cy="89.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-237">
+    <ellipse cx="159.16" cy="88.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-238">
+    <ellipse cx="262" cy="111" rx="12" ry="12" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-239">
+    <ellipse cx="262" cy="111" rx="11.040000000000001" ry="11.040000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-240">
+    <ellipse cx="261.232" cy="110.124" rx="9.456" ry="9.456" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-241">
+    <ellipse cx="260.464" cy="109.248" rx="7.872" ry="7.872" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-242">
+    <ellipse cx="259.696" cy="108.372" rx="6.288" ry="6.288" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-243">
+    <ellipse cx="258.928" cy="107.49600000000001" rx="4.704000000000001" ry="4.704000000000001" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-244">
+    <ellipse cx="258.16" cy="106.62" rx="3.12" ry="3.12" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <path id="lattice-shape-245" d="M163 253 L259 199 L259 39 L163 93 Z" fill="#c34d32" fill-rule="evenodd" stroke="#c34d32" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.340" />
+  <path id="lattice-shape-246" d="M262 271 L358 217 L358 57 L262 111 Z" fill="#c34d32" fill-rule="evenodd" stroke="#c34d32" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.340" />
+  <text id="lattice-text-247" x="212" y="306.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#c34d32">(100)</text>
+  </g>
+  <g id="import-group-247" aria-label="B · Path difference">
+  <g id="lattice-text-248">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="428" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="lattice-text-249" x="451" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">2d sin θ = λ</text>
+  <g id="lattice-connector-250">
+    <path d="M 461 134 L 1074 134" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-251">
+    <ellipse cx="480" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-252">
+    <ellipse cx="480" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-253">
+    <ellipse cx="479.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-254">
+    <ellipse cx="478.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-255">
+    <ellipse cx="478.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-256">
+    <ellipse cx="477.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-257">
+    <ellipse cx="477.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-258">
+    <ellipse cx="524" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-259">
+    <ellipse cx="524" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-260">
+    <ellipse cx="523.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-261">
+    <ellipse cx="522.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-262">
+    <ellipse cx="522.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-263">
+    <ellipse cx="521.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-264">
+    <ellipse cx="521.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-265">
+    <ellipse cx="568" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-266">
+    <ellipse cx="568" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-267">
+    <ellipse cx="567.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-268">
+    <ellipse cx="566.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-269">
+    <ellipse cx="566.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-270">
+    <ellipse cx="565.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-271">
+    <ellipse cx="565.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-272">
+    <ellipse cx="612" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-273">
+    <ellipse cx="612" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-274">
+    <ellipse cx="611.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-275">
+    <ellipse cx="610.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-276">
+    <ellipse cx="610.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-277">
+    <ellipse cx="609.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-278">
+    <ellipse cx="609.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-279">
+    <ellipse cx="656" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-280">
+    <ellipse cx="656" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-281">
+    <ellipse cx="655.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-282">
+    <ellipse cx="654.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-283">
+    <ellipse cx="654.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-284">
+    <ellipse cx="653.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-285">
+    <ellipse cx="653.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-286">
+    <ellipse cx="700" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-287">
+    <ellipse cx="700" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-288">
+    <ellipse cx="699.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-289">
+    <ellipse cx="698.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-290">
+    <ellipse cx="698.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-291">
+    <ellipse cx="697.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-292">
+    <ellipse cx="697.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-293">
+    <ellipse cx="744" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-294">
+    <ellipse cx="744" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-295">
+    <ellipse cx="743.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-296">
+    <ellipse cx="742.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-297">
+    <ellipse cx="742.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-298">
+    <ellipse cx="741.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-299">
+    <ellipse cx="741.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-300">
+    <ellipse cx="788" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-301">
+    <ellipse cx="788" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-302">
+    <ellipse cx="787.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-303">
+    <ellipse cx="786.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-304">
+    <ellipse cx="786.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-305">
+    <ellipse cx="785.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-306">
+    <ellipse cx="785.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-307">
+    <ellipse cx="832" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-308">
+    <ellipse cx="832" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-309">
+    <ellipse cx="831.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-310">
+    <ellipse cx="830.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-311">
+    <ellipse cx="830.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-312">
+    <ellipse cx="829.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-313">
+    <ellipse cx="829.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-314">
+    <ellipse cx="876" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-315">
+    <ellipse cx="876" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-316">
+    <ellipse cx="875.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-317">
+    <ellipse cx="874.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-318">
+    <ellipse cx="874.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-319">
+    <ellipse cx="873.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-320">
+    <ellipse cx="873.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-321">
+    <ellipse cx="920" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-322">
+    <ellipse cx="920" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-323">
+    <ellipse cx="919.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-324">
+    <ellipse cx="918.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-325">
+    <ellipse cx="918.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-326">
+    <ellipse cx="917.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-327">
+    <ellipse cx="917.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-328">
+    <ellipse cx="964" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-329">
+    <ellipse cx="964" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-330">
+    <ellipse cx="963.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-331">
+    <ellipse cx="962.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-332">
+    <ellipse cx="962.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-333">
+    <ellipse cx="961.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-334">
+    <ellipse cx="961.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-335">
+    <ellipse cx="1008" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-336">
+    <ellipse cx="1008" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-337">
+    <ellipse cx="1007.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-338">
+    <ellipse cx="1006.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-339">
+    <ellipse cx="1006.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-340">
+    <ellipse cx="1005.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-341">
+    <ellipse cx="1005.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-342">
+    <ellipse cx="1052" cy="134" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-343">
+    <ellipse cx="1052" cy="134" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-344">
+    <ellipse cx="1051.424" cy="133.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-345">
+    <ellipse cx="1050.848" cy="132.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-346">
+    <ellipse cx="1050.272" cy="132.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-347">
+    <ellipse cx="1049.696" cy="131.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-348">
+    <ellipse cx="1049.12" cy="130.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-349">
+    <path d="M 557 49 L 739.6848628968272 132.0385740440124" fill="none" stroke="#c34d32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="lattice-shape-350" d="M744 134 L736.1 133.79 L738.65 128.19 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="lattice-connector-351">
+    <path d="M 744 134 L 926.6848628968272 50.961425955987615" fill="none" stroke="#c34d32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="lattice-shape-352" d="M931 49 L925.65 54.81 L923.1 49.21 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="lattice-connector-353">
+    <path d="M 461 193 L 1074 193" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-354">
+    <ellipse cx="480" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-355">
+    <ellipse cx="480" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-356">
+    <ellipse cx="479.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-357">
+    <ellipse cx="478.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-358">
+    <ellipse cx="478.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-359">
+    <ellipse cx="477.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-360">
+    <ellipse cx="477.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-361">
+    <ellipse cx="524" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-362">
+    <ellipse cx="524" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-363">
+    <ellipse cx="523.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-364">
+    <ellipse cx="522.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-365">
+    <ellipse cx="522.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-366">
+    <ellipse cx="521.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-367">
+    <ellipse cx="521.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-368">
+    <ellipse cx="568" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-369">
+    <ellipse cx="568" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-370">
+    <ellipse cx="567.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-371">
+    <ellipse cx="566.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-372">
+    <ellipse cx="566.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-373">
+    <ellipse cx="565.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-374">
+    <ellipse cx="565.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-375">
+    <ellipse cx="612" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-376">
+    <ellipse cx="612" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-377">
+    <ellipse cx="611.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-378">
+    <ellipse cx="610.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-379">
+    <ellipse cx="610.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-380">
+    <ellipse cx="609.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-381">
+    <ellipse cx="609.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-382">
+    <ellipse cx="656" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-383">
+    <ellipse cx="656" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-384">
+    <ellipse cx="655.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-385">
+    <ellipse cx="654.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-386">
+    <ellipse cx="654.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-387">
+    <ellipse cx="653.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-388">
+    <ellipse cx="653.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-389">
+    <ellipse cx="700" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-390">
+    <ellipse cx="700" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-391">
+    <ellipse cx="699.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-392">
+    <ellipse cx="698.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-393">
+    <ellipse cx="698.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-394">
+    <ellipse cx="697.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-395">
+    <ellipse cx="697.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-396">
+    <ellipse cx="744" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-397">
+    <ellipse cx="744" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-398">
+    <ellipse cx="743.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-399">
+    <ellipse cx="742.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-400">
+    <ellipse cx="742.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-401">
+    <ellipse cx="741.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-402">
+    <ellipse cx="741.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-403">
+    <ellipse cx="788" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-404">
+    <ellipse cx="788" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-405">
+    <ellipse cx="787.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-406">
+    <ellipse cx="786.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-407">
+    <ellipse cx="786.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-408">
+    <ellipse cx="785.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-409">
+    <ellipse cx="785.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-410">
+    <ellipse cx="832" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-411">
+    <ellipse cx="832" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-412">
+    <ellipse cx="831.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-413">
+    <ellipse cx="830.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-414">
+    <ellipse cx="830.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-415">
+    <ellipse cx="829.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-416">
+    <ellipse cx="829.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-417">
+    <ellipse cx="876" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-418">
+    <ellipse cx="876" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-419">
+    <ellipse cx="875.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-420">
+    <ellipse cx="874.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-421">
+    <ellipse cx="874.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-422">
+    <ellipse cx="873.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-423">
+    <ellipse cx="873.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-424">
+    <ellipse cx="920" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-425">
+    <ellipse cx="920" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-426">
+    <ellipse cx="919.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-427">
+    <ellipse cx="918.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-428">
+    <ellipse cx="918.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-429">
+    <ellipse cx="917.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-430">
+    <ellipse cx="917.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-431">
+    <ellipse cx="964" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-432">
+    <ellipse cx="964" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-433">
+    <ellipse cx="963.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-434">
+    <ellipse cx="962.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-435">
+    <ellipse cx="962.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-436">
+    <ellipse cx="961.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-437">
+    <ellipse cx="961.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-438">
+    <ellipse cx="1008" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-439">
+    <ellipse cx="1008" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-440">
+    <ellipse cx="1007.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-441">
+    <ellipse cx="1006.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-442">
+    <ellipse cx="1006.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-443">
+    <ellipse cx="1005.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-444">
+    <ellipse cx="1005.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-445">
+    <ellipse cx="1052" cy="193" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-446">
+    <ellipse cx="1052" cy="193" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-447">
+    <ellipse cx="1051.424" cy="192.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-448">
+    <ellipse cx="1050.848" cy="191.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-449">
+    <ellipse cx="1050.272" cy="191.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-450">
+    <ellipse cx="1049.696" cy="190.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-451">
+    <ellipse cx="1049.12" cy="189.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-452">
+    <path d="M 557 108 L 739.6848628968272 191.0385740440124" fill="none" stroke="#c34d32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="lattice-shape-453" d="M744 193 L736.1 192.79 L738.65 187.19 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="lattice-connector-454">
+    <path d="M 744 193 L 926.6848628968272 109.96142595598761" fill="none" stroke="#c34d32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="lattice-shape-455" d="M931 108 L925.65 113.81 L923.1 108.21 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="lattice-connector-456">
+    <path d="M 461 252 L 1074 252" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-shape-457">
+    <ellipse cx="480" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-458">
+    <ellipse cx="480" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-459">
+    <ellipse cx="479.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-460">
+    <ellipse cx="478.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-461">
+    <ellipse cx="478.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-462">
+    <ellipse cx="477.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-463">
+    <ellipse cx="477.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-464">
+    <ellipse cx="524" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-465">
+    <ellipse cx="524" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-466">
+    <ellipse cx="523.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-467">
+    <ellipse cx="522.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-468">
+    <ellipse cx="522.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-469">
+    <ellipse cx="521.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-470">
+    <ellipse cx="521.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-471">
+    <ellipse cx="568" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-472">
+    <ellipse cx="568" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-473">
+    <ellipse cx="567.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-474">
+    <ellipse cx="566.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-475">
+    <ellipse cx="566.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-476">
+    <ellipse cx="565.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-477">
+    <ellipse cx="565.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-478">
+    <ellipse cx="612" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-479">
+    <ellipse cx="612" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-480">
+    <ellipse cx="611.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-481">
+    <ellipse cx="610.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-482">
+    <ellipse cx="610.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-483">
+    <ellipse cx="609.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-484">
+    <ellipse cx="609.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-485">
+    <ellipse cx="656" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-486">
+    <ellipse cx="656" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-487">
+    <ellipse cx="655.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-488">
+    <ellipse cx="654.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-489">
+    <ellipse cx="654.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-490">
+    <ellipse cx="653.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-491">
+    <ellipse cx="653.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-492">
+    <ellipse cx="700" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-493">
+    <ellipse cx="700" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-494">
+    <ellipse cx="699.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-495">
+    <ellipse cx="698.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-496">
+    <ellipse cx="698.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-497">
+    <ellipse cx="697.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-498">
+    <ellipse cx="697.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-499">
+    <ellipse cx="744" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-500">
+    <ellipse cx="744" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-501">
+    <ellipse cx="743.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-502">
+    <ellipse cx="742.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-503">
+    <ellipse cx="742.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-504">
+    <ellipse cx="741.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-505">
+    <ellipse cx="741.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-506">
+    <ellipse cx="788" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-507">
+    <ellipse cx="788" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-508">
+    <ellipse cx="787.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-509">
+    <ellipse cx="786.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-510">
+    <ellipse cx="786.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-511">
+    <ellipse cx="785.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-512">
+    <ellipse cx="785.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-513">
+    <ellipse cx="832" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-514">
+    <ellipse cx="832" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-515">
+    <ellipse cx="831.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-516">
+    <ellipse cx="830.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-517">
+    <ellipse cx="830.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-518">
+    <ellipse cx="829.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-519">
+    <ellipse cx="829.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-520">
+    <ellipse cx="876" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-521">
+    <ellipse cx="876" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-522">
+    <ellipse cx="875.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-523">
+    <ellipse cx="874.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-524">
+    <ellipse cx="874.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-525">
+    <ellipse cx="873.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-526">
+    <ellipse cx="873.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-527">
+    <ellipse cx="920" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-528">
+    <ellipse cx="920" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-529">
+    <ellipse cx="919.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-530">
+    <ellipse cx="918.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-531">
+    <ellipse cx="918.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-532">
+    <ellipse cx="917.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-533">
+    <ellipse cx="917.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-534">
+    <ellipse cx="964" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-535">
+    <ellipse cx="964" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-536">
+    <ellipse cx="963.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-537">
+    <ellipse cx="962.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-538">
+    <ellipse cx="962.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-539">
+    <ellipse cx="961.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-540">
+    <ellipse cx="961.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-541">
+    <ellipse cx="1008" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-542">
+    <ellipse cx="1008" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-543">
+    <ellipse cx="1007.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-544">
+    <ellipse cx="1006.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-545">
+    <ellipse cx="1006.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-546">
+    <ellipse cx="1005.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-547">
+    <ellipse cx="1005.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-548">
+    <ellipse cx="1052" cy="252" rx="9" ry="9" fill="#0a5e63" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-549">
+    <ellipse cx="1052" cy="252" rx="8.280000000000001" ry="8.280000000000001" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-550">
+    <ellipse cx="1051.424" cy="251.343" rx="7.0920000000000005" ry="7.0920000000000005" fill="#07827d" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-551">
+    <ellipse cx="1050.848" cy="250.686" rx="5.904" ry="5.904" fill="#1c8c88" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-552">
+    <ellipse cx="1050.272" cy="250.029" rx="4.716" ry="4.716" fill="#409e9b" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-553">
+    <ellipse cx="1049.696" cy="249.372" rx="3.528" ry="3.528" fill="#71b7b5" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-shape-554">
+    <ellipse cx="1049.12" cy="248.715" rx="2.34" ry="2.34" fill="#b1d8d6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="lattice-connector-555">
+    <path d="M 557 167 L 739.6848628968272 250.0385740440124" fill="none" stroke="#c34d32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="lattice-shape-556" d="M744 252 L736.1 251.79 L738.65 246.19 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="lattice-connector-557">
+    <path d="M 744 252 L 926.6848628968272 168.9614259559876" fill="none" stroke="#c34d32" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="lattice-shape-558" d="M931 167 L925.65 172.81 L923.1 167.21 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="lattice-text-559" x="685" y="124.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#c34d32">θ</text>
+  <g id="lattice-connector-560">
+    <path d="M 1082 134 L 1082 193" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-561" x="1098" y="167.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">d</text>
+  </g>
+  <g id="import-group-561" aria-label="C · Intensity (a.u.)">
+  <g id="lattice-text-562">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="353.2726168791743">c</tspan>
+    </text>
+  </g>
+  <text id="lattice-text-563" x="34" y="353.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Intensity (a.u.)</text>
+  <g id="lattice-connector-564">
+    <path d="M 47 525 L 52 525" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-565" x="43" y="529.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="lattice-connector-566">
+    <path d="M 52 464.5833333333333 L 679 464.5833333333333" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-567">
+    <path d="M 47 464.5833333333333 L 52 464.5833333333333" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-568" x="43" y="469.1333333333333" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.5</text>
+  <g id="lattice-connector-569">
+    <path d="M 52 404.16666666666663 L 679 404.16666666666663" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-570">
+    <path d="M 47 404.16666666666663 L 52 404.16666666666663" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-571" x="43" y="408.71666666666664" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="lattice-connector-572">
+    <path d="M 52 380 L 679 380" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-573">
+    <path d="M 47 380 L 52 380" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-574" x="43" y="384.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1.2</text>
+  <g id="lattice-connector-575">
+    <path d="M 52 380 L 52 525" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-576">
+    <path d="M 52 525 L 679 525" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-577">
+    <path d="M 52 525 L 52 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-578" x="52" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">15</text>
+  <g id="lattice-connector-579">
+    <path d="M 156.5 525 L 156.5 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-580" x="156.5" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="lattice-connector-581">
+    <path d="M 261 525 L 261 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-582" x="261" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">35</text>
+  <g id="lattice-connector-583">
+    <path d="M 365.5 525 L 365.5 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-584" x="365.5" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">45</text>
+  <g id="lattice-connector-585">
+    <path d="M 470 525 L 470 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-586" x="470" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">55</text>
+  <g id="lattice-connector-587">
+    <path d="M 574.5 525 L 574.5 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-588" x="574.5" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">65</text>
+  <g id="lattice-connector-589">
+    <path d="M 679 525 L 679 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-590" x="679" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">75</text>
+  <text id="lattice-text-591" x="365.5" y="568.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">2θ (°)</text>
+  <path id="lattice-shape-592" d="M52 521.38 L52.33 521.38 L52.66 521.38 L52.99 521.38 L53.32 521.38 L53.65 521.38 L53.98 521.38 L54.31 521.38 L54.64 521.38 L54.97 521.38 L55.3 521.38 L55.63 521.38 L55.96 521.38 L56.29 521.38 L56.62 521.38 L56.95 521.38 L57.29 521.38 L57.61 521.38 L57.94 521.38 L58.28 521.38 L58.6 521.38 L58.93 521.38 L59.27 521.38 L59.59 521.38 L59.93 521.38 L60.25 521.38 L60.58 521.38 L60.92 521.38 L61.24 521.38 L61.57 521.38 L61.91 521.38 L62.23 521.38 L62.56 521.38 L62.9 521.38 L63.22 521.38 L63.56 521.38 L63.89 521.38 L64.21 521.38 L64.55 521.38 L64.88 521.38 L65.2 521.38 L65.54 521.38 L65.87 521.38 L66.2 521.38 L66.53 521.38 L66.86 521.38 L67.19 521.38 L67.52 521.38 L67.85 521.38 L68.18 521.38 L68.51 521.38 L68.84 521.38 L69.17 521.38 L69.5 521.38 L69.83 521.38 L70.16 521.38 L70.49 521.38 L70.82 521.38 L71.15 521.38 L71.48 521.38 L71.81 521.38 L72.14 521.38 L72.47 521.38 L72.8 521.38 L73.13 521.38 L73.46 521.38 L73.79 521.38 L74.12 521.38 L74.45 521.38 L74.78 521.38 L75.11 521.38 L75.44 521.38 L75.77 521.38 L76.1 521.38 L76.43 521.38 L76.76 521.38 L77.09 521.38 L77.42 521.38 L77.75 521.38 L78.08 521.38 L78.42 521.38 L78.74 521.38 L79.07 521.38 L79.41 521.38 L79.73 521.38 L80.06 521.38 L80.4 521.38 L80.72 521.38 L81.06 521.38 L81.39 521.38 L81.71 521.38 L82.05 521.38 L82.38 521.38 L82.7 521.38 L83.04 521.38 L83.37 521.38 L83.69 521.38 L84.03 521.38 L84.36 521.38 L84.69 521.38 L85.02 521.38 L85.35 521.38 L85.68 521.38 L86.01 521.38 L86.34 521.38 L86.67 521.38 L87 521.38 L87.33 521.38 L87.66 521.38 L87.99 521.38 L88.32 521.38 L88.65 521.38 L88.98 521.38 L89.31 521.38 L89.64 521.38 L89.97 521.38 L90.3 521.38 L90.63 521.38 L90.96 521.38 L91.29 521.38 L91.62 521.38 L91.95 521.38 L92.28 521.38 L92.61 521.38 L92.94 521.38 L93.27 521.38 L93.6 521.38 L93.93 521.38 L94.26 521.38 L94.59 521.38 L94.92 521.38 L95.25 521.38 L95.58 521.38 L95.92 521.38 L96.24 521.38 L96.57 521.38 L96.91 521.38 L97.23 521.38 L97.56 521.38 L97.9 521.38 L98.22 521.38 L98.55 521.38 L98.89 521.38 L99.21 521.38 L99.55 521.38 L99.88 521.38 L100.2 521.38 L100.54 521.38 L100.87 521.38 L101.19 521.38 L101.53 521.38 L101.86 521.38 L102.19 521.38 L102.52 521.38 L102.85 521.38 L103.18 521.38 L103.51 521.38 L103.84 521.38 L104.17 521.38 L104.5 521.38 L104.82 521.38 L105.16 521.38 L105.49 521.37 L105.82 521.37 L106.15 521.37 L106.48 521.37 L106.81 521.36 L107.14 521.34 L107.47 521.32 L107.8 521.27 L108.13 521.19 L108.46 521.06 L108.79 520.86 L109.12 520.53 L109.45 520.04 L109.78 519.3 L110.11 518.22 L110.44 516.7 L110.77 514.59 L111.1 511.75 L111.43 508.02 L111.76 503.27 L112.09 497.37 L112.42 490.27 L112.75 481.97 L113.08 472.57 L113.41 462.28 L113.74 451.43 L114.07 440.43 L114.41 429.8 L114.73 420.1 L115.06 411.87 L115.4 405.63 L115.72 401.77 L116.05 400.55 L116.39 402.04 L116.71 406.16 L117.04 412.62 L117.38 421.02 L117.7 430.84 L118.04 441.53 L118.37 452.53 L118.69 463.35 L119.03 473.56 L119.35 482.85 L119.68 491.04 L120.02 498.02 L120.34 503.79 L120.68 508.44 L121.01 512.07 L121.33 514.83 L121.67 516.88 L122 518.35 L122.32 519.39 L122.66 520.1 L122.99 520.57 L123.31 520.88 L123.65 521.08 L123.98 521.2 L124.31 521.28 L124.64 521.32 L124.97 521.34 L125.3 521.36 L125.63 521.37 L125.96 521.37 L126.29 521.37 L126.62 521.37 L126.95 521.38 L127.28 521.38 L127.61 521.38 L127.94 521.38 L128.27 521.38 L128.6 521.38 L128.93 521.38 L129.26 521.38 L129.59 521.38 L129.92 521.38 L130.25 521.38 L130.58 521.38 L130.91 521.38 L131.24 521.38 L131.57 521.38 L131.9 521.38 L132.23 521.38 L132.56 521.38 L132.9 521.38 L133.22 521.38 L133.55 521.38 L133.89 521.38 L134.21 521.38 L134.54 521.38 L134.87 521.38 L135.2 521.38 L135.54 521.38 L135.86 521.38 L136.19 521.38 L136.53 521.38 L136.85 521.38 L137.18 521.38 L137.52 521.38 L137.84 521.38 L138.17 521.38 L138.51 521.38 L138.83 521.38 L139.17 521.38 L139.5 521.38 L139.82 521.38 L140.16 521.38 L140.49 521.38 L140.81 521.38 L141.15 521.38 L141.48 521.38 L141.81 521.38 L142.14 521.38 L142.47 521.38 L142.8 521.38 L143.13 521.38 L143.46 521.38 L143.79 521.38 L144.12 521.38 L144.45 521.38 L144.78 521.38 L145.11 521.38 L145.44 521.38 L145.77 521.38 L146.1 521.38 L146.43 521.38 L146.76 521.38 L147.09 521.38 L147.42 521.38 L147.75 521.38 L148.08 521.38 L148.41 521.38 L148.74 521.38 L149.07 521.38 L149.4 521.38 L149.73 521.38 L150.06 521.38 L150.39 521.38 L150.72 521.38 L151.05 521.38 L151.38 521.38 L151.71 521.38 L152.04 521.38 L152.37 521.38 L152.7 521.38 L153.03 521.38 L153.36 521.38 L153.69 521.38 L154.03 521.38 L154.35 521.38 L154.68 521.38 L155.02 521.38 L155.34 521.38 L155.67 521.38 L156.01 521.38 L156.33 521.38 L156.67 521.38 L157 521.38 L157.32 521.38 L157.66 521.38 L157.99 521.38 L158.31 521.38 L158.65 521.38 L158.98 521.38 L159.3 521.38 L159.64 521.38 L159.97 521.38 L160.3 521.38 L160.63 521.38 L160.96 521.38 L161.29 521.38 L161.62 521.38 L161.95 521.38 L162.28 521.38 L162.61 521.38 L162.94 521.38 L163.27 521.38 L163.6 521.38 L163.93 521.38 L164.26 521.38 L164.59 521.38 L164.92 521.38 L165.25 521.38 L165.58 521.38 L165.91 521.38 L166.24 521.38 L166.57 521.38 L166.9 521.38 L167.23 521.38 L167.56 521.38 L167.89 521.38 L168.22 521.38 L168.55 521.38 L168.88 521.38 L169.21 521.38 L169.54 521.38 L169.87 521.38 L170.2 521.38 L170.53 521.38 L170.86 521.38 L171.19 521.38 L171.53 521.38 L171.85 521.38 L172.18 521.38 L172.52 521.38 L172.84 521.38 L173.17 521.38 L173.51 521.38 L173.83 521.38 L174.16 521.38 L174.5 521.38 L174.82 521.38 L175.16 521.38 L175.49 521.38 L175.81 521.38 L176.15 521.38 L176.48 521.38 L176.8 521.38 L177.14 521.38 L177.47 521.38 L177.8 521.38 L178.13 521.38 L178.46 521.38 L178.79 521.38 L179.12 521.38 L179.44 521.38 L179.78 521.38 L180.11 521.38 L180.43 521.38 L180.77 521.38 L181.1 521.38 L181.43 521.38 L181.76 521.38 L182.09 521.38 L182.42 521.38 L182.75 521.38 L183.08 521.38 L183.41 521.38 L183.74 521.38 L184.07 521.38 L184.4 521.38 L184.73 521.38 L185.06 521.38 L185.39 521.38 L185.72 521.38 L186.05 521.38 L186.38 521.38 L186.71 521.38 L187.04 521.38 L187.37 521.38 L187.7 521.38 L188.03 521.38 L188.36 521.38 L188.69 521.38 L189.02 521.38 L189.35 521.38 L189.68 521.38 L190.02 521.38 L190.34 521.38 L190.67 521.38 L191.01 521.38 L191.33 521.38 L191.66 521.38 L192 521.38 L192.32 521.38 L192.65 521.38 L192.99 521.38 L193.31 521.38 L193.65 521.38 L193.97 521.38 L194.3 521.38 L194.64 521.38 L194.96 521.38 L195.29 521.38 L195.63 521.38 L195.95 521.38 L196.29 521.38 L196.62 521.38 L196.94 521.38 L197.28 521.38 L197.61 521.38 L197.93 521.38 L198.27 521.38 L198.6 521.38 L198.92 521.37 L199.26 521.37 L199.59 521.37 L199.92 521.37 L200.25 521.36 L200.58 521.34 L200.91 521.32 L201.24 521.28 L201.57 521.21 L201.9 521.09 L202.23 520.91 L202.56 520.62 L202.89 520.19 L203.22 519.56 L203.55 518.64 L203.88 517.37 L204.21 515.62 L204.54 513.31 L204.87 510.31 L205.2 506.54 L205.53 501.93 L205.86 496.46 L206.19 490.17 L206.52 483.16 L206.85 475.62 L207.18 467.82 L207.51 460.1 L207.84 452.83 L208.17 446.41 L208.51 441.23 L208.83 437.61 L209.16 435.78 L209.49 435.87 L209.82 437.88 L210.15 441.66 L210.48 446.97 L210.81 453.49 L211.15 460.82 L211.47 468.56 L211.8 476.35 L212.14 483.85 L212.46 490.8 L212.79 497.02 L213.13 502.41 L213.45 506.93 L213.78 510.63 L214.12 513.55 L214.44 515.81 L214.78 517.51 L215.11 518.75 L215.43 519.63 L215.77 520.24 L216.1 520.65 L216.42 520.93 L216.76 521.1 L217.09 521.21 L217.42 521.28 L217.75 521.32 L218.08 521.35 L218.41 521.36 L218.74 521.37 L219.07 521.37 L219.4 521.37 L219.73 521.37 L220.06 521.38 L220.39 521.38 L220.72 521.38 L221.05 521.38 L221.38 521.38 L221.71 521.38 L222.04 521.38 L222.37 521.38 L222.7 521.38 L223.03 521.38 L223.36 521.38 L223.69 521.38 L224.02 521.38 L224.35 521.38 L224.68 521.38 L225.01 521.38 L225.34 521.38 L225.67 521.38 L226 521.38 L226.33 521.38 L226.66 521.38 L226.99 521.38 L227.32 521.38 L227.65 521.38 L227.98 521.38 L228.31 521.38 L228.64 521.38 L228.97 521.38 L229.3 521.38 L229.64 521.38 L229.96 521.38 L230.29 521.38 L230.63 521.38 L230.95 521.38 L231.28 521.38 L231.62 521.38 L231.94 521.38 L232.28 521.38 L232.61 521.38 L232.93 521.38 L233.27 521.38 L233.6 521.38 L233.92 521.38 L234.26 521.38 L234.59 521.38 L234.91 521.38 L235.25 521.38 L235.58 521.38 L235.91 521.38 L236.24 521.38 L236.57 521.38 L236.9 521.38 L237.23 521.38 L237.56 521.38 L237.89 521.38 L238.22 521.38 L238.55 521.38 L238.88 521.38 L239.21 521.38 L239.54 521.38 L239.87 521.38 L240.2 521.38 L240.53 521.38 L240.86 521.38 L241.19 521.38 L241.52 521.38 L241.85 521.38 L242.18 521.38 L242.51 521.38 L242.84 521.38 L243.17 521.38 L243.5 521.38 L243.83 521.38 L244.16 521.38 L244.49 521.38 L244.82 521.38 L245.15 521.38 L245.48 521.38 L245.81 521.38 L246.14 521.38 L246.47 521.38 L246.8 521.38 L247.13 521.38 L247.46 521.38 L247.79 521.38 L248.13 521.38 L248.45 521.38 L248.78 521.38 L249.12 521.38 L249.44 521.38 L249.77 521.38 L250.11 521.38 L250.43 521.38 L250.77 521.38 L251.1 521.38 L251.42 521.38 L251.76 521.38 L252.09 521.38 L252.41 521.38 L252.75 521.38 L253.08 521.38 L253.4 521.38 L253.74 521.38 L254.06 521.38 L254.4 521.38 L254.73 521.38 L255.05 521.38 L255.39 521.38 L255.72 521.38 L256.04 521.38 L256.38 521.38 L256.71 521.38 L257.04 521.38 L257.37 521.38 L257.7 521.38 L258.03 521.38 L258.36 521.38 L258.69 521.38 L259.02 521.38 L259.35 521.38 L259.68 521.38 L260.01 521.38 L260.34 521.38 L260.67 521.38 L261 521.38 L261.33 521.38 L261.66 521.38 L261.99 521.38 L262.32 521.38 L262.65 521.38 L262.98 521.38 L263.31 521.38 L263.64 521.38 L263.97 521.38 L264.3 521.38 L264.63 521.38 L264.96 521.38 L265.29 521.38 L265.63 521.38 L265.95 521.38 L266.28 521.38 L266.62 521.38 L266.94 521.38 L267.27 521.38 L267.61 521.38 L267.93 521.38 L268.26 521.38 L268.59 521.38 L268.92 521.38 L269.26 521.38 L269.58 521.38 L269.91 521.38 L270.25 521.38 L270.57 521.38 L270.9 521.38 L271.24 521.38 L271.56 521.38 L271.9 521.37 L272.23 521.37 L272.55 521.37 L272.89 521.37 L273.22 521.36 L273.54 521.35 L273.88 521.33 L274.21 521.3 L274.53 521.24 L274.87 521.15 L275.2 521.01 L275.53 520.79 L275.86 520.47 L276.19 519.99 L276.52 519.3 L276.85 518.35 L277.18 517.06 L277.51 515.35 L277.84 513.16 L278.17 510.42 L278.5 507.1 L278.83 503.18 L279.16 498.71 L279.49 493.77 L279.82 488.5 L280.15 483.11 L280.48 477.83 L280.81 472.93 L281.14 468.68 L281.47 465.35 L281.8 463.14 L282.13 462.2 L282.46 462.58 L282.79 464.27 L283.12 467.16 L283.45 471.05 L283.78 475.71 L284.11 480.86 L284.44 486.24 L284.77 491.58 L285.1 496.68 L285.43 501.36 L285.76 505.52 L286.09 509.1 L286.42 512.08 L286.76 514.49 L287.08 516.4 L287.41 517.85 L287.75 518.94 L288.07 519.73 L288.4 520.29 L288.74 520.67 L289.06 520.93 L289.39 521.1 L289.73 521.21 L290.05 521.28 L290.39 521.32 L290.72 521.34 L291.04 521.36 L291.38 521.37 L291.71 521.37 L292.03 521.37 L292.37 521.37 L292.7 521.37 L293.03 521.38 L293.36 521.38 L293.69 521.38 L294.02 521.38 L294.35 521.38 L294.68 521.38 L295.01 521.38 L295.34 521.38 L295.67 521.38 L296 521.38 L296.33 521.38 L296.66 521.38 L296.99 521.38 L297.32 521.38 L297.65 521.38 L297.98 521.38 L298.31 521.38 L298.64 521.38 L298.97 521.38 L299.3 521.38 L299.63 521.38 L299.96 521.38 L300.29 521.38 L300.62 521.38 L300.95 521.38 L301.28 521.38 L301.61 521.38 L301.94 521.38 L302.27 521.38 L302.6 521.38 L302.93 521.38 L303.26 521.38 L303.59 521.38 L303.92 521.38 L304.25 521.38 L304.58 521.38 L304.91 521.38 L305.25 521.38 L305.57 521.38 L305.9 521.38 L306.24 521.38 L306.56 521.38 L306.89 521.38 L307.23 521.38 L307.55 521.38 L307.88 521.38 L308.22 521.38 L308.54 521.38 L308.88 521.38 L309.21 521.38 L309.53 521.38 L309.87 521.38 L310.2 521.38 L310.52 521.38 L310.86 521.38 L311.19 521.38 L311.52 521.38 L311.85 521.38 L312.18 521.38 L312.51 521.38 L312.84 521.38 L313.17 521.38 L313.5 521.38 L313.83 521.38 L314.15 521.38 L314.49 521.38 L314.82 521.38 L315.15 521.38 L315.48 521.38 L315.81 521.38 L316.14 521.38 L316.47 521.38 L316.8 521.38 L317.13 521.38 L317.46 521.38 L317.79 521.38 L318.12 521.38 L318.45 521.38 L318.78 521.38 L319.11 521.38 L319.44 521.38 L319.77 521.38 L320.1 521.38 L320.43 521.38 L320.76 521.38 L321.09 521.38 L321.42 521.38 L321.75 521.38 L322.08 521.38 L322.41 521.38 L322.74 521.38 L323.07 521.38 L323.4 521.38 L323.74 521.38 L324.06 521.38 L324.39 521.38 L324.73 521.38 L325.05 521.38 L325.38 521.38 L325.72 521.38 L326.04 521.38 L326.38 521.38 L326.71 521.38 L327.03 521.38 L327.37 521.38 L327.7 521.38 L328.02 521.38 L328.36 521.38 L328.68 521.38 L329.01 521.38 L329.35 521.38 L329.67 521.38 L330.01 521.38 L330.34 521.38 L330.66 521.38 L331 521.38 L331.33 521.38 L331.65 521.38 L331.99 521.38 L332.32 521.38 L332.65 521.38 L332.98 521.38 L333.31 521.38 L333.64 521.38 L333.97 521.38 L334.3 521.38 L334.63 521.37 L334.96 521.37 L335.29 521.37 L335.62 521.37 L335.95 521.36 L336.28 521.35 L336.61 521.34 L336.94 521.3 L337.27 521.26 L337.6 521.18 L337.93 521.06 L338.26 520.87 L338.59 520.59 L338.92 520.19 L339.25 519.62 L339.58 518.84 L339.91 517.78 L340.24 516.41 L340.57 514.65 L340.9 512.49 L341.24 509.88 L341.56 506.85 L341.89 503.43 L342.23 499.7 L342.55 495.78 L342.88 491.82 L343.21 488.02 L343.54 484.58 L343.87 481.68 L344.2 479.52 L344.53 478.23 L344.87 477.89 L345.19 478.53 L345.52 480.1 L345.86 482.51 L346.18 485.6 L346.51 489.18 L346.85 493.04 L347.17 497.01 L347.51 500.88 L347.84 504.53 L348.16 507.84 L348.5 510.74 L348.83 513.2 L349.15 515.24 L349.49 516.87 L349.82 518.14 L350.14 519.11 L350.48 519.82 L350.81 520.33 L351.14 520.69 L351.47 520.94 L351.8 521.1 L352.13 521.21 L352.46 521.27 L352.79 521.32 L353.12 521.34 L353.45 521.36 L353.78 521.36 L354.11 521.37 L354.44 521.37 L354.77 521.37 L355.1 521.37 L355.43 521.38 L355.76 521.38 L356.09 521.38 L356.42 521.38 L356.75 521.38 L357.08 521.38 L357.41 521.38 L357.74 521.38 L358.07 521.38 L358.4 521.38 L358.73 521.38 L359.06 521.38 L359.39 521.38 L359.72 521.38 L360.05 521.38 L360.38 521.38 L360.71 521.38 L361.04 521.38 L361.37 521.38 L361.7 521.38 L362.03 521.38 L362.37 521.38 L362.69 521.38 L363.02 521.38 L363.36 521.38 L363.68 521.38 L364.01 521.38 L364.35 521.38 L364.67 521.38 L365 521.38 L365.34 521.38 L365.66 521.38 L366 521.38 L366.33 521.38 L366.65 521.38 L366.99 521.38 L367.32 521.38 L367.64 521.38 L367.98 521.38 L368.31 521.38 L368.63 521.38 L368.97 521.38 L369.3 521.38 L369.63 521.38 L369.96 521.38 L370.29 521.38 L370.62 521.38 L370.95 521.38 L371.28 521.38 L371.61 521.38 L371.94 521.38 L372.27 521.38 L372.6 521.38 L372.93 521.38 L373.26 521.38 L373.59 521.38 L373.92 521.38 L374.25 521.38 L374.58 521.38 L374.91 521.38 L375.24 521.38 L375.57 521.38 L375.9 521.38 L376.23 521.38 L376.56 521.38 L376.89 521.38 L377.22 521.38 L377.55 521.38 L377.88 521.38 L378.21 521.38 L378.54 521.38 L378.87 521.38 L379.2 521.38 L379.53 521.38 L379.86 521.38 L380.19 521.38 L380.52 521.38 L380.86 521.38 L381.18 521.38 L381.51 521.38 L381.85 521.38 L382.17 521.38 L382.5 521.38 L382.84 521.38 L383.16 521.38 L383.49 521.38 L383.83 521.38 L384.15 521.38 L384.49 521.38 L384.82 521.38 L385.14 521.38 L385.48 521.38 L385.81 521.38 L386.13 521.38 L386.47 521.38 L386.8 521.38 L387.13 521.38 L387.46 521.38 L387.79 521.38 L388.12 521.38 L388.45 521.38 L388.77 521.38 L389.11 521.38 L389.44 521.38 L389.76 521.38 L390.1 521.38 L390.43 521.38 L390.76 521.37 L391.09 521.37 L391.42 521.37 L391.75 521.37 L392.08 521.36 L392.41 521.34 L392.74 521.32 L393.07 521.28 L393.4 521.21 L393.73 521.1 L394.06 520.93 L394.39 520.66 L394.72 520.26 L395.05 519.67 L395.38 518.83 L395.71 517.66 L396.04 516.07 L396.37 513.98 L396.7 511.29 L397.03 507.93 L397.36 503.85 L397.69 499.05 L398.02 493.56 L398.35 487.51 L398.68 481.06 L399.01 474.46 L399.35 467.99 L399.67 462 L400 456.81 L400.34 452.74 L400.66 450.05 L400.99 448.91 L401.33 449.4 L401.65 451.48 L401.99 455.03 L402.32 459.8 L402.64 465.51 L402.98 471.83 L403.3 478.41 L403.63 484.96 L403.97 491.19 L404.29 496.92 L404.62 502.01 L404.96 506.38 L405.28 510.02 L405.62 512.97 L405.95 515.3 L406.27 517.08 L406.61 518.4 L406.94 519.37 L407.26 520.05 L407.6 520.52 L407.93 520.83 L408.26 521.04 L408.59 521.17 L408.92 521.26 L409.25 521.31 L409.58 521.34 L409.91 521.35 L410.24 521.36 L410.57 521.37 L410.9 521.37 L411.23 521.37 L411.56 521.37 L411.89 521.38 L412.22 521.38 L412.55 521.38 L412.88 521.38 L413.21 521.38 L413.54 521.38 L413.87 521.38 L414.2 521.38 L414.53 521.38 L414.86 521.38 L415.19 521.38 L415.52 521.38 L415.85 521.38 L416.18 521.38 L416.51 521.38 L416.85 521.38 L417.17 521.38 L417.5 521.38 L417.83 521.38 L418.16 521.38 L418.49 521.38 L418.82 521.38 L419.15 521.38 L419.48 521.38 L419.81 521.38 L420.14 521.38 L420.48 521.38 L420.8 521.38 L421.13 521.38 L421.47 521.38 L421.79 521.38 L422.12 521.38 L422.46 521.38 L422.78 521.38 L423.12 521.38 L423.45 521.38 L423.77 521.38 L424.11 521.38 L424.44 521.38 L424.76 521.38 L425.1 521.38 L425.43 521.38 L425.75 521.38 L426.09 521.38 L426.42 521.38 L426.75 521.38 L427.08 521.38 L427.41 521.38 L427.74 521.38 L428.07 521.38 L428.4 521.38 L428.73 521.38 L429.06 521.38 L429.39 521.38 L429.72 521.38 L430.05 521.38 L430.38 521.38 L430.71 521.38 L431.04 521.38 L431.37 521.38 L431.7 521.38 L432.03 521.38 L432.36 521.38 L432.69 521.38 L433.02 521.38 L433.35 521.38 L433.68 521.38 L434.01 521.38 L434.34 521.38 L434.67 521.38 L435 521.38 L435.33 521.38 L435.66 521.38 L435.99 521.38 L436.32 521.38 L436.65 521.38 L436.98 521.38 L437.31 521.38 L437.64 521.38 L437.97 521.38 L438.3 521.38 L438.63 521.38 L438.97 521.38 L439.29 521.38 L439.62 521.38 L439.96 521.38 L440.28 521.38 L440.61 521.38 L440.95 521.38 L441.27 521.38 L441.61 521.38 L441.94 521.38 L442.26 521.38 L442.6 521.37 L442.93 521.37 L443.25 521.37 L443.59 521.37 L443.92 521.37 L444.24 521.36 L444.58 521.34 L444.91 521.32 L445.24 521.28 L445.57 521.21 L445.9 521.11 L446.23 520.94 L446.56 520.7 L446.89 520.34 L447.22 519.82 L447.55 519.1 L447.88 518.12 L448.21 516.81 L448.54 515.13 L448.87 513.02 L449.2 510.44 L449.53 507.4 L449.86 503.9 L450.19 500.02 L450.52 495.86 L450.85 491.57 L451.18 487.34 L451.51 483.38 L451.84 479.91 L452.17 477.13 L452.5 475.23 L452.83 474.32 L453.16 474.47 L453.49 475.66 L453.82 477.82 L454.15 480.81 L454.48 484.43 L454.81 488.49 L455.14 492.76 L455.47 497.03 L455.8 501.12 L456.13 504.91 L456.47 508.28 L456.79 511.2 L457.12 513.65 L457.46 515.63 L457.78 517.21 L458.11 518.42 L458.45 519.32 L458.77 519.98 L459.1 520.45 L459.44 520.78 L459.76 521 L460.1 521.14 L460.43 521.23 L460.75 521.29 L461.09 521.33 L461.42 521.35 L461.74 521.36 L462.08 521.37 L462.41 521.37 L462.74 521.37 L463.07 521.37 L463.39 521.38 L463.73 521.38 L464.06 521.38 L464.38 521.38 L464.72 521.38 L465.05 521.38 L465.37 521.38 L465.71 521.38 L466.04 521.38 L466.37 521.38 L466.7 521.38 L467.03 521.38 L467.36 521.38 L467.69 521.38 L468.02 521.38 L468.35 521.38 L468.68 521.38 L469.01 521.38 L469.34 521.38 L469.67 521.38 L470 521.38 L470.33 521.38 L470.66 521.38 L470.99 521.38 L471.32 521.38 L471.65 521.38 L471.98 521.38 L472.31 521.38 L472.64 521.38 L472.97 521.38 L473.3 521.38 L473.63 521.38 L473.96 521.38 L474.29 521.38 L474.62 521.38 L474.96 521.38 L475.28 521.38 L475.61 521.38 L475.95 521.38 L476.27 521.38 L476.6 521.38 L476.94 521.38 L477.26 521.38 L477.6 521.38 L477.92 521.38 L478.25 521.38 L478.59 521.38 L478.91 521.38 L479.24 521.38 L479.58 521.38 L479.9 521.38 L480.23 521.38 L480.57 521.38 L480.89 521.38 L481.23 521.38 L481.56 521.38 L481.88 521.38 L482.22 521.38 L482.55 521.38 L482.87 521.38 L483.21 521.38 L483.54 521.38 L483.87 521.38 L484.2 521.38 L484.53 521.38 L484.86 521.38 L485.19 521.38 L485.52 521.38 L485.85 521.38 L486.18 521.38 L486.51 521.38 L486.84 521.38 L487.17 521.38 L487.5 521.38 L487.83 521.38 L488.16 521.38 L488.49 521.38 L488.82 521.38 L489.15 521.38 L489.48 521.38 L489.81 521.38 L490.14 521.38 L490.47 521.38 L490.8 521.38 L491.13 521.38 L491.46 521.38 L491.79 521.38 L492.12 521.38 L492.45 521.38 L492.78 521.38 L493.11 521.38 L493.44 521.38 L493.77 521.38 L494.1 521.38 L494.43 521.38 L494.76 521.38 L495.09 521.38 L495.42 521.38 L495.75 521.38 L496.09 521.38 L496.41 521.38 L496.74 521.38 L497.08 521.38 L497.4 521.38 L497.73 521.38 L498.07 521.38 L498.39 521.38 L498.72 521.38 L499.06 521.38 L499.38 521.38 L499.72 521.38 L500.05 521.38 L500.37 521.38 L500.71 521.38 L501.04 521.38 L501.36 521.38 L501.7 521.38 L502.03 521.38 L502.36 521.38 L502.69 521.38 L503.02 521.38 L503.35 521.38 L503.68 521.38 L504.01 521.38 L504.34 521.38 L504.67 521.38 L505 521.38 L505.33 521.38 L505.66 521.38 L505.99 521.38 L506.32 521.38 L506.65 521.38 L506.98 521.38 L507.31 521.38 L507.64 521.38 L507.97 521.38 L508.3 521.38 L508.63 521.38 L508.96 521.38 L509.29 521.38 L509.62 521.38 L509.95 521.38 L510.28 521.38 L510.61 521.38 L510.94 521.38 L511.27 521.38 L511.6 521.38 L511.93 521.38 L512.26 521.38 L512.59 521.38 L512.92 521.38 L513.25 521.38 L513.58 521.38 L513.91 521.38 L514.24 521.38 L514.58 521.38 L514.9 521.38 L515.23 521.38 L515.57 521.38 L515.89 521.38 L516.22 521.38 L516.56 521.38 L516.88 521.38 L517.22 521.38 L517.55 521.38 L517.87 521.38 L518.21 521.38 L518.54 521.38 L518.86 521.38 L519.2 521.38 L519.53 521.38 L519.85 521.38 L520.19 521.38 L520.52 521.38 L520.85 521.38 L521.18 521.38 L521.51 521.38 L521.84 521.38 L522.17 521.38 L522.49 521.38 L522.83 521.38 L523.16 521.38 L523.49 521.38 L523.82 521.38 L524.15 521.38 L524.48 521.38 L524.81 521.38 L525.14 521.38 L525.47 521.38 L525.8 521.38 L526.13 521.38 L526.46 521.38 L526.79 521.38 L527.12 521.38 L527.45 521.38 L527.78 521.38 L528.11 521.38 L528.44 521.38 L528.77 521.38 L529.1 521.38 L529.43 521.38 L529.76 521.38 L530.09 521.38 L530.42 521.38 L530.75 521.38 L531.08 521.38 L531.41 521.38 L531.74 521.38 L532.08 521.38 L532.4 521.38 L532.73 521.38 L533.07 521.38 L533.39 521.38 L533.72 521.38 L534.06 521.38 L534.38 521.38 L534.71 521.38 L535.05 521.38 L535.37 521.38 L535.71 521.38 L536.04 521.38 L536.36 521.38 L536.7 521.38 L537.03 521.38 L537.35 521.38 L537.69 521.37 L538.01 521.37 L538.35 521.37 L538.68 521.37 L539 521.36 L539.34 521.35 L539.67 521.34 L539.99 521.31 L540.33 521.26 L540.66 521.18 L540.98 521.05 L541.32 520.85 L541.65 520.56 L541.98 520.12 L542.31 519.49 L542.64 518.62 L542.97 517.42 L543.3 515.84 L543.63 513.79 L543.96 511.22 L544.29 508.07 L544.62 504.35 L544.95 500.07 L545.28 495.31 L545.61 490.2 L545.94 484.93 L546.27 479.71 L546.6 474.82 L546.93 470.51 L547.26 467.05 L547.59 464.66 L547.92 463.48 L548.25 463.61 L548.58 465.02 L548.91 467.63 L549.24 471.26 L549.57 475.7 L549.9 480.67 L550.23 485.92 L550.57 491.17 L550.89 496.23 L551.22 500.91 L551.56 505.09 L551.88 508.71 L552.21 511.74 L552.54 514.21 L552.87 516.17 L553.2 517.68 L553.53 518.8 L553.86 519.63 L554.2 520.22 L554.52 520.62 L554.85 520.9 L555.19 521.08 L555.51 521.19 L555.84 521.27 L556.18 521.31 L556.5 521.34 L556.84 521.36 L557.17 521.36 L557.49 521.37 L557.83 521.37 L558.16 521.37 L558.48 521.37 L558.82 521.38 L559.15 521.38 L559.47 521.38 L559.81 521.38 L560.14 521.38 L560.47 521.38 L560.8 521.38 L561.13 521.38 L561.46 521.38 L561.79 521.38 L562.12 521.38 L562.45 521.38 L562.78 521.38 L563.11 521.38 L563.44 521.38 L563.77 521.38 L564.1 521.38 L564.43 521.38 L564.76 521.38 L565.09 521.38 L565.42 521.38 L565.75 521.38 L566.08 521.38 L566.41 521.38 L566.74 521.38 L567.07 521.38 L567.4 521.38 L567.73 521.38 L568.06 521.38 L568.39 521.38 L568.72 521.38 L569.05 521.38 L569.38 521.38 L569.71 521.38 L570.04 521.38 L570.37 521.38 L570.7 521.38 L571.03 521.38 L571.36 521.38 L571.7 521.38 L572.02 521.38 L572.35 521.38 L572.69 521.38 L573.01 521.38 L573.34 521.38 L573.68 521.38 L574 521.38 L574.33 521.38 L574.67 521.38 L574.99 521.38 L575.33 521.38 L575.66 521.38 L575.98 521.38 L576.32 521.38 L576.65 521.38 L576.97 521.38 L577.31 521.38 L577.64 521.38 L577.97 521.38 L578.3 521.38 L578.63 521.38 L578.96 521.38 L579.29 521.38 L579.62 521.38 L579.95 521.38 L580.28 521.38 L580.61 521.38 L580.94 521.38 L581.27 521.38 L581.6 521.38 L581.93 521.38 L582.26 521.38 L582.59 521.37 L582.92 521.37 L583.25 521.37 L583.58 521.37 L583.91 521.36 L584.24 521.35 L584.57 521.34 L584.9 521.31 L585.23 521.27 L585.56 521.2 L585.89 521.09 L586.22 520.93 L586.55 520.69 L586.88 520.35 L587.21 519.87 L587.54 519.22 L587.87 518.35 L588.2 517.24 L588.53 515.83 L588.86 514.12 L589.19 512.1 L589.52 509.77 L589.85 507.19 L590.19 504.42 L590.51 501.56 L590.84 498.74 L591.18 496.09 L591.5 493.77 L591.83 491.91 L592.17 490.63 L592.49 490.01 L592.83 490.09 L593.16 490.88 L593.48 492.3 L593.82 494.28 L594.15 496.7 L594.47 499.4 L594.81 502.24 L595.14 505.09 L595.46 507.82 L595.8 510.35 L596.13 512.61 L596.46 514.56 L596.79 516.19 L597.11 517.52 L597.45 518.58 L597.78 519.39 L598.1 520 L598.44 520.44 L598.77 520.75 L599.1 520.97 L599.43 521.12 L599.76 521.22 L600.09 521.28 L600.42 521.32 L600.75 521.34 L601.08 521.36 L601.41 521.36 L601.74 521.37 L602.07 521.37 L602.4 521.37 L602.73 521.37 L603.06 521.38 L603.39 521.38 L603.72 521.38 L604.05 521.38 L604.38 521.38 L604.71 521.38 L605.04 521.38 L605.37 521.38 L605.7 521.38 L606.03 521.38 L606.36 521.38 L606.69 521.38 L607.02 521.38 L607.35 521.38 L607.69 521.38 L608.01 521.38 L608.34 521.38 L608.68 521.38 L609 521.38 L609.33 521.38 L609.67 521.38 L609.99 521.38 L610.32 521.38 L610.66 521.38 L610.98 521.38 L611.32 521.38 L611.65 521.38 L611.97 521.38 L612.31 521.38 L612.63 521.38 L612.96 521.38 L613.3 521.38 L613.62 521.38 L613.96 521.38 L614.29 521.38 L614.61 521.38 L614.95 521.38 L615.28 521.38 L615.6 521.38 L615.94 521.38 L616.27 521.38 L616.59 521.38 L616.93 521.38 L617.26 521.38 L617.59 521.38 L617.92 521.38 L618.25 521.38 L618.58 521.38 L618.91 521.38 L619.24 521.38 L619.57 521.38 L619.9 521.38 L620.23 521.38 L620.56 521.38 L620.89 521.38 L621.22 521.38 L621.55 521.38 L621.88 521.38 L622.21 521.38 L622.54 521.38 L622.87 521.38 L623.2 521.38 L623.53 521.38 L623.86 521.38 L624.19 521.38 L624.52 521.38 L624.85 521.38 L625.18 521.38 L625.51 521.37 L625.84 521.37 L626.18 521.37 L626.5 521.37 L626.83 521.37 L627.16 521.36 L627.49 521.34 L627.82 521.32 L628.15 521.28 L628.48 521.21 L628.81 521.11 L629.14 520.95 L629.47 520.71 L629.81 520.36 L630.13 519.87 L630.46 519.17 L630.8 518.24 L631.12 517 L631.45 515.42 L631.79 513.44 L632.11 511.05 L632.45 508.23 L632.78 505.02 L633.1 501.47 L633.44 497.7 L633.77 493.85 L634.09 490.09 L634.43 486.61 L634.76 483.6 L635.08 481.26 L635.42 479.72 L635.75 479.1 L636.08 479.42 L636.41 480.67 L636.74 482.77 L637.07 485.58 L637.4 488.93 L637.73 492.62 L638.06 496.47 L638.39 500.28 L638.72 503.91 L639.05 507.24 L639.38 510.19 L639.71 512.72 L640.04 514.83 L640.37 516.54 L640.7 517.88 L641.03 518.9 L641.36 519.67 L641.69 520.22 L642.02 520.61 L642.35 520.88 L642.68 521.06 L643.01 521.18 L643.34 521.26 L643.67 521.31 L644 521.34 L644.33 521.35 L644.66 521.36 L644.99 521.37 L645.32 521.37 L645.65 521.37 L645.98 521.37 L646.31 521.38 L646.64 521.38 L646.97 521.38 L647.31 521.38 L647.63 521.38 L647.96 521.38 L648.3 521.38 L648.62 521.38 L648.95 521.38 L649.29 521.38 L649.61 521.38 L649.94 521.38 L650.28 521.38 L650.6 521.38 L650.94 521.38 L651.27 521.38 L651.59 521.38 L651.93 521.38 L652.26 521.38 L652.58 521.38 L652.92 521.38 L653.25 521.38 L653.58 521.38 L653.91 521.38 L654.24 521.38 L654.57 521.38 L654.9 521.38 L655.23 521.38 L655.56 521.38 L655.89 521.38 L656.22 521.38 L656.55 521.38 L656.88 521.38 L657.21 521.38 L657.54 521.38 L657.87 521.38 L658.2 521.38 L658.53 521.38 L658.86 521.38 L659.19 521.38 L659.52 521.38 L659.85 521.38 L660.18 521.38 L660.51 521.38 L660.84 521.38 L661.17 521.38 L661.5 521.38 L661.83 521.38 L662.16 521.38 L662.49 521.38 L662.82 521.38 L663.15 521.38 L663.48 521.38 L663.81 521.38 L664.14 521.38 L664.47 521.38 L664.8 521.38 L665.13 521.38 L665.46 521.38 L665.8 521.38 L666.12 521.38 L666.45 521.38 L666.79 521.38 L667.11 521.38 L667.44 521.38 L667.78 521.38 L668.1 521.38 L668.44 521.38 L668.77 521.38 L669.09 521.38 L669.43 521.38 L669.76 521.38 L670.08 521.38 L670.42 521.38 L670.75 521.38 L671.07 521.38 L671.41 521.38 L671.73 521.38 L672.07 521.38 L672.4 521.38 L672.72 521.38 L673.06 521.38 L673.39 521.38 L673.71 521.38 L674.05 521.38 L674.38 521.38 L674.71 521.38 L675.04 521.38 L675.37 521.38 L675.7 521.38 L676.03 521.38 L676.36 521.38 L676.69 521.38 L677.02 521.38 L677.35 521.38 L677.68 521.38 L678.01 521.38 L678.34 521.38 L678.67 521.38 L679 521.38" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="lattice-text-593" x="116.03713161132464" y="394.8333333333333" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">100</text>
+  <text id="lattice-text-594" x="209.3121776525483" y="429.875" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">110</text>
+  <text id="lattice-text-595" x="282.20053308732105" y="456.4583333333333" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">111</text>
+  <text id="lattice-text-596" x="344.81293477794856" y="472.1666666666667" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">200</text>
+  <text id="lattice-text-597" x="401.05988342532635" y="443.1666666666667" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">210</text>
+  <text id="lattice-text-598" x="452.9504445834572" y="468.54166666666663" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">211</text>
+  <text id="lattice-text-599" x="548.0552648939163" y="457.6666666666667" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">220</text>
+  <text id="lattice-text-600" x="592.6205710569435" y="484.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">300</text>
+  <text id="lattice-text-601" x="635.8002117731301" y="473.375" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#526878">310</text>
+  </g>
+  <g id="import-group-601" aria-label="D · 2θ (°)">
+  <g id="lattice-text-602">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="735" y="353.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="lattice-text-603" x="758" y="353.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">2θ (°)</text>
+  <g id="lattice-connector-604">
+    <path d="M 771 525 L 776 525" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-605" x="767" y="529.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">15</text>
+  <g id="lattice-connector-606">
+    <path d="M 776 476.6666666666667 L 1097 476.6666666666667" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-607">
+    <path d="M 771 476.6666666666667 L 776 476.6666666666667" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-608" x="767" y="481.2166666666667" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="lattice-connector-609">
+    <path d="M 776 428.3333333333333 L 1097 428.3333333333333" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-610">
+    <path d="M 771 428.3333333333333 L 776 428.3333333333333" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-611" x="767" y="432.8833333333333" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">35</text>
+  <g id="lattice-connector-612">
+    <path d="M 776 380 L 1097 380" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-613">
+    <path d="M 771 380 L 776 380" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-614" x="767" y="384.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">45</text>
+  <g id="lattice-connector-615">
+    <path d="M 776 380 L 776 525" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-616">
+    <path d="M 776 525 L 1097 525" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="lattice-connector-617">
+    <path d="M 776 525 L 776 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-618" x="776" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.38</text>
+  <g id="lattice-connector-619">
+    <path d="M 856.25 525 L 856.25 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-620" x="856.25" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.4</text>
+  <g id="lattice-connector-621">
+    <path d="M 936.4999999999999 525 L 936.4999999999999 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-622" x="936.4999999999999" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.42</text>
+  <g id="lattice-connector-623">
+    <path d="M 1016.7499999999999 525 L 1016.7499999999999 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-624" x="1016.7499999999999" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.44</text>
+  <g id="lattice-connector-625">
+    <path d="M 1097 525 L 1097 530" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-626" x="1097" y="546.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.46</text>
+  <text id="lattice-text-627" x="936.5" y="568.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">a (nm)</text>
+  <g id="lattice-connector-628">
+    <path d="M 837 348 L 859 348" fill="none" stroke="#2863a2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-629" x="865" y="352.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">100</text>
+  <g id="lattice-connector-630">
+    <path d="M 925 348 L 947 348" fill="none" stroke="#c34d32" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6.300000000000001 4.2" />
+  </g>
+  <text id="lattice-text-631" x="953" y="352.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">110</text>
+  <g id="lattice-connector-632">
+    <path d="M 1013 348 L 1035 348" fill="none" stroke="#007e79" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="lattice-text-633" x="1041" y="352.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">111</text>
+  <path id="lattice-shape-634" d="M776 484.49 L779.57 484.76 L783.13 485.02 L786.7 485.29 L790.27 485.55 L793.83 485.81 L797.4 486.07 L800.97 486.33 L804.53 486.59 L808.1 486.85 L811.67 487.11 L815.23 487.36 L818.8 487.62 L822.37 487.87 L825.93 488.12 L829.5 488.37 L833.07 488.62 L836.63 488.87 L840.2 489.11 L843.77 489.36 L847.33 489.61 L850.9 489.85 L854.47 490.09 L858.03 490.33 L861.6 490.57 L865.17 490.81 L868.73 491.05 L872.3 491.29 L875.87 491.52 L879.43 491.76 L883 491.99 L886.57 492.23 L890.13 492.46 L893.7 492.69 L897.27 492.92 L900.83 493.15 L904.4 493.38 L907.97 493.6 L911.53 493.83 L915.1 494.05 L918.67 494.28 L922.23 494.5 L925.8 494.72 L929.37 494.94 L932.93 495.16 L936.5 495.38 L940.07 495.6 L943.63 495.82 L947.2 496.03 L950.77 496.25 L954.33 496.46 L957.9 496.68 L961.47 496.89 L965.03 497.1 L968.6 497.31 L972.17 497.52 L975.73 497.73 L979.3 497.94 L982.87 498.15 L986.43 498.35 L990 498.56 L993.57 498.76 L997.13 498.97 L1000.7 499.17 L1004.27 499.37 L1007.83 499.57 L1011.4 499.77 L1014.97 499.97 L1018.53 500.17 L1022.1 500.37 L1025.67 500.57 L1029.23 500.76 L1032.8 500.96 L1036.37 501.15 L1039.93 501.35 L1043.5 501.54 L1047.07 501.73 L1050.63 501.93 L1054.2 502.12 L1057.77 502.31 L1061.33 502.5 L1064.9 502.69 L1068.47 502.87 L1072.03 503.06 L1075.6 503.25 L1079.17 503.43 L1082.73 503.62 L1086.3 503.8 L1089.87 503.99 L1093.43 504.17 L1097 504.35" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="lattice-shape-635" d="M776 436.53 L779.57 436.91 L783.13 437.3 L786.7 437.68 L790.27 438.06 L793.83 438.44 L797.4 438.82 L800.97 439.19 L804.53 439.57 L808.1 439.94 L811.67 440.31 L815.23 440.68 L818.8 441.04 L822.37 441.41 L825.93 441.77 L829.5 442.13 L833.07 442.49 L836.63 442.85 L840.2 443.21 L843.77 443.56 L847.33 443.92 L850.9 444.27 L854.47 444.62 L858.03 444.97 L861.6 445.31 L865.17 445.66 L868.73 446 L872.3 446.34 L875.87 446.68 L879.43 447.02 L883 447.36 L886.57 447.7 L890.13 448.03 L893.7 448.36 L897.27 448.69 L900.83 449.02 L904.4 449.35 L907.97 449.68 L911.53 450 L915.1 450.33 L918.67 450.65 L922.23 450.97 L925.8 451.29 L929.37 451.61 L932.93 451.92 L936.5 452.24 L940.07 452.55 L943.63 452.87 L947.2 453.18 L950.77 453.49 L954.33 453.8 L957.9 454.1 L961.47 454.41 L965.03 454.71 L968.6 455.02 L972.17 455.32 L975.73 455.62 L979.3 455.92 L982.87 456.22 L986.43 456.51 L990 456.81 L993.57 457.1 L997.13 457.4 L1000.7 457.69 L1004.27 457.98 L1007.83 458.27 L1011.4 458.56 L1014.97 458.84 L1018.53 459.13 L1022.1 459.41 L1025.67 459.7 L1029.23 459.98 L1032.8 460.26 L1036.37 460.54 L1039.93 460.82 L1043.5 461.1 L1047.07 461.37 L1050.63 461.65 L1054.2 461.92 L1057.77 462.2 L1061.33 462.47 L1064.9 462.74 L1068.47 463.01 L1072.03 463.28 L1075.6 463.55 L1079.17 463.81 L1082.73 464.08 L1086.3 464.34 L1089.87 464.61 L1093.43 464.87 L1097 465.13" fill="none" fill-rule="evenodd" stroke="#c34d32" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6.300000000000001 4.2" />
+  <path id="lattice-shape-636" d="M776 398.88 L779.57 399.37 L783.13 399.85 L786.7 400.33 L790.27 400.81 L793.83 401.28 L797.4 401.75 L800.97 402.22 L804.53 402.69 L808.1 403.16 L811.67 403.62 L815.23 404.08 L818.8 404.54 L822.37 405 L825.93 405.45 L829.5 405.9 L833.07 406.35 L836.63 406.8 L840.2 407.25 L843.77 407.69 L847.33 408.13 L850.9 408.57 L854.47 409.01 L858.03 409.44 L861.6 409.88 L865.17 410.31 L868.73 410.74 L872.3 411.17 L875.87 411.59 L879.43 412.01 L883 412.44 L886.57 412.85 L890.13 413.27 L893.7 413.69 L897.27 414.1 L900.83 414.51 L904.4 414.92 L907.97 415.33 L911.53 415.74 L915.1 416.14 L918.67 416.54 L922.23 416.94 L925.8 417.34 L929.37 417.74 L932.93 418.13 L936.5 418.53 L940.07 418.92 L943.63 419.31 L947.2 419.7 L950.77 420.08 L954.33 420.47 L957.9 420.85 L961.47 421.23 L965.03 421.61 L968.6 421.99 L972.17 422.37 L975.73 422.74 L979.3 423.12 L982.87 423.49 L986.43 423.86 L990 424.22 L993.57 424.59 L997.13 424.96 L1000.7 425.32 L1004.27 425.68 L1007.83 426.04 L1011.4 426.4 L1014.97 426.76 L1018.53 427.11 L1022.1 427.47 L1025.67 427.82 L1029.23 428.17 L1032.8 428.52 L1036.37 428.87 L1039.93 429.22 L1043.5 429.56 L1047.07 429.91 L1050.63 430.25 L1054.2 430.59 L1057.77 430.93 L1061.33 431.27 L1064.9 431.61 L1068.47 431.94 L1072.03 432.28 L1075.6 432.61 L1079.17 432.94 L1082.73 433.27 L1086.3 433.6 L1089.87 433.93 L1093.43 434.26 L1097 434.58" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

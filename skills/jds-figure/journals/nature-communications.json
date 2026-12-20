@@ -1,0 +1,327 @@
+{
+  "id": "nature-communications",
+  "name": "Nature Communications",
+  "stage": "revision_and_publication",
+  "scope": "Nature Communications 专刊规范，Article正文主图",
+  "columnWidthsMm": {
+    "single": 88,
+    "double": 180
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": [
+      "Helvetica",
+      "Arial"
+    ],
+    "fontPt": {
+      "min": 5,
+      "max": 8,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 1,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "photo": {
+      "requiredMin": 300
+    },
+    "bitmap": {
+      "requiredMin": 300
+    },
+    "lineArt": {
+      "conditional": 1200,
+      "condition": "无法提供矢量文件时"
+    },
+    "combination": null
+  },
+  "formats": {
+    "preferredVector": [
+      "AI",
+      "EPS",
+      "PDF"
+    ],
+    "photo": [
+      "TIFF"
+    ],
+    "conditional": [
+      "Word",
+      "PowerPoint"
+    ],
+    "chemicalStructure": [
+      "CDX"
+    ],
+    "required": "独立图文件，文字可编辑，彩色照片使用RGB"
+  },
+  "panelLabels": {
+    "case": "lower",
+    "example": [
+      "a",
+      "b",
+      "c"
+    ],
+    "fontPt": null,
+    "sameSizeAsOtherText": true,
+    "bold": true,
+    "italic": null,
+    "level": "recommended"
+  },
+  "aiImagePolicy": {
+    "ref": "springer_nature",
+    "scope": "Springer Nature集团稿件准备政策，结合Nature Portfolio通则",
+    "generative": "conditional",
+    "permittedWhen": [
+      "原始数据、素材、方法或计算结果可核查且来源明确",
+      "作者完成适当的人工复核和验证",
+      "准确体现原始证据并符合版权及许可要求"
+    ],
+    "prohibited": [
+      "缺乏可独立验证依据的生成式视觉内容",
+      "将虚构图像或数据冒充实证结果",
+      "深度伪造图像"
+    ],
+    "nonGenerative": "可追溯且不歪曲原图时可有条件使用，应披露",
+    "disclosure": "稿件AI声明说明系统、用途和贡献程度，并在相应图注具体披露",
+    "notes": "集团FAQ仍表述为原则禁止生成式图片并设有限例外。专门的稿件准备政策进一步明确可验证输入的条件许可，未确认两刊存在更宽松的独立许可。",
+    "sources": {
+      "portfolio": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+      "manuscriptPolicy": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation",
+      "groupFAQ": "https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers"
+    }
+  },
+  "notes": [
+    "初投稿允许将图文合并为不超过30 MB的Word、TeX/LaTeX或PDF文件，修回时单独提交图片。",
+    "投稿网页给出88/180 mm栏宽及210×276 mm PDF页面，Article格式指南另给260×179 mm单页边界，存在口径差异。",
+    "照片最低宽度按官网原文为单栏1040 px、双栏2080 px，不计外围空白。",
+    "5–8 pt来自官方快速指南的最佳字号建议，未确认强制范围。",
+    "Article格式指南要求单独矢量文件，投稿网页同时说明位图及非矢量例外。"
+  ],
+  "sources": [
+    {
+      "scope": "submission",
+      "url": "https://www.nature.com/ncomms/submit/how-to-submit"
+    },
+    {
+      "scope": "formatting",
+      "url": "https://www.nature.com/documents/ncomms-formatting-instructions.pdf"
+    },
+    {
+      "scope": "submissionQuickGuide",
+      "url": "https://www.nature.com/documents/ncomms-submission-guide.pdf"
+    },
+    {
+      "scope": "resources",
+      "url": "https://www.nature.com/ncomms/submit/resources"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "requiredColumns": [
+          1,
+          2
+        ],
+        "recommended": {
+          "single": 88,
+          "double": 180
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "recommended",
+      "condition": "Article格式指南给出单页260×179 mm边界，未单列独立图高",
+      "details": {
+        "required": null,
+        "recommended": 260,
+        "condition": "Article格式指南给出单页260×179 mm边界，未单列独立图高"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "required": null,
+        "recommended": {
+          "min": 5,
+          "max": 8
+        },
+        "source": "submissionQuickGuide"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "category": "sans-serif",
+        "recommended": [
+          "Helvetica",
+          "Arial"
+        ],
+        "special": {
+          "greekLetters": "Symbol"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "recommended": {
+          "min": 1,
+          "max": null
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photo": {
+          "requiredMin": 300
+        },
+        "bitmap": {
+          "requiredMin": 300
+        },
+        "lineArt": {
+          "conditional": 1200,
+          "condition": "无法提供矢量文件时"
+        },
+        "combination": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "preferredVector": [
+          "AI",
+          "EPS",
+          "PDF"
+        ],
+        "photo": [
+          "TIFF"
+        ],
+        "conditional": [
+          "Word",
+          "PowerPoint"
+        ],
+        "chemicalStructure": [
+          "CDX"
+        ],
+        "required": "独立图文件，文字可编辑，彩色照片使用RGB"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "case": "lower",
+        "example": [
+          "a",
+          "b",
+          "c"
+        ],
+        "fontPt": null,
+        "sameSizeAsOtherText": true,
+        "bold": true,
+        "italic": null,
+        "level": "recommended"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "revision_and_publication",
+      "appliesTo": "Nature Communications 专刊规范，Article正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "ref": "springer_nature",
+        "scope": "集团通则及Nature Portfolio政策"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

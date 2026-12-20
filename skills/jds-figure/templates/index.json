@@ -1,0 +1,677 @@
+[
+  {
+    "id": "transport-section",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "多孔陶板中的跨尺度供液",
+    "title": "Capillary supply in a porous ceramic evaporator",
+    "question": "多孔介质如何供液",
+    "code": "plotfig-review-figures.js",
+    "guide": "transport-section/guide.json",
+    "preview": "transport-section/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "pipeline-3stage",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "薄膜表面扫描与高度校正",
+    "title": "Line-wise correction of a simulated thin-film surface scan",
+    "question": "扫描信号如何变成高度场",
+    "code": "plotfig-measurement-figure.js",
+    "guide": "pipeline-3stage/guide.json",
+    "preview": "pipeline-3stage/preview.png",
+    "panels": 6
+  },
+  {
+    "id": "thermal-storage-wheel",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "储热机制与代表性介质",
+    "title": "Thermal energy storage mechanisms and representative media",
+    "question": "不同储能方法如何分类",
+    "code": "plotfig-thermal-wheel.js",
+    "guide": "thermal-storage-wheel/guide.json",
+    "preview": "thermal-storage-wheel/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "graphical-abstract",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "毛细传输的多尺度图形摘要",
+    "title": "A multiscale view of capillary transport",
+    "question": "如何串联装置、结构和响应",
+    "code": "hybrid.mjs",
+    "guide": "graphical-abstract/guide.json",
+    "preview": "graphical-abstract/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "apparatus-section",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "毛细浸润装置的三维剖面",
+    "title": "Inside an imbibition chamber",
+    "question": "样品池内界面如何移动",
+    "code": "hybrid.mjs",
+    "guide": "apparatus-section/guide.json",
+    "preview": "apparatus-section/preview.png",
+    "panels": 3
+  },
+  {
+    "id": "microstructure",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "从孔隙形貌到毛细压力",
+    "title": "From pore geometry to capillary pressure",
+    "question": "局部形态与宏观结构怎样对应",
+    "code": "hybrid.mjs",
+    "guide": "microstructure/guide.json",
+    "preview": "microstructure/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "image-data",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "浸润前沿的时序变化",
+    "title": "Tracking the wetting front",
+    "question": "形态观察如何与定量结论并列",
+    "code": "hybrid.mjs",
+    "guide": "image-data/guide.json",
+    "preview": "image-data/preview.png",
+    "panels": 3
+  },
+  {
+    "id": "intercalation",
+    "discipline": {
+      "id": "materials",
+      "en": "Materials Science",
+      "zh": "材料科学"
+    },
+    "name": "层状电极中的离子传输",
+    "title": "Ion transport in a layered electrode",
+    "question": "层间嵌入怎样对应充放电与循环表现",
+    "code": "atlas/materials.js",
+    "guide": "intercalation/guide.json",
+    "preview": "intercalation/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "ablation-compare",
+    "discipline": {
+      "id": "environment",
+      "en": "Environmental Science",
+      "zh": "环境科学"
+    },
+    "name": "不同深度的土壤含水率配对比较",
+    "title": "Depth-resolved water retention in paired soil columns",
+    "question": "同一试样怎样响应处理",
+    "code": "plotfig-hydrology-figure.js",
+    "guide": "ablation-compare/guide.json",
+    "preview": "ablation-compare/preview.png",
+    "panels": 6
+  },
+  {
+    "id": "plume",
+    "discipline": {
+      "id": "environment",
+      "en": "Environmental Science",
+      "zh": "环境科学"
+    },
+    "name": "风场与扩散羽流",
+    "title": "Dispersion along a wind corridor",
+    "question": "风向与扩散宽度如何改变下风向分布",
+    "code": "atlas/environment.js",
+    "guide": "plume/guide.json",
+    "preview": "plume/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "lake-season",
+    "discipline": {
+      "id": "environment",
+      "en": "Environmental Science",
+      "zh": "环境科学"
+    },
+    "name": "湖泊的季节性分层",
+    "title": "Seasonal stratification in a lake",
+    "question": "温度梯度如何随季节移动",
+    "code": "atlas/environment.js",
+    "guide": "lake-season/guide.json",
+    "preview": "lake-season/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "riparian-buffer",
+    "discipline": {
+      "id": "environment",
+      "en": "Environmental Science",
+      "zh": "环境科学"
+    },
+    "name": "河岸缓冲带与地表径流",
+    "title": "Runoff through riparian buffers",
+    "question": "不同缓冲带宽度怎样改变径流分配",
+    "code": "atlas/environment.js",
+    "guide": "riparian-buffer/guide.json",
+    "preview": "riparian-buffer/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "closed-loop",
+    "discipline": {
+      "id": "physics",
+      "en": "Physics & Optics",
+      "zh": "物理与光学"
+    },
+    "name": "双轴反射镜的闭环对准",
+    "title": "Sequential alignment of a tip–tilt mirror",
+    "question": "测量怎样更新下一次设置",
+    "code": "plotfig-optimization-figure.js",
+    "guide": "closed-loop/guide.json",
+    "preview": "closed-loop/preview.png",
+    "panels": 6
+  },
+  {
+    "id": "fourier-bench",
+    "discipline": {
+      "id": "physics",
+      "en": "Physics & Optics",
+      "zh": "物理与光学"
+    },
+    "name": "4f 系统中的空间滤波",
+    "title": "Spatial filtering in a 4f system",
+    "question": "如何在傅里叶面抑制高频条纹",
+    "code": "atlas/physics.js",
+    "guide": "fourier-bench/guide.json",
+    "preview": "fourier-bench/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "fringe-phase",
+    "discipline": {
+      "id": "physics",
+      "en": "Physics & Optics",
+      "zh": "物理与光学"
+    },
+    "name": "双光束干涉与相位移动",
+    "title": "Phase shifts in two-beam interference",
+    "question": "光程差怎样移动干涉条纹",
+    "code": "atlas/physics.js",
+    "guide": "fringe-phase/guide.json",
+    "preview": "fringe-phase/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "optics-wheel",
+    "discipline": {
+      "id": "physics",
+      "en": "Physics & Optics",
+      "zh": "物理与光学"
+    },
+    "name": "光场调控原理综述",
+    "title": "Four ways to control light",
+    "question": "不同光学元件如何调控光场",
+    "code": "atlas/physics.js",
+    "guide": "optics-wheel/guide.json",
+    "preview": "optics-wheel/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "terrain-architecture",
+    "discipline": {
+      "id": "computing",
+      "en": "Computer Science",
+      "zh": "计算机科学"
+    },
+    "name": "高程场重建的多尺度编码器与解码器",
+    "title": "A multiscale encoder–decoder for masked elevation fields",
+    "question": "地形如何进入预测模型",
+    "code": "plotfig-terrain-architecture.js",
+    "guide": "terrain-architecture/guide.json",
+    "preview": "terrain-architecture/preview.png",
+    "panels": 3
+  },
+  {
+    "id": "rgbd-grasp",
+    "discipline": {
+      "id": "computing",
+      "en": "Computer Science",
+      "zh": "计算机科学"
+    },
+    "name": "RGB-D 视觉引导的机器人抓取",
+    "title": "RGB-D vision for robotic grasping",
+    "question": "如何从彩色图与深度图选择齿轮的抓取位姿和夹爪开度？",
+    "code": "atlas/grasp.js",
+    "guide": "rgbd-grasp/guide.json",
+    "preview": "rgbd-grasp/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "attention",
+    "discipline": {
+      "id": "computing",
+      "en": "Computer Science",
+      "zh": "计算机科学"
+    },
+    "name": "图像分块与注意力路由",
+    "title": "Routing information across image patches",
+    "question": "区域信息怎样进入多头注意力",
+    "code": "atlas/computing.js",
+    "guide": "attention/guide.json",
+    "preview": "attention/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "graph-passing",
+    "discipline": {
+      "id": "computing",
+      "en": "Computer Science",
+      "zh": "计算机科学"
+    },
+    "name": "图网络中的邻域聚合",
+    "title": "Message passing on a graph",
+    "question": "局部特征怎样沿边传播",
+    "code": "atlas/computing.js",
+    "guide": "graph-passing/guide.json",
+    "preview": "graph-passing/preview.png",
+    "panels": 6
+  },
+  {
+    "id": "classifier",
+    "discipline": {
+      "id": "computing",
+      "en": "Computer Science",
+      "zh": "计算机科学"
+    },
+    "name": "三分类模型评估",
+    "title": "Performance of a three-class classifier",
+    "question": "总体表现如何拆解到类别和阈值",
+    "code": "atlas/computing.js",
+    "guide": "classifier/guide.json",
+    "preview": "classifier/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "valley-relief",
+    "discipline": {
+      "id": "earth",
+      "en": "Earth Science",
+      "zh": "地球科学"
+    },
+    "name": "河谷地貌与高程剖面",
+    "title": "Relief of an incised valley",
+    "question": "河谷横剖面如何随下游位置改变",
+    "code": "atlas/earth.js",
+    "guide": "valley-relief/guide.json",
+    "preview": "valley-relief/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "field-interpolation",
+    "discipline": {
+      "id": "earth",
+      "en": "Earth Science",
+      "zh": "地球科学"
+    },
+    "name": "稀疏重力场的空间重建",
+    "title": "Reconstructing a sparse gravity field",
+    "question": "采样空区如何影响插值误差",
+    "code": "atlas/earth.js",
+    "guide": "field-interpolation/guide.json",
+    "preview": "field-interpolation/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "seismic-array",
+    "discipline": {
+      "id": "earth",
+      "en": "Earth Science",
+      "zh": "地球科学"
+    },
+    "name": "地震台阵波形与走时",
+    "title": "Wave arrivals across a seismic array",
+    "question": "如何从多台记录中识别传播速度",
+    "code": "atlas/earth.js",
+    "guide": "seismic-array/guide.json",
+    "preview": "seismic-array/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "fold-section",
+    "discipline": {
+      "id": "earth",
+      "en": "Earth Science",
+      "zh": "地球科学"
+    },
+    "name": "褶皱地层与钻孔柱状图",
+    "title": "Fold geometry and stratigraphic logs",
+    "question": "地层起伏怎样对应钻孔记录",
+    "code": "atlas/earth.js",
+    "guide": "fold-section/guide.json",
+    "preview": "fold-section/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "strategy-atlas",
+    "discipline": {
+      "id": "energy",
+      "en": "Energy & Engineering",
+      "zh": "能源工程"
+    },
+    "name": "三种屋面被动降温策略",
+    "title": "Passive roof cooling under common boundary conditions",
+    "question": "三种策略的边界条件如何不同",
+    "code": "plotfig-review-figures.js",
+    "guide": "strategy-atlas/guide.json",
+    "preview": "strategy-atlas/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "cold-plate",
+    "discipline": {
+      "id": "energy",
+      "en": "Energy & Engineering",
+      "zh": "能源工程"
+    },
+    "name": "液冷板的流道与散热",
+    "title": "Heat spreading in a liquid cold plate",
+    "question": "并联流道如何改变温度和压降",
+    "code": "atlas/energy.js",
+    "guide": "cold-plate/guide.json",
+    "preview": "cold-plate/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "microgrid",
+    "discipline": {
+      "id": "energy",
+      "en": "Energy & Engineering",
+      "zh": "能源工程"
+    },
+    "name": "海岛微电网的一天",
+    "title": "A day on an island microgrid",
+    "question": "风光出力如何与储能及负荷匹配",
+    "code": "atlas/energy.js",
+    "guide": "microgrid/guide.json",
+    "preview": "microgrid/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "fin-array",
+    "discipline": {
+      "id": "energy",
+      "en": "Energy & Engineering",
+      "zh": "能源工程"
+    },
+    "name": "翅片阵列与气流换热",
+    "title": "Airflow through a fin array",
+    "question": "散热片间距如何影响流通与散热面积",
+    "code": "atlas/energy.js",
+    "guide": "fin-array/guide.json",
+    "preview": "fin-array/preview.png",
+    "panels": 5
+  },
+  {
+    "id": "diffraction-workflow",
+    "discipline": {
+      "id": "chemistry",
+      "en": "Chemistry",
+      "zh": "化学"
+    },
+    "name": "粉末衍射谱的精修与核验",
+    "title": "Powder diffraction profile refinement and diagnostic checks",
+    "question": "采集信号如何支持结构判读",
+    "code": "plotfig-diffraction-workflow.js",
+    "guide": "diffraction-workflow/guide.json",
+    "preview": "diffraction-workflow/preview.png",
+    "panels": 3
+  },
+  {
+    "id": "lattice",
+    "discipline": {
+      "id": "chemistry",
+      "en": "Chemistry",
+      "zh": "化学"
+    },
+    "name": "从立方晶胞到粉末衍射谱",
+    "title": "From a cubic cell to a powder pattern",
+    "question": "晶格常数如何影响粉末衍射峰位",
+    "code": "atlas/chemistry.js",
+    "guide": "lattice/guide.json",
+    "preview": "lattice/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "absorbance",
+    "discipline": {
+      "id": "chemistry",
+      "en": "Chemistry",
+      "zh": "化学"
+    },
+    "name": "重叠吸收带的光谱分解",
+    "title": "Resolving overlapping absorption bands",
+    "question": "混合物中的两条吸收带怎样区分",
+    "code": "atlas/chemistry.js",
+    "guide": "absorbance/guide.json",
+    "preview": "absorbance/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "chromatography",
+    "discipline": {
+      "id": "chemistry",
+      "en": "Chemistry",
+      "zh": "化学"
+    },
+    "name": "三组分色谱分离",
+    "title": "Separating a three-component mixture",
+    "question": "保留时间和峰宽怎样影响分离",
+    "code": "atlas/chemistry.js",
+    "guide": "chromatography/guide.json",
+    "preview": "chromatography/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "pollination",
+    "discipline": {
+      "id": "life",
+      "en": "Life Sciences",
+      "zh": "生命科学"
+    },
+    "name": "植物与传粉者的互作网络",
+    "title": "Plant–pollinator interactions",
+    "question": "哪些传粉者在植物之间共享",
+    "code": "atlas/life.js",
+    "guide": "pollination/guide.json",
+    "preview": "pollination/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "diversity",
+    "discipline": {
+      "id": "life",
+      "en": "Life Sciences",
+      "zh": "生命科学"
+    },
+    "name": "三类生境的群落多样性",
+    "title": "Community diversity across habitats",
+    "question": "丰度均匀度与物种丰富度怎样共同变化",
+    "code": "atlas/life.js",
+    "guide": "diversity/guide.json",
+    "preview": "diversity/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "phenology",
+    "discipline": {
+      "id": "life",
+      "en": "Life Sciences",
+      "zh": "生命科学"
+    },
+    "name": "植物开花物候与季节窗口",
+    "title": "Seasonal flowering windows",
+    "question": "不同物种的花期如何重叠",
+    "code": "atlas/life.js",
+    "guide": "phenology/guide.json",
+    "preview": "phenology/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "trait-tree",
+    "discipline": {
+      "id": "life",
+      "en": "Life Sciences",
+      "zh": "生命科学"
+    },
+    "name": "谱系树与叶片性状",
+    "title": "Branching lineages and leaf traits",
+    "question": "叶片性状如何沿谱系排列",
+    "code": "atlas/life.js",
+    "guide": "trait-tree/guide.json",
+    "preview": "trait-tree/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "cohort",
+    "discipline": {
+      "id": "medicine",
+      "en": "Medicine",
+      "zh": "医学"
+    },
+    "name": "双组研究队列与随访流程",
+    "title": "Recruitment and follow-up in two cohorts",
+    "question": "从初筛到末次随访各有多少人",
+    "code": "atlas/medicine.js",
+    "guide": "cohort/guide.json",
+    "preview": "cohort/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "survival",
+    "discipline": {
+      "id": "medicine",
+      "en": "Medicine",
+      "zh": "医学"
+    },
+    "name": "无事件生存曲线与随访",
+    "title": "Event-free survival and follow-up",
+    "question": "删失如何影响风险集与生存估计",
+    "code": "atlas/medicine.js",
+    "guide": "survival/guide.json",
+    "preview": "survival/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "forest",
+    "discipline": {
+      "id": "medicine",
+      "en": "Medicine",
+      "zh": "医学"
+    },
+    "name": "八项研究的效应量森林图",
+    "title": "Effect estimates across eight studies",
+    "question": "单项研究如何影响合并效应量",
+    "code": "atlas/medicine.js",
+    "guide": "forest/guide.json",
+    "preview": "forest/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "agreement",
+    "discipline": {
+      "id": "medicine",
+      "en": "Medicine",
+      "zh": "医学"
+    },
+    "name": "两次测量的一致性分析",
+    "title": "Agreement between two readings",
+    "question": "两种读数之间是否存在系统偏差",
+    "code": "atlas/medicine.js",
+    "guide": "agreement/guide.json",
+    "preview": "agreement/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "survey",
+    "discipline": {
+      "id": "social",
+      "en": "Social Sciences",
+      "zh": "社会科学"
+    },
+    "name": "五级量表调查结果",
+    "title": "Survey responses on a five-point scale",
+    "question": "均分相近的题目是否具有相同的意见分布",
+    "code": "atlas/social.js",
+    "guide": "survey/guide.json",
+    "preview": "survey/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "path-model",
+    "discipline": {
+      "id": "social",
+      "en": "Social Sciences",
+      "zh": "社会科学"
+    },
+    "name": "社区参与的直接与间接路径",
+    "title": "Direct and mediated paths to participation",
+    "question": "如何分解直接路径与中介路径",
+    "code": "atlas/social.js",
+    "guide": "path-model/guide.json",
+    "preview": "path-model/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "regional-access",
+    "discipline": {
+      "id": "social",
+      "en": "Social Sciences",
+      "zh": "社会科学"
+    },
+    "name": "公共服务可达性的区域差异",
+    "title": "Regional gaps in service access",
+    "question": "服务覆盖率的区域差异如何变化",
+    "code": "atlas/social.js",
+    "guide": "regional-access/guide.json",
+    "preview": "regional-access/preview.png",
+    "panels": 4
+  },
+  {
+    "id": "mobility",
+    "discipline": {
+      "id": "social",
+      "en": "Social Sciences",
+      "zh": "社会科学"
+    },
+    "name": "通勤方式的转移",
+    "title": "Changes in commuting mode",
+    "question": "两次调查间有多少人更换了出行方式",
+    "code": "atlas/social.js",
+    "guide": "mobility/guide.json",
+    "preview": "mobility/preview.png",
+    "panels": 4
+  }
+]

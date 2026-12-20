@@ -1,0 +1,269 @@
+{
+  "id": "ieee-transactions",
+  "name": "IEEE Transactions",
+  "stage": "投稿制图及最终出版文件",
+  "scope": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+  "columnWidthsMm": {
+    "single": 88.9,
+    "double": 182
+  },
+  "maxHeightMm": 220,
+  "typography": {
+    "fontFamilies": [
+      "Helvetica",
+      "Times New Roman",
+      "Arial",
+      "Cambria",
+      "Symbol"
+    ],
+    "fontPt": {
+      "min": 9,
+      "max": 10,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "lineArtBW": {
+      "gt": 600,
+      "level": "required"
+    },
+    "grayscale": {
+      "gt": 300,
+      "level": "required"
+    },
+    "color": {
+      "gt": 300,
+      "level": "required"
+    },
+    "combination": null,
+    "vector": null
+  },
+  "formats": {
+    "accepted": [
+      "PS",
+      "EPS",
+      "PDF",
+      "PNG",
+      "TIFF"
+    ],
+    "conditional": {
+      "DOC,PPT,XLS": "仅限原生绘制文件",
+      "JPEG": "仅限高分辨率作者照片"
+    }
+  },
+  "panelLabels": {
+    "pattern": "(a), (b), (c)",
+    "level": "recommended",
+    "condition": "通用编辑手册确认图注引用形式",
+    "position": null,
+    "fontPt": null
+  },
+  "aiImagePolicy": {
+    "scope": "IEEE 出版通则",
+    "status": "disclosure_required",
+    "required": "AI生成的图形、图像须在致谢中披露工具名称、使用位置及使用程度。"
+  },
+  "notes": [
+    "不建议制作小于单栏宽度的图。",
+    "EPS、PS、PDF须嵌入字体或转曲。",
+    "当前通用格式页给出182×220 mm上限，个别旧刊模板存在216 mm高度规定，未统一套用。",
+    "未确认通用线宽下限及子图标签位置。"
+  ],
+  "sources": [
+    {
+      "scope": "尺寸与分辨率",
+      "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/resolution-and-size/"
+    },
+    {
+      "scope": "格式、字体与尺寸上限",
+      "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/file-formatting/"
+    },
+    {
+      "scope": "编辑手册",
+      "url": "https://ieeeauthorcenter.ieee.org/wp-content/uploads/IEEE-Editorial-Style-Manual.pdf"
+    },
+    {
+      "scope": "AI政策",
+      "url": "https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "single": 88.9,
+        "double": 182,
+        "level": "recommended"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "required",
+      "condition": "通用图形文件尺寸上限",
+      "details": {
+        "value": 220,
+        "level": "required",
+        "condition": "通用图形文件尺寸上限"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "recommended",
+      "condition": "最终显示尺寸，近似范围",
+      "details": {
+        "min": 9,
+        "max": 10,
+        "level": "recommended",
+        "condition": "最终显示尺寸，近似范围"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "recommended": [
+          "Helvetica",
+          "Times New Roman",
+          "Arial",
+          "Cambria",
+          "Symbol"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "lineArtBW": {
+          "gt": 600,
+          "level": "required"
+        },
+        "grayscale": {
+          "gt": 300,
+          "level": "required"
+        },
+        "color": {
+          "gt": 300,
+          "level": "required"
+        },
+        "combination": null,
+        "vector": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "accepted": [
+          "PS",
+          "EPS",
+          "PDF",
+          "PNG",
+          "TIFF"
+        ],
+        "conditional": {
+          "DOC,PPT,XLS": "仅限原生绘制文件",
+          "JPEG": "仅限高分辨率作者照片"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "recommended",
+      "condition": "通用编辑手册确认图注引用形式",
+      "details": {
+        "pattern": "(a), (b), (c)",
+        "level": "recommended",
+        "condition": "通用编辑手册确认图注引用形式",
+        "position": null,
+        "fontPt": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "投稿制图及最终出版文件",
+      "appliesTo": "IEEE 期刊通用指南，适用于 Transactions，具体刊物专规优先",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "scope": "IEEE 出版通则",
+        "status": "disclosure_required",
+        "required": "AI生成的图形、图像须在致谢中披露工具名称、使用位置及使用程度。"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

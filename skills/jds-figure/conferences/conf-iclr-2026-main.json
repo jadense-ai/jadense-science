@@ -1,0 +1,159 @@
+{
+  "id": "conf-iclr-2026-main",
+  "name": "ICLR 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "ICLR 2026 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 139.7,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "使用本届匿名样式，正文 9 页含图表。图注放在图下，线条要清晰，黑白打印也应能理解。"
+  ],
+  "sources": [
+    {
+      "url": "https://iclr.cc/Conferences/2026/AuthorGuide",
+      "scope": "Author instructions · 主会论文 / formatting"
+    },
+    {
+      "url": "https://github.com/ICLR/Master-Template/raw/master/iclr2026.zip",
+      "scope": "iclr2026_conference.sty / Figures"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICLR 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "单栏版心宽 5.5 in × 25.4 mm/in",
+      "details": {
+        "single": 139.7,
+        "double": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICLR 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 139.7
+        },
+        "double": {
+          "max": null
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICLR 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": "图号与图注紧跟图形，前后各留一行",
+      "details": {
+        "position": "below",
+        "sequential": true
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "ICLR 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "使用本届匿名样式，正文 9 页含图表。图注放在图下，线条要清晰，黑白打印也应能理解。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "ICLR 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "使用本届终稿样式，正文上限 10 页。图注留在图下，复核彩色与黑白版本。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "series": "iclr",
+  "year": 2026,
+  "track": "主会论文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "使用本届终稿样式，正文上限 10 页。图注留在图下，复核彩色与黑白版本。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 139.7
+    },
+    "double": {
+      "max": null
+    }
+  }
+}

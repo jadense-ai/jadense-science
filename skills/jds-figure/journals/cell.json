@@ -1,0 +1,310 @@
+{
+  "id": "cell",
+  "name": "Cell",
+  "stage": "出版终稿，初投稿专属要求未确认",
+  "scope": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "journal": null,
+    "publisher": {
+      "halftone": {
+        "requiredMin": 300
+      },
+      "combination": {
+        "required": 500
+      },
+      "lineArt": {
+        "requiredMin": 1000
+      },
+      "fineLineArt": {
+        "requiredMin": 1200
+      }
+    }
+  },
+  "formats": {
+    "journal": null,
+    "publisher": {
+      "recommended": {
+        "halftone": [
+          "TIFF",
+          "JPEG"
+        ],
+        "bitmap": [
+          "TIFF"
+        ],
+        "vector": [
+          "EPS",
+          "PDF"
+        ],
+        "annotated": [
+          "PPT",
+          "PPTX"
+        ]
+      }
+    }
+  },
+  "panelLabels": null,
+  "aiImagePolicy": {
+    "journal": null,
+    "publisher": {
+      "updated": "2026-12",
+      "explanatory": "有条件允许，须核验并在图注及AI声明披露",
+      "dataVisualization": "仅允许从真实数据通过可复现方法生成，须在方法中披露",
+      "primaryResearchImages": "禁止生成或篡改原始研究图像，研究方法本身使用AI的情形须在方法中说明",
+      "graphicalAbstract": "禁止通用生成式AI作图，可使用专用科研插图工具并注明",
+      "cover": "须事先获得编辑及出版社许可"
+    }
+  },
+  "notes": [
+    "Cell官网作者页及Cell Press制图指南访问受限，未采用第三方转载数值。",
+    "Elsevier通则不得作为Cell专属硬性校验依据。",
+    "集团建议嵌入字体，彩色图优先RGB。"
+  ],
+  "sources": [
+    {
+      "scope": "Cell作者指南，未能读取",
+      "url": "https://www.cell.com/cell/authors"
+    },
+    {
+      "scope": "Cell Press制图指南，未能读取",
+      "url": "https://www.cell.com/information-for-authors/figure-guidelines"
+    },
+    {
+      "scope": "Elsevier尺寸通则",
+      "url": "https://www.elsevier.com/about/policies-and-standards/author/artwork-and-media-instructions/artwork-sizing"
+    },
+    {
+      "scope": "Elsevier图种、分辨率及线宽通则",
+      "url": "https://www.elsevier.com/about/policies-and-standards/author/artwork-and-media-instructions/artwork-types"
+    },
+    {
+      "scope": "Elsevier格式通则",
+      "url": "https://www.elsevier.com/about/policies-and-standards/author/artwork-and-media-instructions/artwork-formats-checklist"
+    },
+    {
+      "scope": "Elsevier生成式AI政策",
+      "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "recommended": [
+            90,
+            140,
+            190
+          ],
+          "columns": [
+            1,
+            1.5,
+            2
+          ]
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "recommended": 7,
+          "subscriptSuperscriptRecommendedMin": 6
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "recommended": [
+            "Arial",
+            "Helvetica",
+            "Courier",
+            "Times",
+            "Times New Roman",
+            "Symbol"
+          ]
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "requiredRange": [
+            0.1,
+            1.5
+          ],
+          "condition": "EPS矢量线图及混合矢量图"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "halftone": {
+            "requiredMin": 300
+          },
+          "combination": {
+            "required": 500
+          },
+          "lineArt": {
+            "requiredMin": 1000
+          },
+          "fineLineArt": {
+            "requiredMin": 1200
+          }
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "recommended": {
+            "halftone": [
+              "TIFF",
+              "JPEG"
+            ],
+            "bitmap": [
+              "TIFF"
+            ],
+            "vector": [
+              "EPS",
+              "PDF"
+            ],
+            "annotated": [
+              "PPT",
+              "PPTX"
+            ]
+          }
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "出版终稿，初投稿专属要求未确认",
+      "appliesTo": "生命科学综合期刊。Cell 专属制图规范未能核实，以下 publisher 字段仅为 Elsevier 出版集团通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": null,
+        "publisher": {
+          "updated": "2026-12",
+          "explanatory": "有条件允许，须核验并在图注及AI声明披露",
+          "dataVisualization": "仅允许从真实数据通过可复现方法生成，须在方法中披露",
+          "primaryResearchImages": "禁止生成或篡改原始研究图像，研究方法本身使用AI的情形须在方法中说明",
+          "graphicalAbstract": "禁止通用生成式AI作图，可使用专用科研插图工具并注明",
+          "cover": "须事先获得编辑及出版社许可"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "pollination",
+  "discipline": {
+    "id": "life",
+    "en": "Life Sciences",
+    "zh": "生命科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "植物与传粉者的互作网络",
+  "question": "哪些传粉者在植物之间共享",
+  "composition": "a 互作网络。b 访花次数。c 访花总数。d 伙伴数。连线宽度表示访花次数。矩阵的行为植物，列为传粉者类群。访问总数及伙伴数从同一张访花表求得。 教学示意与模拟数据。",
+  "slots": "访花记录、物种编号和观察时长",
+  "avoid": "访花频率不等于传粉成功率",
+  "code": "../atlas/life.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "植物与传粉者的互作网络，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 访花记录、物种编号和观察时长 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Interaction network. b, Visits. c, Total visits. d, Partner richness. Ribbon width represents visits. Rows are plants and columns are pollinator groups. Totals and partner counts are computed from the same visit table. Synthetic data and schematic illustrations.",
+    "zh": "a 互作网络。b 访花次数。c 访花总数。d 伙伴数。连线宽度表示访花次数。矩阵的行为植物，列为传粉者类群。访问总数及伙伴数从同一张访花表求得。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.93
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.504,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.738,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.504,
+      "y": 0.541
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Plant–pollinator interactions"
+}

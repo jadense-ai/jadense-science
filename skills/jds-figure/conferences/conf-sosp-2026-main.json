@@ -1,0 +1,211 @@
+{
+  "id": "conf-sosp-2026-main",
+  "name": "SOSP 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "SOSP 2026 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 85,
+    "double": 178
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "ACM 通则要求对研究中使用 AI 生成图表等用途在方法中详述。作者核实准确性和权利，另查本届规定。"
+  },
+  "notes": [
+    "初审可用 A4 或 US Letter。图形须无需放大即可读，打印为灰度时仍能区分。"
+  ],
+  "sources": [
+    {
+      "url": "https://sigops.org/s/conferences/sosp/2026/cfp.html",
+      "scope": "Author instructions · 主会论文 / formatting"
+    },
+    {
+      "url": "https://www.sigops.org/s/conferences/sosp/2026/authors.html",
+      "scope": "Camera-ready instructions · Images and Figures"
+    },
+    {
+      "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+      "scope": "ACM Policy on Authorship"
+    },
+    {
+      "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+      "scope": "ACM FAQ · Generative AI"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "正文宽 178 mm，栏距 8 mm，单栏宽 (178 − 8) / 2 mm",
+      "details": {
+        "single": 85,
+        "double": 178
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 85
+        },
+        "double": {
+          "max": 178
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "初审可用 A4 或 US Letter。图形须无需放大即可读，打印为灰度时仍能区分。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "final",
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": "图表线条应为黑色",
+      "details": {
+        "min": 0.5
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "图表优先矢量，照片等位图另行处理",
+      "details": {
+        "preferredVector": [
+          "PDF",
+          "SVG"
+        ],
+        "preferredRaster": [
+          "TIFF"
+        ]
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "出版稿采用 US Letter，图表线条至少 0.5 pt，全部字体嵌入。推荐矢量 PDF 或 SVG。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "SOSP 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "ACM 通则要求对研究中使用 AI 生成图表等用途在方法中详述。作者核实准确性和权利，另查本届规定。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "series": "sosp",
+  "year": 2026,
+  "track": "主会论文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "出版稿采用 US Letter，图表线条至少 0.5 pt，全部字体嵌入。推荐矢量 PDF 或 SVG。"
+      ],
+      "linePt": {
+        "min": 0.5,
+        "max": null
+      },
+      "formats": {
+        "preferredVector": [
+          "PDF",
+          "SVG"
+        ],
+        "preferredRaster": [
+          "TIFF"
+        ]
+      }
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 85
+    },
+    "double": {
+      "max": 178
+    }
+  }
+}

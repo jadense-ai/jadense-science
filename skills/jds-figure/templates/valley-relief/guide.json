@@ -1,0 +1,79 @@
+{
+  "id": "valley-relief",
+  "discipline": {
+    "id": "earth",
+    "en": "Earth Science",
+    "zh": "地球科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "河谷地貌与高程剖面",
+  "question": "河谷横剖面如何随下游位置改变",
+  "composition": "a 河谷三维模型。b 平面与剖线。c 高程 (m)。d 高程 (m)。e 高程以上面积占比 (%)。水平范围为 5.6 × 4.5 km。三维地形垂向夸张，剖线分别位于纵向长度的 30% 与 75%，三者使用同一高程函数。 教学示意与模拟数据。",
+  "slots": "高程网格、横断线和垂直夸张",
+  "avoid": "模型垂向夸张，不能量取真实坡角",
+  "code": "../atlas/earth.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "河谷地貌与高程剖面，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 高程网格、横断线和垂直夸张 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。三维场景源码见 relief.mjs。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Valley model. b, Plan and transects. c, Elevation (m). d, Elevation (m). e, Area above elevation (%). Horizontal distances span 5.6 × 4.5 km. The block exaggerates elevation. The two profiles sample the same surface at 30% and 75% of its length. Synthetic data and schematic illustrations.",
+    "zh": "a 河谷三维模型。b 平面与剖线。c 高程 (m)。d 高程 (m)。e 高程以上面积占比 (%)。水平范围为 5.6 × 4.5 km。三维地形垂向夸张，剖线分别位于纵向长度的 30% 与 75%，三者使用同一高程函数。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 115.19,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.004
+    },
+    {
+      "letter": "b",
+      "x": 0.608,
+      "y": 0.004
+    },
+    {
+      "letter": "c",
+      "x": 0.608,
+      "y": 0.437
+    },
+    {
+      "letter": "d",
+      "x": 0.608,
+      "y": 0.721
+    },
+    {
+      "letter": "e",
+      "x": 0.006,
+      "y": 0.738
+    }
+  ],
+  "media": [
+    "text",
+    "scene",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js",
+    "../atlas/relief.mjs"
+  ],
+  "title": "Relief of an incised valley"
+}

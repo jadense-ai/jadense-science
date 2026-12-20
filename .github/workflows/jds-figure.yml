@@ -1,0 +1,50 @@
+name: jds-figure standalone
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'skills/jds-figure/**'
+      - '.github/workflows/jds-figure.yml'
+permissions:
+  contents: read
+jobs:
+  release-check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: skills/jds-figure
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - if: runner.os == 'Linux'
+        run: node node_modules/playwright-core/cli.js install-deps chromium
+      - name: Package the main release without a browser
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/nodejs/node/$(node --version)/LICENSE" -o "$RUNNER_TEMP/node-LICENSE"
+          JDS_NODE_LICENSE="$RUNNER_TEMP/node-LICENSE" npm run release
+          test ! -e "dist-release/$(node -p 'process.platform + "-" + process.arch')/jds-figure/runtime/browser"
+      - name: Prepare the optional Chromium archive
+        run: |
+          export PLAYWRIGHT_BROWSERS_PATH="$RUNNER_TEMP/figure-browsers"
+          node node_modules/playwright-core/cli.js install chromium --only-shell
+          export JDS_HEADLESS_SHELL="$(find "$PLAYWRIGHT_BROWSERS_PATH" -type f \( -name 'chrome-headless-shell' -o -name 'chrome-headless-shell.exe' -o -name 'headless_shell' \) -print -quit)"
+          npm run release:chromium
+      - name: Verify both archives outside the checkout
+        run: |
+          for file in dist-release/*.zip; do
+            unzip -q "$file" -d "$RUNNER_TEMP/figure-test"
+          done
+          cd "$RUNNER_TEMP/figure-test/jds-figure"
+          runtime/node --input-type=module -e "import {isolated} from './engine/browser.js'; await isolated((_,entry)=>{if(entry.source!=='offline')throw Error(entry.path)},false,{system:[],override:''})"
+          runtime/node --test tests/*.test.mjs
+          if [ "$RUNNER_OS" != Windows ]; then
+            scripts/jds-figure templates --json
+          fi

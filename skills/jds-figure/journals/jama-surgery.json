@@ -1,0 +1,142 @@
+{
+  "id": "jama-surgery",
+  "name": "JAMA Surgery",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "JAMA Surgery · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "restricted",
+    "notes": "不得提交用 AI 创建或修改的临床图像及临床插图，正式研究设计或方法的一部分须按该刊例外完整披露。其他图件另核。"
+  },
+  "notes": [
+    "初投稿主图可独立上传或置于稿末。通常每图不超过 1 MB，补充图放在补充材料 PDF 中。",
+    "增强或调整过的医学图像须在图注中说明处理情况。"
+  ],
+  "sources": [
+    {
+      "url": "https://jamanetwork.com/journals/jamasurgery/pages/instructions-for-authors",
+      "scope": "Figures · Initial submissions / Figure File Requirements for Publication / Legends / Table of Figure Requirements / Clinical Images and Illustrations"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "JAMA Surgery · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "text": "初投稿主图可独立上传或置于稿末。通常每图不超过 1 MB，补充图放在补充材料 PDF 中。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "JAMA Surgery · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "修回及出版时每张主图单独上传，图题与图注另列。补充图按 eFigure 顺序编号。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "JAMA Surgery · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "增强或调整过的医学图像须在图注中说明处理情况。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "JAMA Surgery · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "restricted",
+        "notes": "不得提交用 AI 创建或修改的临床图像及临床插图，正式研究设计或方法的一部分须按该刊例外完整披露。其他图件另核。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "JAMA Surgery · 正文科研图",
+      "level": "required",
+      "condition": "出版用照片及其他临床影像，按最终尺寸至少 350 ppi",
+      "details": {
+        "photographMinDpi": 350,
+        "byType": {
+          "photo": 350
+        }
+      },
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "修回及出版时每张主图单独上传，图题与图注另列。补充图按 eFigure 顺序编号。",
+        "增强或调整过的医学图像须在图注中说明处理情况。"
+      ],
+      "resolution": {
+        "photographMinDpi": 350,
+        "byType": {
+          "photo": 350
+        }
+      }
+    }
+  }
+}

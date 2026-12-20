@@ -1,0 +1,184 @@
+{
+  "id": "ieee-tpami",
+  "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+  "columnWidthsMm": {
+    "single": 88.9,
+    "double": 182
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "greaterThan": {
+      "color": 300,
+      "grayscale": 300,
+      "lineArt": 600
+    }
+  },
+  "formats": {
+    "vector": [
+      "EPS",
+      "PS",
+      "PDF"
+    ],
+    "text": "嵌入字体或转轮廓"
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "在致谢中说明生成图形或图像所用的系统、涉及部分和使用程度。对结果负责并另查刊会限制。"
+  },
+  "notes": [
+    "按 IEEE 期刊通则，非矢量彩色 / 灰度图须高于 300 dpi，黑白线稿高于 600 dpi。单刊另有规定时优先遵循。",
+    "常规稿使用双栏。按拟出版尺寸嵌入图件。具体栏宽仅据 IEEE 期刊通则提供参考。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.computer.org/tpami-author-information",
+      "scope": "TPAMI · Information for Authors"
+    },
+    {
+      "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/resolution-and-size/",
+      "scope": "IEEE Author Center · Resolution and Size"
+    },
+    {
+      "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-graphics-for-your-article/file-formatting/",
+      "scope": "IEEE Author Center · File Formatting"
+    },
+    {
+      "url": "https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf",
+      "scope": "IEEE PSPB · AI-generated content"
+    },
+    {
+      "url": "https://www.computer.org/publications/author-resources/authors#figures-and-tables",
+      "scope": "IEEE Computer Society · Figures and Tables"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+      "level": "recommended",
+      "condition": "IEEE 期刊常用图宽，优先核对单刊模板",
+      "details": {
+        "single": 88.9,
+        "double": 182
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+      "level": "required",
+      "condition": "非矢量彩色和灰度图须高于 300 dpi，黑白线稿高于 600 dpi",
+      "details": {
+        "photographMinDpi": null,
+        "greaterThan": {
+          "color": 300,
+          "grayscale": 300,
+          "lineArt": 600
+        }
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+      "level": "conditional",
+      "condition": "矢量图",
+      "details": {
+        "vector": [
+          "EPS",
+          "PS",
+          "PDF"
+        ],
+        "text": "嵌入字体或转轮廓"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "按 IEEE 期刊通则，非矢量彩色 / 灰度图须高于 300 dpi，黑白线稿高于 600 dpi。单刊另有规定时优先遵循。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "在致谢中说明生成图形或图像所用的系统、涉及部分和使用程度。对结果负责并另查刊会限制。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "IEEE Transactions on Pattern Analysis and Machine Intelligence · 正文科研图",
+      "level": "required",
+      "condition": "Regular papers",
+      "details": {
+        "text": "常规稿使用双栏。按拟出版尺寸嵌入图件。具体栏宽仅据 IEEE 期刊通则提供参考。"
+      },
+      "sources": [
+        0,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "conf-eccv-2026-main",
+  "name": "ECCV 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "ECCV 2026 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 122,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": 6,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "按本届匿名 LNCS 模板排版。图应有编号、下置图注和正文引用。建议用矢量图，位图线稿至少 800 dpi，优选 1200 dpi。"
+  ],
+  "sources": [
+    {
+      "url": "https://eccv.ecva.net/Conferences/2026/SubmissionPolicies",
+      "scope": "Author instructions · 主会论文 / formatting"
+    },
+    {
+      "url": "https://github.com/paolo-favaro/paper-template/archive/refs/tags/Latest.zip",
+      "scope": "llncs.cls / eccv.sty / main.tex · Figures"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ECCV 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "本届 LNCS 单栏版心宽 12.2 cm",
+      "details": {
+        "single": 122,
+        "double": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ECCV 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 122
+        },
+        "double": {
+          "max": null
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ECCV 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "图内文字",
+      "details": {
+        "min": 6,
+        "max": null,
+        "default": null
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ECCV 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "非矢量线图",
+      "details": {
+        "lineArt": {
+          "recommendedMin": 800,
+          "preferred": 1200
+        }
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "ECCV 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "按本届匿名 LNCS 模板排版。图应有编号、下置图注和正文引用。建议用矢量图，位图线稿至少 800 dpi，优选 1200 dpi。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "ECCV 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "改用终稿样式。保留原版心，检查矢量图、标注和图注。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "series": "eccv",
+  "year": 2026,
+  "track": "主会论文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "改用终稿样式。保留原版心，检查矢量图、标注和图注。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 122
+    },
+    "double": {
+      "max": null
+    }
+  }
+}

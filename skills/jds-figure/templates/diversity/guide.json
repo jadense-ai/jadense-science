@@ -1,0 +1,72 @@
+{
+  "id": "diversity",
+  "discipline": {
+    "id": "life",
+    "en": "Life Sciences",
+    "zh": "生命科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "三类生境的群落多样性",
+  "question": "丰度均匀度与物种丰富度怎样共同变化",
+  "composition": "a 类群计数。b 相对丰度。c 物种丰富度。d 香农指数。矩阵为 16 个类群的计数。排序曲线使用相对丰度，丰富度为非零物种数，香农指数采用自然对数。 教学示意与模拟数据。",
+  "slots": "标准化样方、物种计数和抽样工作量",
+  "avoid": "跨生境比较应统一调查尺度及抽样努力",
+  "code": "../atlas/life.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "三类生境的群落多样性，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 标准化样方、物种计数和抽样工作量 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Taxon counts. b, Relative abundance. c, Species richness. d, Shannon entropy. The matrix shows counts of 16 taxa. Rank curves use relative abundance. Richness counts non-zero taxa and Shannon entropy uses natural logarithms. Synthetic data and schematic illustrations.",
+    "zh": "a 类群计数。b 相对丰度。c 物种丰富度。d 香农指数。矩阵为 16 个类群的计数。排序曲线使用相对丰度，丰富度为非零物种数，香农指数采用自然对数。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.582,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.543
+    },
+    {
+      "letter": "d",
+      "x": 0.506,
+      "y": 0.543
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Community diversity across habitats"
+}

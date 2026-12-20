@@ -1,0 +1,72 @@
+{
+  "id": "survey",
+  "discipline": {
+    "id": "social",
+    "en": "Social Sciences",
+    "zh": "社会科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "五级量表调查结果",
+  "question": "均分相近的题目是否具有相同的意见分布",
+  "composition": "a 回答分布。b 平均得分。c 同意比例 (%)。d 同意比例 (%)。每题 100 份回答，分歧条形图的中立项以零为中心。等级赋分 1 至 5，圆点为两个正向等级的合计比例。 教学示意与模拟数据。",
+  "slots": "题项、等级频数、分母及缺答情况",
+  "avoid": "均分依赖等级编码，缺答不能并入中立选项",
+  "code": "../atlas/social.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "五级量表调查结果，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 题项、等级频数、分母及缺答情况 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Response distribution. b, Mean score. c, Agreement (%). d, Agreement (%). Each question has 100 responses. Neutral responses straddle zero in the diverging bars. Scores run from 1 to 5. Dots compare the two most positive categories combined. Synthetic data and schematic illustrations.",
+    "zh": "a 回答分布。b 平均得分。c 同意比例 (%)。d 同意比例 (%)。每题 100 份回答，分歧条形图的中立项以零为中心。等级赋分 1 至 5，圆点为两个正向等级的合计比例。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.93
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.595,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.595,
+      "y": 0.352
+    },
+    {
+      "letter": "d",
+      "x": 0.595,
+      "y": 0.683
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Survey responses on a five-point scale"
+}

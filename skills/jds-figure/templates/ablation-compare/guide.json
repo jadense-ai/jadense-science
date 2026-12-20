@@ -1,0 +1,83 @@
+{
+  "id": "ablation-compare",
+  "discipline": {
+    "id": "environment",
+    "en": "Environmental Science",
+    "zh": "环境科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "不同深度的土壤含水率配对比较",
+  "question": "同一试样怎样响应处理",
+  "composition": "左侧土柱剖面，中段时间序列，右侧配对差",
+  "slots": "配对编号、观测时间、含水率",
+  "avoid": "独立组数据不能使用配对连线",
+  "code": "../plotfig-hydrology-figure.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "不同深度的土壤含水率配对比较，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 配对编号、观测时间、含水率 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Bare and mulched soil columns from 12 simulated pairs. b,c, Mean volumetric water content θ at day 10 and its paired difference Δθ in percentage points (pp). Sections span 36 × 30 cm. Dashed isolines mark 24% and 6 pp, respectively. d, Column means with ±1 group standard deviation. e, Paired depth effects. Diamonds and bars denote means and paired-t 95% confidence intervals. f, Lines connect final observations from the same pair.",
+    "zh": "a 来自同一模拟土样的裸土与覆盖土柱，共 12 对。b、c 第 10 天的平均体积含水率 θ 及配对差 Δθ。截面宽 36 cm、深 30 cm，虚线对应 θ = 24% 或 Δθ = 6 个百分点。d 整柱均值，色带为组内 ±1 个标准差。e 分层配对差，菱形与横线表示均值及配对 t 的 95% 置信区间。f 每条线连接同一对土柱的末次观测。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 81.04,
+    "textPt": [
+      6.02,
+      7
+    ],
+    "linePt": [
+      0.28,
+      1.85
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.006
+    },
+    {
+      "letter": "b",
+      "x": 0.233,
+      "y": 0.006
+    },
+    {
+      "letter": "c",
+      "x": 0.745,
+      "y": 0.006
+    },
+    {
+      "letter": "d",
+      "x": 0.005,
+      "y": 0.565
+    },
+    {
+      "letter": "e",
+      "x": 0.43,
+      "y": 0.565
+    },
+    {
+      "letter": "f",
+      "x": 0.741,
+      "y": 0.565
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "Depth-resolved water retention in paired soil columns"
+}

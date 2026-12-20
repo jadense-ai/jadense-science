@@ -1,0 +1,223 @@
+{
+  "id": "conf-icml-2026-main",
+  "name": "ICML 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "ICML 2026 · Main Track · 正文图",
+  "columnWidthsMm": {
+    "single": 82.55,
+    "double": 171.45
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.5,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "review",
+    "notes": "作者须对提交内容负责，建议说明研究中重要的 AI 用途。未确认单独的配图许可。"
+  },
+  "notes": [
+    "图内不放标题，坐标轴和曲线须有清楚标注。图注置于图下，9 pt 仅适用于图注。跨栏图置页顶或页底。"
+  ],
+  "sources": [
+    {
+      "url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+      "scope": "Author instructions · Main Track / formatting / AI policy"
+    },
+    {
+      "url": "https://media.icml.cc/Conferences/ICML2026/Styles/icml2026.zip",
+      "scope": "icml2026.sty / example_paper.tex"
+    },
+    {
+      "url": "https://media.icml.cc/Conferences/ICML2026/Styles/example_paper.pdf",
+      "scope": "§2.1 Dimensions / §2.6 Figures"
+    },
+    {
+      "url": "https://icml.cc/Conferences/2026/CallForPapers",
+      "scope": "Generative AI Considerations"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "recommended",
+      "condition": "双栏。版心宽 6.75 in，栏距 0.25 in，每栏 3.25 in",
+      "details": {
+        "single": 82.55,
+        "double": 171.45
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 82.55
+        },
+        "double": {
+          "max": 171.45
+        }
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "recommended",
+      "condition": "深色线条",
+      "details": {
+        "min": 0.5,
+        "max": null
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "recommended",
+      "condition": "单行居中，多行左对齐",
+      "details": {
+        "position": "below",
+        "fontPt": 9,
+        "clearanceInches": 0.1
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "图内不放标题，坐标轴和曲线须有清楚标注。图注置于图下，9 pt 仅适用于图注。跨栏图置页顶或页底。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "recommended",
+      "condition": "折线图、柱状图等实验结果图",
+      "details": {
+        "preferredVector": [
+          "EPS",
+          "PDF"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "使用 accepted 样式。折线图和柱状图等结果图优先矢量 EPS 或 PDF。9 pt 用于图注，图内字号单独检查。"
+      },
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ICML 2026 · Main Track · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "review",
+        "notes": "作者须对提交内容负责，建议说明研究中重要的 AI 用途。未确认单独的配图许可。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "series": "icml",
+  "year": 2026,
+  "track": "Main Track",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "使用 accepted 样式。折线图和柱状图等结果图优先矢量 EPS 或 PDF。9 pt 用于图注，图内字号单独检查。"
+      ],
+      "formats": {
+        "preferredVector": [
+          "EPS",
+          "PDF"
+        ]
+      }
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 82.55
+    },
+    "double": {
+      "max": 171.45
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "id": "pnas",
+  "name": "PNAS",
+  "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+  "scope": "综合科学期刊，正文二维科研图",
+  "columnWidthsMm": {
+    "single": 87,
+    "double": 178
+  },
+  "maxHeightMm": 225,
+  "typography": {
+    "fontFamilies": [
+      "Arial",
+      "Helvetica",
+      "Times",
+      "Symbol",
+      "Mathematical Pi",
+      "European Pi"
+    ],
+    "fontPt": {
+      "min": 6,
+      "max": 12,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.25,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "halftone": {
+      "recommendedMin": 300,
+      "condition": "无文字的彩色或灰度照片"
+    },
+    "combination": {
+      "preferredRange": [
+        600,
+        900
+      ],
+      "condition": "含文字或线条的彩色或灰度图"
+    },
+    "lineArt": {
+      "preferredRange": [
+        1000,
+        1200
+      ],
+      "condition": "单色位图、图表"
+    },
+    "vector": null
+  },
+  "formats": {
+    "accepted": [
+      "TIFF",
+      "EPS",
+      "PDF",
+      "PPT"
+    ],
+    "preferred": [
+      "TIFF",
+      "EPS",
+      "PDF"
+    ],
+    "vectorPreferred": [
+      "EPS"
+    ],
+    "threeDimensional": {
+      "accepted": [
+        "PRC",
+        "U3D"
+      ],
+      "requiredFallback": [
+        "TIFF",
+        "EPS",
+        "PDF"
+      ]
+    }
+  },
+  "panelLabels": {
+    "case": null,
+    "style": null,
+    "required": "预先合并复合图，图注至少明确引用并解释每个分面一次"
+  },
+  "aiImagePolicy": {
+    "mainFigure": null,
+    "cover": {
+      "prohibited": "整体构图或主要视觉内容完全或实质由生成式AI创作",
+      "conditional": "允许有限辅助处理局部元素，须披露工具及创作过程",
+      "scientificEvidence": "禁止生成、增删、重建或实质改变科研证据图像"
+    }
+  },
+  "notes": [
+    "数字制图指南提供精确栏宽，投稿网页另列近似小、中、大图尺寸90×60、110×110、180×220 mm。",
+    "彩色图要求原始RGB，建议使用矢量文字及LZW压缩。",
+    "分辨率按出版尺寸计算，PDF展示200 ppi和网页展示300 ppi不是投稿分辨率。",
+    "正文图AI专用政策页访问受限，封面政策不外推至正文。"
+  ],
+  "sources": [
+    {
+      "scope": "PNAS投稿及封面要求",
+      "url": "https://www.pnas.org/author-center/submitting-your-manuscript"
+    },
+    {
+      "scope": "PNAS数字制图指南",
+      "url": "https://www.pnas.org/pb-assets/authors/digitalart-1675347574760.pdf"
+    },
+    {
+      "scope": "PNAS编辑政策，未能读取",
+      "url": "https://www.pnas.org/author-center/editorial-and-journal-policies"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "recommended": [
+          87,
+          114,
+          178
+        ],
+        "columns": [
+          1,
+          1.5,
+          2
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "recommended",
+      "condition": "预留图注空间",
+      "details": {
+        "recommended": 225,
+        "condition": "预留图注空间"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "required",
+      "condition": "最终缩放后",
+      "details": {
+        "requiredRange": [
+          6,
+          12
+        ],
+        "condition": "最终缩放后",
+        "recommendedDesignMinRange": [
+          6,
+          8
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "recommended": [
+          "Arial",
+          "Helvetica",
+          "Times",
+          "Symbol",
+          "Mathematical Pi",
+          "European Pi"
+        ],
+        "required": "矢量文件嵌入全部字体",
+        "consistency": "建议全文各图统一字体"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "recommended",
+      "condition": "矢量线图及线图与半色调混合图",
+      "details": {
+        "recommendedMin": 0.25,
+        "condition": "矢量线图及线图与半色调混合图"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "halftone": {
+          "recommendedMin": 300,
+          "condition": "无文字的彩色或灰度照片"
+        },
+        "combination": {
+          "preferredRange": [
+            600,
+            900
+          ],
+          "condition": "含文字或线条的彩色或灰度图"
+        },
+        "lineArt": {
+          "preferredRange": [
+            1000,
+            1200
+          ],
+          "condition": "单色位图、图表"
+        },
+        "vector": null
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "accepted": [
+          "TIFF",
+          "EPS",
+          "PDF",
+          "PPT"
+        ],
+        "preferred": [
+          "TIFF",
+          "EPS",
+          "PDF"
+        ],
+        "vectorPreferred": [
+          "EPS"
+        ],
+        "threeDimensional": {
+          "accepted": [
+            "PRC",
+            "U3D"
+          ],
+          "requiredFallback": [
+            "TIFF",
+            "EPS",
+            "PDF"
+          ]
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "case": null,
+        "style": null,
+        "required": "预先合并复合图，图注至少明确引用并解释每个分面一次"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "初投稿格式宽松，修回建议遵循，出版终稿适用",
+      "appliesTo": "综合科学期刊，正文二维科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "mainFigure": null,
+        "cover": {
+          "prohibited": "整体构图或主要视觉内容完全或实质由生成式AI创作",
+          "conditional": "允许有限辅助处理局部元素，须披露工具及创作过程",
+          "scientificEvidence": "禁止生成、增删、重建或实质改变科研证据图像"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

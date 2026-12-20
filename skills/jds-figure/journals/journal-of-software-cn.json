@@ -1,0 +1,82 @@
+{
+  "id": "journal-of-software-cn",
+  "name": "软件学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "软件学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "插图精绘，图中文字清晰，配齐图序、图题和图注。"
+  ],
+  "sources": [
+    {
+      "url": "https://jos.org.cn/ch/first_menu.aspx?parent_id=20210909102616001",
+      "scope": "投稿须知 · 第 2 条"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "软件学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "插图精绘，图中文字清晰，配齐图序、图题和图注。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "软件学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "number": true,
+        "title": true,
+        "legend": true
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

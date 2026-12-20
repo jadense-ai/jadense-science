@@ -1,0 +1,72 @@
+{
+  "id": "riparian-buffer",
+  "discipline": {
+    "id": "environment",
+    "en": "Environmental Science",
+    "zh": "环境科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "河岸缓冲带与地表径流",
+  "question": "不同缓冲带宽度怎样改变径流分配",
+  "composition": "a 坡面剖面。b 水量 (mm)。c 径流 (mm)。d 样地径流 (mm)。剖面从耕地延伸至河道。堆积柱表示一次 40 mm 降水的水量分配。配对观测来自十个虚拟样地。 教学示意与模拟数据。",
+  "slots": "坡度、植被分带、入渗、径流量和降水量",
+  "avoid": "降雨、入渗和径流须在同一时间窗比较",
+  "code": "../atlas/environment.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "河岸缓冲带与地表径流，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 坡度、植被分带、入渗、径流量和降水量 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Hillslope section. b, Water (mm). c, Runoff (mm). d, Site runoff (mm). The transect runs from cropped land to a stream. Stacked bars close a water budget for a 40 mm event. The paired samples represent ten sites. Synthetic data and schematic illustrations.",
+    "zh": "a 坡面剖面。b 水量 (mm)。c 径流 (mm)。d 样地径流 (mm)。剖面从耕地延伸至河道。堆积柱表示一次 40 mm 降水的水量分配。配对观测来自十个虚拟样地。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.32,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.698,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.562
+    },
+    {
+      "letter": "d",
+      "x": 0.503,
+      "y": 0.562
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Runoff through riparian buffers"
+}

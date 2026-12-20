@@ -1,0 +1,92 @@
+{
+  "id": "graphical-abstract",
+  "discipline": {
+    "id": "materials",
+    "en": "Materials Science",
+    "zh": "材料科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "毛细传输的多尺度图形摘要",
+  "question": "如何串联装置、结构和响应",
+  "composition": "上排从装置到孔隙和弯月面，下排将等比例截面的三帧前沿与动态模型并列",
+  "slots": "模型、概念材质与 CSV",
+  "avoid": "假说不能标成已证实的因果关系",
+  "code": "../hybrid.mjs",
+  "design": "液相与动力学曲线用 #246598，固相用 #d6c5a5，ROI 框和界面用 #b33536。比较曲线同时区分虚实线。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "毛细传输的多尺度图形摘要，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 模型、概念材质与 CSV 提取新对象，保留标注和轴为 SVG。使用 section.mjs 或 GLB 生成空间层，局部位图单独归档。",
+  "provenance": "示例数据由 h = 2√t 计算后取至两位小数，非实测。压力计算假定表面张力 72 mN/m。剖面时间序列为固定 Voronoi 颗粒场叠加带微扰的模型前沿，显示高度 6 mm。若使用 porous.png，须说明其为生成式 AI 概念图，禁止用作显微证据。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Section through an imbibition cell. b, AI-generated pore schematic. c, Meniscus in an ideal cylindrical pore. d, Calculated front positions in a fixed granular section. e, Model heights at integer times (circles) and square-root law (line).",
+    "zh": "a 浸润池剖面。b 生成式 AI 绘制的孔隙示意。c 圆柱孔中的理想弯月面。d 固定颗粒截面上的模型前沿。e 整秒时刻的模型高度（圆点）及平方根规律（曲线）。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 95.42,
+    "textPt": [
+      6.25,
+      6.95
+    ],
+    "linePt": [
+      0.37,
+      0.9
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.007
+    },
+    {
+      "letter": "b",
+      "x": 0.355,
+      "y": 0.007
+    },
+    {
+      "letter": "c",
+      "x": 0.696,
+      "y": 0.007
+    },
+    {
+      "letter": "d",
+      "x": 0.005,
+      "y": 0.558
+    },
+    {
+      "letter": "e",
+      "x": 0.591,
+      "y": 0.558
+    }
+  ],
+  "media": [
+    "text",
+    "scene",
+    "connector",
+    "image",
+    "shape",
+    "svg"
+  ],
+  "resources": [
+    "../../assets/illustration.csv",
+    "../charts.mjs",
+    "../../assets/porous.png",
+    "../section.mjs"
+  ],
+  "singleColumn": {
+    "widthMm": 89,
+    "preview": "preview-single.png",
+    "editable": [
+      "en-single.svg",
+      "zh-single.svg"
+    ],
+    "composition": "左上器件，右上形貌与弯月面纵向对齐，时间序列和动力学曲线各占一整行。"
+  },
+  "title": "A multiscale view of capillary transport"
+}

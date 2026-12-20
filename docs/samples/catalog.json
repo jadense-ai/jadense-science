@@ -329,7 +329,7 @@
       "article": "s41467-026-70035-9",
       "url": "https://www.nature.com/articles/s41467-026-70035-9/figures/1"
     },
-    "layers": 278,
+    "layers": 279,
     "zh": {
       "title": "粉末衍射的精修与核验",
       "category": "流程图",
@@ -341,7 +341,7 @@
         },
         {
           "label": "b",
-          "text": "合成观测、拟合曲线、反射位置和同单位残差共用 2θ 坐标。全谱抽稀显示空心观测点，局部插图显示 (111) 峰附近的全部测点，横轴为相对峰心的角差。拟合使用全网格。示意图和模拟数据仅用于说明流程。"
+          "text": "合成观测、拟合曲线、反射位置与 c 中的同单位残差共用 2θ 坐标。全谱抽稀显示空心观测点，局部插图显示 (111) 峰附近的全部测点，横轴为相对峰心的角差。拟合使用全网格。示意图和模拟数据仅用于说明流程。"
         }
       ]
     },
@@ -356,7 +356,7 @@
         },
         {
           "label": "b",
-          "text": "Simulated observations, fitted profile, reflection positions and residuals share the 2θ axis. Open points are subsampled in the full pattern. The inset shows every point near (111) against angular offset from its centre. The fit uses the full grid. The detector image and data are synthetic."
+          "text": "Simulated observations, fitted profile, reflection positions and the residuals in c share the 2θ axis. Open points are subsampled in the full pattern. The inset shows every point near (111) against angular offset from its centre. The fit uses the full grid. The detector image and data are synthetic."
         }
       ]
     }
@@ -414,7 +414,7 @@
   },
   {
     "id": "thermal-storage-wheel",
-    "width": 1000,
+    "width": 1480,
     "height": 1000,
     "reference": {
       "journal": "Nature Reviews Clean Technology",
@@ -424,15 +424,19 @@
       "article": "s44359-025-00131-4",
       "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs44359-025-00131-4/MediaObjects/44359_2025_131_MOESM1_ESM.pdf#page=22"
     },
-    "layers": 345,
+    "layers": 400,
     "zh": {
       "title": "储热机制与代表性介质",
       "category": "综述圆盘图",
       "svg": "samples/zh/thermal-storage-wheel.svg",
       "panels": [
         {
-          "label": "",
-          "text": "由中心向外依次为热储放、能量关系、储热介质及机制类别。关系式两侧用不同温度、固液粒子排列、结合与分离状态表示三个机制的能量变化。显热组包括分层水箱、岩石填充床和陶瓷蓄热砖。潜热组包括冰水、包封石蜡和金属共晶。热化学组包括沸石吸附、盐水合和碳酸盐反应。等角扇区表示分类，同组的容量关系为理想化表达；ΔH 取反应或吸附焓的绝对值。图示均为原创。"
+          "label": "a",
+          "text": "由中心向外依次为热储放、能量关系、储热介质及机制类别。关系式两侧用不同温度、固液粒子排列、结合与分离状态表示三个机制的能量变化。显热组包括分层水箱、岩石填充床和陶瓷蓄热砖。潜热组包括冰水、包封石蜡和金属共晶。热化学组包括沸石吸附、盐水合和碳酸盐反应。等角扇区表示分类，同组的容量关系为理想化表达；ΔH 取反应或吸附焓的绝对值。"
+        },
+        {
+          "label": "b–d",
+          "text": "显热升温、相变平台与反应进度，横纵轴各自归一化。曲线为理想化示意。"
         }
       ]
     },
@@ -442,8 +446,12 @@
       "svg": "samples/en/thermal-storage-wheel.svg",
       "panels": [
         {
-          "label": "",
-          "text": "Read outwards from thermal charge and discharge to energy relations, storage media and mechanism families. The paired symbols beside each equation represent temperature, solid–liquid ordering or binding and separation, respectively. Sensible stores use stratified water, packed rock or ceramic bricks. Latent stores use ice–water, encapsulated paraffin or a metallic eutectic. Thermochemical stores use zeolite adsorption, salt hydration or a carbonate reaction. Equal angles denote categories. Relations give ideal capacities, with |ΔH| the magnitude of the reaction or adsorption enthalpy. All schematics are original."
+          "label": "a",
+          "text": "Read outwards from thermal charge and discharge to energy relations, storage media and mechanism families. The paired symbols beside each equation represent temperature, solid–liquid ordering or binding and separation, respectively. Sensible stores use stratified water, packed rock or ceramic bricks. Latent stores use ice–water, encapsulated paraffin or a metallic eutectic. Thermochemical stores use zeolite adsorption, salt hydration or a carbonate reaction. Equal angles denote categories. Relations give ideal capacities, with |ΔH| the magnitude of the reaction or adsorption enthalpy."
+        },
+        {
+          "label": "b–d",
+          "text": "Idealized heating, phase change and reaction progress. Both axes are normalized independently."
         }
       ]
     }

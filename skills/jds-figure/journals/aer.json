@@ -1,0 +1,87 @@
+{
+  "id": "aer",
+  "name": "American Economic Review",
+  "stage": "final",
+  "scope": "American Economic Review · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {
+    "requiredOneOf": [
+      "PDF",
+      "EPS",
+      "AI",
+      "WMF",
+      "PPT"
+    ],
+    "vectorOnly": true
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "使用矢量图，核对 PDF 中是否实际保留矢量对象。分图文件名用字母区分，变量斜体，向量和矩阵用粗体。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.aeaweb.org/journals/aer/style-guide",
+      "scope": "Style Guide · Figures"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "American Economic Review · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredOneOf": [
+          "PDF",
+          "EPS",
+          "AI",
+          "WMF",
+          "PPT"
+        ],
+        "vectorOnly": true
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "American Economic Review · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "使用矢量图，核对 PDF 中是否实际保留矢量对象。分图文件名用字母区分，变量斜体，向量和矩阵用粗体。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

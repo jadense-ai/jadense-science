@@ -45,9 +45,9 @@ export function apply(ctx) {
   const models = new NativeModels(ctx, account)
   services.installHarness()
 
-  const sync = async () => {
+  const sync = async (force = false) => {
     try {
-      await models.sync()
+      await models.sync({ force })
       account.modelError = null
     } catch (error) {
       account.modelError = error.message
@@ -68,7 +68,7 @@ export function apply(ctx) {
     async (method, input) => {
       const view = await account.run(method, input)
       if (method === 'checkInStatus' || method === 'checkIn' || view.browser?.status === 'superseded') return view
-      await sync()
+      await sync(method === 'status' && input?.refreshModels === true)
       return { ...view, modelError: account.modelError }
     },
     'account-error',
@@ -137,37 +137,23 @@ export function apply(ctx) {
     },
   })
 
-  // 向科研绘图无限画布返回本地不可变图像资产字节（支持强缓存与 CSP 沙箱隔离）。
+  // 为旧版插图预览与下载提供本地只读图像素材。
   ctx.connection.fetch.register({
     path: '/api/jadensePlotfig/asset',
-    methods: ['GET', 'POST'],
-    requestBody: 'buffered',
+    methods: ['GET'],
     async fetch(request) {
       try {
-        let canvasId = ''
-        let figureId = ''
-        let assetId = ''
-        let renderFonts = false
-        if (request.method === 'GET') {
-          const u = new URL(request.url, 'http://127.0.0.1')
-          canvasId = u.searchParams.get('canvasId') || ''
-          figureId = u.searchParams.get('figureId') || ''
-          assetId = u.searchParams.get('assetId') || ''
-          renderFonts = u.searchParams.get('renderFonts') === '1'
-        } else {
-          const body = await request.json()
-          canvasId = body?.canvasId || ''
-          figureId = body?.figureId || ''
-          assetId = body?.assetId || ''
-        }
-        const { bytes, mime, filename } = await services.plotfig.store.readAssetBytes(canvasId, assetId, figureId)
+        const { searchParams } = new URL(request.url, 'http://127.0.0.1')
+        const canvasId = searchParams.get('canvasId')
+        const assetId = searchParams.get('assetId')
+        const { bytes, mime, filename } = await services.plotfig.store.readAssetBytes(canvasId, assetId)
         let content = bytes
         let csp = "default-src 'none'; sandbox"
-        if (renderFonts && mime === 'image/svg+xml') {
+        if (mime === 'image/svg+xml') {
           csp = "default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:; sandbox"
           const svg = bytes.toString('utf8')
           if (svg.toLowerCase().includes(bundledFontFamily.toLowerCase()) && /<text[\s>]/.test(svg)) {
-            // img 与导出的内嵌子图都看不到编辑台的 @font-face，资产池内保存的原件仍可重绘。
+            // img 与导出的内嵌子图都看不到宿主页面的 @font-face，只在预览副本里嵌入字体。
             content = await embedPlotfigFonts(svg, new Set([400, 700]), async file => {
               const font = await readFile(new URL('../dist/' + file, import.meta.url))
               return 'data:font/otf;base64,' + font.toString('base64')
@@ -194,6 +180,6 @@ export function apply(ctx) {
 
   void account
     .run('status')
-    .then(sync)
+    .then(() => sync())
     .catch(() => {})
 }

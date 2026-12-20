@@ -1,0 +1,80 @@
+{
+  "id": "jair",
+  "name": "Journal of Artificial Intelligence Research",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Journal of Artificial Intelligence Research · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "允许彩色图，但图件在单色屏幕或黑白打印下仍须能读懂。不能仅用色相区分数据系列。"
+  ],
+  "sources": [
+    {
+      "url": "https://jair.org/index.php/jair/about/submissions",
+      "scope": "Formatting for submission · Color"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Journal of Artificial Intelligence Research · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "允许彩色图，但图件在单色屏幕或黑白打印下仍须能读懂。不能仅用色相区分数据系列。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "accessibility",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Journal of Artificial Intelligence Research · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "monochrome": true
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

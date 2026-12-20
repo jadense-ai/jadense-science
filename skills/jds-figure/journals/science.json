@@ -1,0 +1,335 @@
+{
+  "id": "science",
+  "name": "Science",
+  "stage": "revision_and_publication",
+  "scope": "AAAS Science主刊，研究论文正文主图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": [
+      "Helvetica",
+      "Arial"
+    ],
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": 10
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "photo": {
+      "requiredMin": 300,
+      "recommendedRange": [
+        300,
+        500
+      ]
+    },
+    "grayscale": {
+      "requiredMin": 300
+    },
+    "color": {
+      "requiredMin": 300
+    },
+    "lineArt": {
+      "conditionalMin": 300,
+      "condition": "无法提供矢量文件时，建议更高"
+    },
+    "combination": {
+      "embeddedRasterMin": 300,
+      "unit": "ppi"
+    }
+  },
+  "formats": {
+    "revisionRequired": {
+      "vector": [
+        "PDF",
+        "EPS",
+        "AI"
+      ],
+      "rasterLineArt": [
+        "TIFF"
+      ],
+      "rasterPhoto": [
+        "TIFF"
+      ],
+      "combination": [
+        "PDF",
+        "EPS"
+      ]
+    },
+    "revisionRejected": [
+      "Word内嵌图",
+      "PowerPoint"
+    ],
+    "recommendedColorMode": "RGB"
+  },
+  "panelLabels": {
+    "case": "upper",
+    "example": [
+      "A",
+      "B",
+      "C"
+    ],
+    "fontPt": 10,
+    "bold": true,
+    "italic": null,
+    "position": "upper-left",
+    "level": "recommended"
+  },
+  "aiImagePolicy": {
+    "ref": "science_journals",
+    "scope": "AAAS Science系列期刊，适用于Science及Science Advances",
+    "generative": "editor_permission_required",
+    "illustrativeImage": "禁止AI生成、润饰、纠正、编辑或排版纯示意用途的图片及图解，例外须与编辑确认并获得明确许可",
+    "researchDataVisualization": "允许有条件地编辑或排版研究数据和结果可视化",
+    "disclosure": "数据可视化编辑须在致谢中声明模型名称和版本，研究过程中的AI数据生成或分析须在方法中披露，并按编辑政策在投稿信说明相关使用情况",
+    "exceptions": "直接研究AI或机器学习的稿件可逐案申请，投稿时披露",
+    "sources": {
+      "editorialPolicy": "https://www.science.org/content/page/science-journals-editorial-policies",
+      "usageGuide2026": "https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf"
+    }
+  },
+  "notes": [
+    "初投稿图片嵌入DOCX或PDF，建议300 dpi。修回时正文图必须独立上传，禁止人工上采样。",
+    "初投稿和修回网页均给出57/121/184 mm三栏体系，二者链接的2025制图PDF给出90/183 mm两栏体系，未确认统一优先级。",
+    "2025制图PDF另列PSD、PNG等位图格式。修回网页明确限定文件格式，以上revisionRequired按该网页记录。",
+    "绘图符号缩小后建议至少6 pt，区别于普通文字字号。"
+  ],
+  "sources": [
+    {
+      "scope": "authors",
+      "url": "https://www.science.org/content/page/science-information-authors"
+    },
+    {
+      "scope": "initial",
+      "url": "https://www.science.org/content/page/instructions-preparing-initial-manuscript"
+    },
+    {
+      "scope": "revision",
+      "url": "https://www.science.org/content/page/instructions-preparing-revised-manuscript"
+    },
+    {
+      "scope": "figureGuide2025",
+      "url": "https://www.science.org/cms/asset/62583409-a188-466e-8cc0-6fb5f083bbff/author_prep_guide_2025.pdf"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "conflict",
+      "condition": null,
+      "details": {
+        "recommendedByAuthorPage": {
+          "single": 57,
+          "double": 121,
+          "triple": 184
+        },
+        "recommendedByFigureGuide2025": {
+          "single": 90,
+          "double": 183
+        },
+        "conflict": true,
+        "required": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "authorPage": {
+          "min": 5,
+          "recommended": 7
+        },
+        "figureGuide2025": {
+          "recommendedRange": [
+            6,
+            9
+          ]
+        },
+        "excludes": "panelLabels"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "category": "sans-serif",
+        "recommended": [
+          "Helvetica",
+          "Arial"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "conflict",
+      "condition": null,
+      "details": {
+        "authorPageMin": 0.5,
+        "figureGuide2025Min": 0.28,
+        "conflict": true,
+        "required": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photo": {
+          "requiredMin": 300,
+          "recommendedRange": [
+            300,
+            500
+          ]
+        },
+        "grayscale": {
+          "requiredMin": 300
+        },
+        "color": {
+          "requiredMin": 300
+        },
+        "lineArt": {
+          "conditionalMin": 300,
+          "condition": "无法提供矢量文件时，建议更高"
+        },
+        "combination": {
+          "embeddedRasterMin": 300,
+          "unit": "ppi"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "revisionRequired": {
+          "vector": [
+            "PDF",
+            "EPS",
+            "AI"
+          ],
+          "rasterLineArt": [
+            "TIFF"
+          ],
+          "rasterPhoto": [
+            "TIFF"
+          ],
+          "combination": [
+            "PDF",
+            "EPS"
+          ]
+        },
+        "revisionRejected": [
+          "Word内嵌图",
+          "PowerPoint"
+        ],
+        "recommendedColorMode": "RGB"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "case": "upper",
+        "example": [
+          "A",
+          "B",
+          "C"
+        ],
+        "fontPt": 10,
+        "bold": true,
+        "italic": null,
+        "position": "upper-left",
+        "level": "recommended"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science主刊，研究论文正文主图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "ref": "science_journals",
+        "scope": "Science系列期刊通则"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

@@ -17,15 +17,6 @@ const paths = {
   folder: 'M3 6h6l2 2h10v12H3z',
   search: 'M10.5 4a6.5 6.5 0 1 0 .01 0m4.5 11 5 5',
   user: 'M12 3a4 4 0 1 0 .01 0M4 20c.2-7 15.8-7 16 0',
-  pointer: 'm5 3 14 9-7 1-3 7z',
-  hand: 'M6 12V7a1 1 0 0 1 2 0v4-7a1 1 0 0 1 2 0v7-8a1 1 0 0 1 2 0v8-6a1 1 0 0 1 2 0v7l2-3q2-2 3 0l-3 8q-1 4-6 4-4 0-6-5l-2-4q0-3 4 0Z',
-  text: 'M4 5h16m-8 0v14m-4 0h8',
-  square: 'M4 4h16v16H4z',
-  connect: 'm6 18 12-12m-4 0h4v4',
-  cut: 'M3 7h4V3m10 0v4h4m0 10h-4v4M7 21v-4H3m5-6 3 3 5-5',
-  erase: 'm4 14 10-10 6 6-10 10H8zm4 6h12',
-  undo: 'M4 11h10a6 6 0 0 1 0 12M4 11l4-4m-4 4 4 4',
-  redo: 'M20 11H10a6 6 0 0 0 0 12m10-12-4-4m4 4-4 4',
   question: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM9.6 9.3a2.5 2.5 0 0 1 4.8.85c0 1.55-2.4 2.05-2.4 3.45m0 3.25h.01',
   check: 'm5.5 12.6 4.3 4.3L18.5 7.6',
 }
@@ -59,7 +50,7 @@ function modeAutoRingSvg() {
 }
 function modeControl(t) {
   const options = [
-    ['auto', t('自动感知', 'Auto-detect'), t('项目具有文献库与绘图库时自动启用科研 Harness，普通项目保持休眠', 'Enable research Harness in projects with libraries; stay idle elsewhere'), t('已启用', 'Active')],
+    ['auto', t('自动感知', 'Auto-detect'), t('项目包含已入库文献时自动启用科研 Harness，普通项目保持休眠', 'Enable research Harness in projects with saved papers'), t('已启用', 'Active')],
     ['on', t('开启', 'On'), t('在当前会话启用科研 Harness', 'Enable research Harness in this session')],
     ['off', t('关闭', 'Off'), t('在当前会话关闭科研 Harness', 'Turn off research Harness in this session')],
   ]
@@ -181,12 +172,11 @@ function paperPane(t) {
     </article></div></div>`
 }
 function plotPane(t, root, lang, figure) {
-  const tools = ['pointer','hand','text','square','connect','cut','erase','undo','redo'].map(icon).join('')
   return `<div class="h-pane" data-hero-pane="plot" id="hero-plot" hidden>${paneHead(t,'plot',t('科研绘图','Figure editor'))}
-    <div class="h-pane-tools">${[t('添加','Add'),t('AI 生图','AI image'),t('导入','Import')].map(text=>`<span>${text}</span>`).join('')}<i></i>${t('已保存','Saved')}　@　<b>${t('导出此图','Export')}</b></div>
-    <div class="h-figure-tab">1　 ${figure[lang].title} <span>${figure.layers} ${t('层','layers')}</span></div>
-    <div class="h-canvas"><div class="h-edit-tools">${tools}</div><div class="h-artboard"><img src="${root}${figure[lang].svg}" width="${figure.width}" height="${figure.height}" alt="${t('多孔陶板合成数据双栏图例','Double-column figure with simulated porous ceramic data')}"><i></i><i></i><i></i><i></i><span class="h-layer-focus"></span></div>
-      <span class="h-zoom">−　44%　＋　|　${t('适配','Fit')}</span><button type="button" class="h-layer" aria-pressed="false" data-hero-layer>${icon('layers')}${t('图层 b','Layer b')}</button>
+    <div class="h-pane-tools"><b>JDS Figure</b><i></i><span>${t('检查','Check')}</span><span>${t('导出','Export')}</span></div>
+    <div class="h-figure-title">1 / 1　${figure[lang].title} <span>${figure.layers} ${t('层','layers')}</span></div>
+    <div class="h-figure-page"><div class="h-artboard"><img src="${root}${figure[lang].svg}" width="${figure.width}" height="${figure.height}" alt="${t('多孔陶板合成数据双栏图例','Double-column figure with simulated porous ceramic data')}"><span class="h-layer-focus"></span></div>
+      <span class="h-zoom">−　44%　＋　|　${t('适应页面','Fit page')}</span><button type="button" class="h-layer" aria-pressed="false" data-hero-layer>${icon('layers')}${t('图层 b','Layer b')}</button>
     </div></div>`
 }
 function workshopPane(t) {

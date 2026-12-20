@@ -1,0 +1,72 @@
+{
+  "id": "microgrid",
+  "discipline": {
+    "id": "energy",
+    "en": "Energy & Engineering",
+    "zh": "能源工程"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "海岛微电网的一天",
+  "question": "风光出力如何与储能及负荷匹配",
+  "composition": "a 能源网络。b 功率 (kW)。c 电池功率 (kW)。d 电量 (kWh)。储能吸收多余发电量，忽略损耗，充电为正。初始电量为 150 kWh，逐时累积净功率。 教学示意与模拟数据。",
+  "slots": "逐时负荷、光伏、风电和电池功率",
+  "avoid": "必须区分充电与放电符号，跨时段核对储能平衡",
+  "code": "../atlas/energy.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "海岛微电网的一天，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 逐时负荷、光伏、风电和电池功率 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Energy network. b, Power (kW). c, Battery power (kW). d, Stored energy (kWh). Storage absorbs surplus generation without loss in this example. Charging is positive. Stored energy is the cumulative hourly balance with a 150 kWh initial state. Synthetic data and schematic illustrations.",
+    "zh": "a 能源网络。b 功率 (kW)。c 电池功率 (kW)。d 电量 (kWh)。储能吸收多余发电量，忽略损耗，充电为正。初始电量为 150 kWh，逐时累积净功率。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 89.54,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.363,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.363,
+      "y": 0.531
+    },
+    {
+      "letter": "d",
+      "x": 0.688,
+      "y": 0.531
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "A day on an island microgrid"
+}

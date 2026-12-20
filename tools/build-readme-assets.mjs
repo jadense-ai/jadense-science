@@ -692,7 +692,7 @@ async function renderWorkbenchShowcasePng(lang, font) {
     },
     {
       file: 'figure-editor.png',
-      title: zh ? '在对话旁直接调整科研配图' : 'Edit publication figures beside your chat',
+      title: zh ? '在工作台逐幅调整科研配图' : 'Edit a figure in jds-figure Studio',
       sub: zh
         ? '自由选中图层修改文字、箭头与版面，本地直接导出矢量 SVG 与 PDF'
         : 'Select any layer to adjust labels, arrows, and layout; export vector SVG or PDF locally',

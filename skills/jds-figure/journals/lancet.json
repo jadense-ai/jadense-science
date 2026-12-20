@@ -1,0 +1,196 @@
+{
+  "id": "lancet",
+  "name": "The Lancet",
+  "stage": [
+    "submission",
+    "production"
+  ],
+  "scope": "主刊正文科研配图，补充材料另列",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "photograph": {
+      "min": 300,
+      "level": "required",
+      "condition": "最终印刷尺寸，包括组合图中的照片"
+    },
+    "lineArt": null,
+    "combination": null
+  },
+  "formats": {
+    "photograph": {
+      "preferred": [
+        "TIF",
+        "JPG"
+      ]
+    },
+    "illustration": {
+      "required": "可编辑矢量图，图形和文字均可独立编辑",
+      "preferred": [
+        "AI",
+        "EPS",
+        "vector PDF",
+        "vector PowerPoint",
+        "vector Word",
+        "SVG"
+      ]
+    },
+    "trialFlowchart": {
+      "required": [
+        "editable DOC",
+        "editable PPT"
+      ]
+    }
+  },
+  "panelLabels": {
+    "style": null,
+    "required": "多分图同时提交各独立分图和组合参考图。带标注图另交无标注可编辑版本"
+  },
+  "aiImagePolicy": {
+    "journal": "禁止生成复制或指涉现有版权图像、真实人物、他人可识别产品或品牌的图像。稿件制作使用AI须独立声明，研究用途须在Methods详述。",
+    "publisher": "Elsevier期刊通则允许经核验的解释性示意图，须在图注和AI声明中披露。数据图必须基于真实数据且方法可复现。禁止生成或篡改原始研究影像，正式AI研究方法须在Methods披露。通用生成式AI不得制作图形摘要。",
+    "condition": "World Report和Perspectives禁用AI辅助及生成式AI。Comments和Correspondence仅允许语法拼写辅助。"
+  },
+  "notes": [
+    "主刊2026年8月作者指南。大部分正文图由编辑部重新绘制，EPS文字建议保留为文本。",
+    "仅补充材料要求图像宽107 mm、至少300 dpi，图标题Times New Roman 10 pt粗体，图注10 pt单倍行距。",
+    "独立artwork-guidelines.pdf未能读取，未推定正文栏宽、字体或线宽。"
+  ],
+  "sources": [
+    {
+      "scope": "journal",
+      "url": "https://els-jbs-prod-cdn.jbs.elsevierhealth.com/pb/assets/raw/Lancet/authors/tl-info-for-authors.pdf"
+    },
+    {
+      "scope": "publisher_ai",
+      "url": "https://www.elsevier.com/en-gb/about/policies-and-standards/generative-ai-policies-for-journals"
+    },
+    {
+      "scope": "journal_artwork_unverified",
+      "url": "https://www.thelancet.com/pb/assets/raw/Lancet/authors/artwork-guidelines.pdf"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "主刊正文科研配图，补充材料另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photograph": {
+          "min": 300,
+          "level": "required",
+          "condition": "最终印刷尺寸，包括组合图中的照片"
+        },
+        "lineArt": null,
+        "combination": null
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "主刊正文科研配图，补充材料另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photograph": {
+          "preferred": [
+            "TIF",
+            "JPG"
+          ]
+        },
+        "illustration": {
+          "required": "可编辑矢量图，图形和文字均可独立编辑",
+          "preferred": [
+            "AI",
+            "EPS",
+            "vector PDF",
+            "vector PowerPoint",
+            "vector Word",
+            "SVG"
+          ]
+        },
+        "trialFlowchart": {
+          "required": [
+            "editable DOC",
+            "editable PPT"
+          ]
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "主刊正文科研配图，补充材料另列",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "style": null,
+        "required": "多分图同时提交各独立分图和组合参考图。带标注图另交无标注可编辑版本"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "主刊正文科研配图，补充材料另列",
+      "level": "see_details",
+      "condition": "World Report和Perspectives禁用AI辅助及生成式AI。Comments和Correspondence仅允许语法拼写辅助。",
+      "details": {
+        "journal": "禁止生成复制或指涉现有版权图像、真实人物、他人可识别产品或品牌的图像。稿件制作使用AI须独立声明，研究用途须在Methods详述。",
+        "publisher": "Elsevier期刊通则允许经核验的解释性示意图，须在图注和AI声明中披露。数据图必须基于真实数据且方法可复现。禁止生成或篡改原始研究影像，正式AI研究方法须在Methods披露。通用生成式AI不得制作图形摘要。",
+        "condition": "World Report和Perspectives禁用AI辅助及生成式AI。Comments和Correspondence仅允许语法拼写辅助。"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

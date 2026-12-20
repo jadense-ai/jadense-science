@@ -39,7 +39,7 @@ test('Matplotlib groups, internal use references and native SVG text remain indi
 })
 
 test('translated gradient and overflowing clipped series preserve original pixels and vector resources on export', async () => {
-  await initWasm(await readFile(new URL('../dist/resvg.wasm', import.meta.url)))
+  await initWasm(await readFile(new URL('../skills/jds-figure/dist/resvg.wasm', import.meta.url)))
   const xml = '<svg xmlns="http://www.w3.org/2000/svg" width="160" height="100" viewBox="5 10 80 50">' +
     '<defs><linearGradient id="tone"><stop stop-color="#260" offset="0"/><stop stop-color="#8fe" offset="1"/></linearGradient>' +
     '<clipPath id="boundary"><rect x="4" y="5" width="16" height="13"/></clipPath></defs>' +

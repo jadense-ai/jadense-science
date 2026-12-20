@@ -1,0 +1,82 @@
+{
+  "id": "acta-psychologica-sinica",
+  "name": "心理学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "心理学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null,
+    "cjkFamily": "SimSun"
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "图中文字用六号宋体，照片须有良好反差和清晰层次。字号按中文原规定核实。"
+  ],
+  "sources": [
+    {
+      "url": "https://journal.psych.ac.cn/xlxb/CN/column/column6.shtml",
+      "scope": "投稿指南 · 3.8 插图和照片"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "fontFamilies",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "心理学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "family": "宋体",
+        "chineseSize": "六号"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "心理学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "图中文字用六号宋体，照片须有良好反差和清晰层次。字号按中文原规定核实。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

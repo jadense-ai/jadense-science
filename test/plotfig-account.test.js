@@ -1,7 +1,7 @@
 // 使用真实账号请求封装与绘图服务，覆盖切换账号、目录不可用和付费请求的失败边界。
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { mkdtemp, rm } from 'node:fs/promises'
+import { mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Account } from '../src/account.js'
@@ -37,9 +37,9 @@ test('账号目录隔离、不可用选择与 BYOK 离线派发', async t => {
     localCalls.push({ url, init })
     return Response.json({ data: [{ b64_json: png.toString('base64') }] })
   } })
-  const session = { id: 'conversation' }
+  const session = { id: 'conversation', cwd: dir }
   const config = () => service.handle({ action: 'getConfig' })
-  const generate = (extra = {}) => service.handle({ action: 'generate', prompt: 'diagram', modelKey: 'jadense-account/online', ...extra }, session)
+  const generate = (extra = {}) => service.handle({ action: 'generateWorkspaceImage', prompt: 'diagram', modelKey: 'jadense-account/online', ...extra }, session, undefined, { agent: { session } })
   assert.deepEqual((await config()).availableModels, [])
   connect(['models:read'])
   const [a, b] = await Promise.all([config(), config()])
@@ -47,7 +47,8 @@ test('账号目录隔离、不可用选择与 BYOK 离线派发', async t => {
   assert.deepEqual(a.availableModels, b.availableModels)
   assert.doesNotMatch(JSON.stringify(a), /session-fixture|server-only/)
   assert.equal(calls.length, 1)
-  await assert.rejects(generate({ referenceImages: ['data:image/png;base64,' + png.toString('base64')] }), /文生图/)
+  await writeFile(join(dir, 'ref.png'), png)
+  await assert.rejects(generate({ referencePaths: ['ref.png'] }), /文生图/)
   assert.equal(calls.length, 1)
   await service.handle({ action: 'saveProvider', provider: { id: 'own', apiKey: 'byok-fixture',
     baseUrl: 'https://byok.invalid/v1', models: [{ id: 'online' }, { id: 'jadense-account/online' }] } })

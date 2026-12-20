@@ -1,0 +1,290 @@
+[
+  {
+    "id": "conf-neurips-2026-main",
+    "series": "neurips",
+    "name": "NeurIPS 2026",
+    "year": 2026,
+    "track": "Main Track",
+    "file": "conf-neurips-2026-main.json",
+    "aliases": [
+      "Conference on Neural Information Processing Systems",
+      "神经信息处理系统大会"
+    ]
+  },
+  {
+    "id": "conf-icml-2026-main",
+    "series": "icml",
+    "name": "ICML 2026",
+    "year": 2026,
+    "track": "Main Track",
+    "file": "conf-icml-2026-main.json",
+    "aliases": [
+      "International Conference on Machine Learning",
+      "国际机器学习会议"
+    ]
+  },
+  {
+    "id": "conf-iclr-2026-main",
+    "series": "iclr",
+    "name": "ICLR 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-iclr-2026-main.json",
+    "aliases": [
+      "International Conference on Learning Representations",
+      "国际学习表征会议"
+    ]
+  },
+  {
+    "id": "conf-aaai-2026-main",
+    "series": "aaai",
+    "name": "AAAI 2026",
+    "year": 2026,
+    "track": "Main Technical Track",
+    "file": "conf-aaai-2026-main.json",
+    "aliases": [
+      "AAAI Conference on Artificial Intelligence",
+      "美国人工智能协会人工智能会议"
+    ]
+  },
+  {
+    "id": "conf-cvpr-2026-main",
+    "series": "cvpr",
+    "name": "CVPR 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-cvpr-2026-main.json",
+    "aliases": [
+      "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "计算机视觉与模式识别会议"
+    ]
+  },
+  {
+    "id": "conf-iccv-2025-main",
+    "series": "iccv",
+    "name": "ICCV 2025",
+    "year": 2025,
+    "track": "主会论文",
+    "file": "conf-iccv-2025-main.json",
+    "aliases": [
+      "IEEE/CVF International Conference on Computer Vision",
+      "国际计算机视觉大会"
+    ]
+  },
+  {
+    "id": "conf-eccv-2026-main",
+    "series": "eccv",
+    "name": "ECCV 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-eccv-2026-main.json",
+    "aliases": [
+      "European Conference on Computer Vision",
+      "欧洲计算机视觉会议"
+    ]
+  },
+  {
+    "id": "conf-acm-mm-2026-main",
+    "series": "acm-mm",
+    "name": "ACM MM 2026",
+    "year": 2026,
+    "track": "Technical Papers",
+    "file": "conf-acm-mm-2026-main.json",
+    "aliases": [
+      "ACM International Conference on Multimedia",
+      "国际多媒体会议"
+    ]
+  },
+  {
+    "id": "conf-acl-2026-main",
+    "series": "acl",
+    "name": "ACL 2026",
+    "year": 2026,
+    "track": "主会长文、短文",
+    "file": "conf-acl-2026-main.json",
+    "aliases": [
+      "Annual Meeting of the Association for Computational Linguistics",
+      "计算语言学协会年会"
+    ]
+  },
+  {
+    "id": "conf-emnlp-2026-main",
+    "series": "emnlp",
+    "name": "EMNLP 2026",
+    "year": 2026,
+    "track": "主会长文、短文",
+    "file": "conf-emnlp-2026-main.json",
+    "aliases": [
+      "Conference on Empirical Methods in Natural Language Processing",
+      "自然语言处理实证方法会议"
+    ]
+  },
+  {
+    "id": "conf-kdd-2026-main",
+    "series": "kdd",
+    "name": "KDD 2026",
+    "year": 2026,
+    "track": "Research Track",
+    "file": "conf-kdd-2026-main.json",
+    "aliases": [
+      "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "知识发现与数据挖掘会议"
+    ]
+  },
+  {
+    "id": "conf-www-2026-main",
+    "series": "www",
+    "name": "The Web Conference (WWW) 2026",
+    "year": 2026,
+    "track": "Research Tracks",
+    "file": "conf-www-2026-main.json",
+    "aliases": [
+      "ACM Web Conference",
+      "万维网大会"
+    ]
+  },
+  {
+    "id": "conf-siggraph-2026-main",
+    "series": "siggraph",
+    "name": "SIGGRAPH 2026",
+    "year": 2026,
+    "track": "Technical Papers",
+    "file": "conf-siggraph-2026-main.json",
+    "aliases": [
+      "ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques",
+      "计算机图形学与交互技术会议"
+    ]
+  },
+  {
+    "id": "conf-chi-2026-main",
+    "series": "chi",
+    "name": "CHI 2026",
+    "year": 2026,
+    "track": "Papers",
+    "file": "conf-chi-2026-main.json",
+    "aliases": [
+      "ACM CHI Conference on Human Factors in Computing Systems",
+      "人机交互大会"
+    ]
+  },
+  {
+    "id": "conf-uist-2026-main",
+    "series": "uist",
+    "name": "UIST 2026",
+    "year": 2026,
+    "track": "Papers",
+    "file": "conf-uist-2026-main.json",
+    "aliases": [
+      "ACM Symposium on User Interface Software and Technology",
+      "用户界面软件与技术研讨会"
+    ]
+  },
+  {
+    "id": "conf-icse-2026-main",
+    "series": "icse",
+    "name": "ICSE 2026",
+    "year": 2026,
+    "track": "Research Track",
+    "file": "conf-icse-2026-main.json",
+    "aliases": [
+      "International Conference on Software Engineering",
+      "国际软件工程会议"
+    ]
+  },
+  {
+    "id": "conf-osdi-2026-main",
+    "series": "osdi",
+    "name": "OSDI 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-osdi-2026-main.json",
+    "aliases": [
+      "USENIX Symposium on Operating Systems Design and Implementation",
+      "操作系统设计与实现研讨会"
+    ]
+  },
+  {
+    "id": "conf-sosp-2026-main",
+    "series": "sosp",
+    "name": "SOSP 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-sosp-2026-main.json",
+    "aliases": [
+      "ACM Symposium on Operating Systems Principles",
+      "操作系统原理研讨会"
+    ]
+  },
+  {
+    "id": "conf-sigcomm-2026-main",
+    "series": "sigcomm",
+    "name": "SIGCOMM 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-sigcomm-2026-main.json",
+    "aliases": [
+      "ACM Special Interest Group on Data Communication",
+      "数据通信会议"
+    ]
+  },
+  {
+    "id": "conf-sigmod-2026-main",
+    "series": "sigmod",
+    "name": "SIGMOD 2026",
+    "year": 2026,
+    "track": "Research",
+    "file": "conf-sigmod-2026-main.json",
+    "aliases": [
+      "ACM SIGMOD International Conference on Management of Data",
+      "数据管理国际会议"
+    ]
+  },
+  {
+    "id": "conf-ieee-sp-2026-main",
+    "series": "ieee-sp",
+    "name": "IEEE S&P 2026",
+    "year": 2026,
+    "track": "研究论文",
+    "file": "conf-ieee-sp-2026-main.json",
+    "aliases": [
+      "IEEE Symposium on Security and Privacy",
+      "安全与隐私研讨会"
+    ]
+  },
+  {
+    "id": "conf-usenix-security-2026-main",
+    "series": "usenix-security",
+    "name": "USENIX Security 2026",
+    "year": 2026,
+    "track": "主会论文",
+    "file": "conf-usenix-security-2026-main.json",
+    "aliases": [
+      "USENIX Security Symposium",
+      "信息安全研讨会"
+    ]
+  },
+  {
+    "id": "conf-acm-ccs-2026-main",
+    "series": "acm-ccs",
+    "name": "ACM CCS 2026",
+    "year": 2026,
+    "track": "研究论文",
+    "file": "conf-acm-ccs-2026-main.json",
+    "aliases": [
+      "ACM Conference on Computer and Communications Security",
+      "计算机与通信安全会议"
+    ]
+  },
+  {
+    "id": "conf-ndss-2026-main",
+    "series": "ndss",
+    "name": "NDSS 2026",
+    "year": 2026,
+    "track": "Technical Papers",
+    "file": "conf-ndss-2026-main.json",
+    "aliases": [
+      "Network and Distributed System Security Symposium",
+      "网络与分布式系统安全研讨会"
+    ]
+  }
+]

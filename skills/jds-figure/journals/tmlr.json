@@ -1,0 +1,91 @@
+{
+  "id": "tmlr",
+  "name": "Transactions on Machine Learning Research",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Transactions on Machine Learning Research · 正文科研图",
+  "columnWidthsMm": {
+    "single": 165.1,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "图与图注不可分到两页，图必须清晰。请另检查灰度打印时正文与图注是否仍可理解。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.jmlr.org/tmlr/author-guide.html",
+      "scope": "Format · LaTeX stylefile"
+    },
+    {
+      "url": "https://github.com/JmlrOrg/tmlr-style-file/blob/main/tmlr.sty",
+      "scope": "TMLR style · textwidth 6.5 true in"
+    },
+    {
+      "url": "https://github.com/JmlrOrg/tmlr-style-file/blob/main/main.tex",
+      "scope": "TMLR example · Figures"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Transactions on Machine Learning Research · 正文科研图",
+      "level": "recommended",
+      "condition": "单栏可用版心宽 6.5 in × 25.4 mm/in",
+      "details": {
+        "single": 165.1,
+        "double": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Transactions on Machine Learning Research · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "图与图注不可分到两页，图必须清晰。请另检查灰度打印时正文与图注是否仍可理解。"
+      },
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ]
+}

@@ -440,23 +440,30 @@ test('客户端构建产物同时注册「科研工坊」与「帮助文档」�
   const mainLibProps = mainLibSlot.spec.inject()
   assert.equal('onBackToChat' in mainLibProps, false, '文献库独立主界面不应再注入冗余的返回对话回调')
 
-  // 验证左侧主视图「绘图库」（PlotfigLibrary）与会话右侧保活标签页「科研绘图」（PlotfigWorkspace）职责严格分离
   const mainPlotSlot = mainPanels[1]
   const sidebarPlotSlot = paneTabs.find((item) => item.spec.key === 'jadense-in-dsh:plotfig')
   const mainPlotProps = mainPlotSlot.spec.inject()
-  assert.equal(typeof mainPlotProps.onOpenPlotfigEditor, 'function', '绘图库主视图应注入进入右侧编辑台的跳转回调')
-  assert.equal(typeof mainPlotProps.onContinueFigure, 'function', '绘图库主视图应注入跨对话继续编辑插图资产的导航回调')
-  assert.equal(typeof mainPlotProps.getMountedSessionId, 'function', '绘图库主视图应注入当前挂载会话查询函数')
+  assert.equal(typeof mainPlotProps.onOpenStudio, 'function')
+  assert.equal(typeof mainPlotProps.getStudioSessionId, 'function')
+  assert.equal(mainPlotProps.onContinueFigure, undefined)
+  assert.equal(mainPlotProps.onOpenPlotfigEditor, undefined)
   const mainPlotTree = mainPlotSlot.component(mainPlotProps)
   const sidebarPlotTree = sidebarPlotSlot.component(sidebarPlotSlot.spec.inject('session-plot'))
   assert.notEqual(mainPlotTree.type, sidebarPlotTree.type, '主侧边栏「绘图库」不应再与右侧「科研绘图」编辑台同构重复')
-  assert.equal(sidebarPlotTree.props.variant, 'tab')
+  const renderPlotRoute = params => sidebarPlotSlot.component({
+    ...sidebarPlotSlot.spec.inject('session-plot'),
+    useTabInfo: () => ({ tab: { navigation: { params } } }),
+  })
+  const studio = renderPlotRoute({})
+  assert.equal(studio.type, sidebarPlotTree.type)
+  assert.equal(studio.props.onOpenLegacy, undefined)
+  assert.equal(studio.props.sessionId, 'session-plot')
+  assert.equal(renderPlotRoute({ boardId: 'setup' }).props.target.boardId, 'setup')
+  assert.equal(renderPlotRoute({ legacy: true }).type, sidebarPlotTree.type)
 
-  // 验证注入样式已修复科研绘图空态 flex 撑高裁切问题，且编辑台空画布默认收起空检查器
-  assert.match(styleNodes[0].textContent, /\.jds-pf-empty-overlay\s+\.jds-empty\s*\{\s*flex:\s*0\s+0\s+auto/, '空画布内 EmptyState 必须禁用 flex:1 撑满以防底部按钮溢出可视范围')
   const renderedPlotTab = sidebarPlotTree.type(sidebarPlotTree.props)
   const renderedPlotLibrary = mainPlotTree.type(mainPlotTree.props)
-  assert.equal(renderedPlotLibrary.props['aria-label'], '可编辑科研绘图库')
+  assert.equal(renderedPlotLibrary.props['aria-label'], '科研绘图库')
 
   const sidebarLibSlot = paneTabs.find((item) => item.spec.key === 'jadense-in-dsh:library')
   const sidebarLibProps = sidebarLibSlot.spec.inject('session-lib')
@@ -489,16 +496,10 @@ test('客户端构建产物同时注册「科研工坊」与「帮助文档」�
   assert.deepEqual(Array.from(domainTabsNode.props.items, (item) => item.value), ['global', 'projects'])
   assert.doesNotMatch(plotLibText, /返回对话/, '绘图库界面不应渲染冗余「返回对话」按钮')
   assert.match(plotLibText, /绘图库/)
-  assert.match(plotLibText, /\+ 新建画板/)
-  const newBoardButton = findNodes(renderedPlotLibrary, (n) => n.type === 'Button' && collectText(n).includes('+ 新建画板'))[0]
-  assert.ok(newBoardButton)
-  assert.equal(newBoardButton.props['aria-haspopup'], undefined)
-  assert.match(plotLibText, /继续编辑/)
-  assert.match(plotTabText, /从绘图库添加/)
-  assert.doesNotMatch(plotTabText, /切换科研画布/, '右侧对话编辑台不再提供切换到任意无关画布的下拉菜单')
-  assert.doesNotMatch(plotTabText, /图层与尺寸人工微调面板/, '空画布初始状态下不应常驻展开空白检查器遮占可视空间')
-  assert.match(plotTabText, /新建图页/)
-  assert.doesNotMatch(plotTabText, /模板 \/ 画布|插入三阶段机理模板|浏览论文图例/)
+  assert.match(plotLibText, /打开绘图工作台/)
+  assert.match(plotTabText, /绘图库/)
+  assert.doesNotMatch(plotLibText + plotTabText, /继续编辑|在项目画布中续改|从绘图库添加|新建图页/)
+  assert.doesNotMatch(styleNodes[0].textContent, /jds-pf-stage|jds-pf-tabbar|jds-pf-inspector/)
   for (const text of [mainText, tabText]) {
     assert.match(text, /导入 PDF/)
     assert.match(text, /DOI \/ BibTeX/)
@@ -599,7 +600,7 @@ test('客户端构建产物同时注册「科研工坊」与「帮助文档」�
     [
       {
         title: '自动感知',
-        desc: '项目具有文献库与绘图库时自动启用科研 Harness，普通项目保持休眠',
+        desc: '项目包含已入库文献时自动启用科研 Harness，普通项目保持休眠',
         checked: true,
       },
       {
@@ -691,52 +692,17 @@ test('客户端构建产物同时注册「科研工坊」与「帮助文档」�
   assert.deepEqual(researchProps.consumeNavigation(), { tab: '账号信息' })
   assert.equal(researchProps.consumeNavigation(), null, '导航意图消费一次后即清空')
 
-  // 验证科研绘图多图标签隔离与 AI 操作单图锁定 UI/UX：当 PlotfigToolView 处于执行态时广播锁，画布渲染插图标签栏、AI 锁定横幅并禁用当前图编辑控件
-  const plotToolSlot = registeredSlots.find(
-    (item) => item.spec.name === 'tool.call.toolview' && item.spec.key === 'jadense_plotfig_canvas',
-  )
-  assert.ok(plotToolSlot, '应注册 jadense_plotfig_canvas 对话卡片插槽')
-  const toolProps = plotToolSlot.spec.inject('session-plot')
-  toolProps.useDisclosure = () => ({ expanded: true, toggle() {} })
-  assert.equal(toolProps.sessionId, 'session-plot')
-  assert.equal(toolProps.toolName, 'jadense_plotfig_canvas')
-
-  // 渲染执行态与列表结果态的对话工具卡片
-  const runningCard = plotToolSlot.component({
-    ...toolProps,
+  const toolSlot = key => registeredSlots.find(item => item.spec.name === 'tool.call.toolview' && item.spec.key === key)
+  assert.equal(toolSlot('jadense_plotfig_canvas'), undefined)
+  const runningCard = toolSlot('jadense_plotfig_generate').component({
+    useDisclosure: () => ({ expanded: true, toggle() {} }),
     phase: 'start',
-    block: { callId: 'call-lock-2', argsRaw: JSON.stringify({ action: 'update_layers', figureId: 'ab-fig2', title: '机理对比图' }) },
+    block: { argsRaw: JSON.stringify({ title: '机理对比图' }) },
   })
   assert.equal(runningCard.type, 'DisclosureRow')
-  assert.equal(runningCard.props.title, '更新插图图层')
+  assert.equal(runningCard.props.title, '生成配图素材')
   assert.equal(runningCard.props.running, true)
   assert.match(collectText(runningCard.props.collapsedContent), /机理对比图/)
-
-  const listCard = plotToolSlot.component({
-    ...toolProps,
-    phase: 'result',
-    block: {
-      id: 'call-list-1',
-      content: [
-        {
-          type: 'text',
-          text: JSON.stringify({
-            canvasId: 'session-session-plot',
-            figureCount: 2,
-            figures: [
-              { figureId: 'ab-fig1', index: 1, title: '总体框架', width: 1200, height: 560, layerCount: 5 },
-              { figureId: 'ab-fig2', index: 2, title: '机理对比图', width: 1200, height: 680, layerCount: 3 },
-            ],
-          }),
-        },
-      ],
-    },
-  })
-  assert.equal(listCard.type, 'DisclosureRow')
-  assert.equal(listCard.props.title, '读取插图列表')
-  assert.match(collectText(listCard.props.collapsedContent), /2 幅插图/)
-  assert.match(collectText(listCard), /图\s+1/)
-  assert.match(collectText(listCard), /图\s+2/)
 
   // 完成回合从该回合的耐久工具记录恢复链接。忽略检视和失败调用，去重导入后的预览。
   const tail = registeredSlots.find(item => item.spec.name === 'conversation.chat.turnTail').component
@@ -803,92 +769,4 @@ test('客户端构建产物同时注册「科研工坊」与「帮助文档」�
     reactStub.useEffect = originalEffect
   }
 
-  // 渲染含 2 幅独立插图且图 2 正处于 AI 操作锁定中的编辑台：验证页签切换栏、单图隔离渲染、锁定提示横幅与禁用态
-  const PlotfigWorkspaceComp = sidebarPlotTree.type
-  const lockedWorkspaceTree = expandTree(
-    PlotfigWorkspaceComp({
-      variant: 'main',
-      sessionId: 'session-plot',
-      researchCall: async () => ({}),
-      initialTarget: { canvasId: 'session-session-plot', itemId: 'ab-fig2' },
-      initialCanvas: {
-        id: 'session-session-plot',
-        title: '对话科研画布',
-        revision: 4,
-        activeFigureId: 'ab-fig2',
-        assets: {},
-        items: [
-          {
-            id: 'ab-fig1',
-            kind: 'artboard',
-            itemRevision: 1,
-            title: '第一幅机理框图',
-            width: 1200,
-            height: 560,
-            layers: [{ id: 'txt-1', kind: 'text', name: '图1专属文字层', text: 'Only In Fig 1', x: 20, y: 20, width: 200, height: 32, visible: true }],
-          },
-          {
-            id: 'ab-fig2',
-            kind: 'artboard',
-            itemRevision: 2,
-            title: '第二幅消融对照',
-            width: 1200,
-            height: 680,
-            layers: [{ id: 'txt-2', kind: 'text', name: '图2专属文字层', text: 'Only In Fig 2', x: 40, y: 40, width: 220, height: 32, visible: true }],
-          },
-        ],
-      },
-      initialLocks: [
-        {
-          lockId: 'ai-lock-fig2',
-          canvasId: 'session-other-session',
-          sessionId: 'other-session',
-          sessionTitle: '催化剂机理对话',
-          figureId: 'ab-fig2',
-          matchedFigureIds: ['ab-fig2'],
-          isNewFigure: false,
-          actor: 'ai',
-          action: 'update_layers',
-          title: '第二幅消融对照',
-          label: '正在更新插图图层',
-        },
-        {
-          lockId: 'ai-lock-new3',
-          canvasId: 'session-session-plot',
-          figureId: null,
-          isNewFigure: true,
-          actor: 'ai',
-          action: 'generate',
-          title: '第三幅定量曲线',
-          label: '正在生成新插图',
-        },
-      ],
-    }),
-  )
-
-  const tabBarNodes = findNodes(lockedWorkspaceTree, n => n.props?.role === 'tablist' && n.props?.['aria-label'] === '当前画布插图标签栏')
-  assert.equal(tabBarNodes.length, 1, '存在多幅插图时应渲染插图标签切换栏')
-  const tabButtons = findNodes(tabBarNodes[0], n => n.props?.role === 'tab')
-  assert.equal(tabButtons.length, 3, '应渲染 2 个已有插图标签 + 1 个正在生成的待就绪插图标签')
-
-  // 验证单图隔离：画布中央仅挂载当前激活的 ab-fig2，绝不同屏堆叠 ab-fig1 的图层内容
-  const stageItems = findNodes(lockedWorkspaceTree, n => Boolean(n.props?.['data-plotfig-item']))
-  assert.equal(stageItems.length, 1, '无限画布每次只应渲染当前标签选中的单幅插图')
-  assert.equal(stageItems[0].props['data-plotfig-item'], 'ab-fig2')
-  const lockedStageText = collectText(lockedWorkspaceTree)
-  assert.match(lockedStageText, /Only In Fig 2/)
-  assert.doesNotMatch(lockedStageText, /Only In Fig 1/, '图 1 的内部图层文字不应泄漏到图 2 的画布或图层栏')
-
-  // 验证跨对话 AI 操作锁定提示横幅（标明持锁对话标题）、一键切换可编辑图按钮与编辑控件禁用态
-  assert.match(lockedStageText, /对话「催化剂机理对话」中的\s*AI\s*正在更新插图图层/)
-  assert.match(lockedStageText, /当前插图交互已暂时锁定以防并发覆盖/)
-  assert.match(lockedStageText, /切换到《\s*第一幅机理框图\s*》/)
-  assert.match(lockedStageText, /AI\s*锁定中/)
-
-  const disabledFieldsets = findNodes(lockedWorkspaceTree, n => n.type === 'fieldset' && n.props?.disabled === true)
-  assert.equal(disabledFieldsets.length, 1, 'AI 锁定当前插图时右侧图层检查器表单应整体处于 disabled 锁定态')
-  const mutatingTextBtn = findNodes(lockedWorkspaceTree, n => n.props?.['aria-label'] === '添加学术文本标注 (T)')[0]
-  const panBtn = findNodes(lockedWorkspaceTree, n => n.props?.['aria-label'] === '抓手平移画布 (H / 空格)')[0]
-  assert.equal(mutatingTextBtn?.props?.disabled, true, 'AI 锁定期间绘制工具按钮必须禁用')
-  assert.equal(panBtn?.props?.disabled, false, 'AI 锁定期间平移查看工具仍保持可用')
 })

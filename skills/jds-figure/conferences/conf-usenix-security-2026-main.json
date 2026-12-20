@@ -1,0 +1,139 @@
+{
+  "id": "conf-usenix-security-2026-main",
+  "name": "USENIX Security 2026",
+  "stage": "review",
+  "scope": "USENIX Security 2026 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 84.71,
+    "double": 177.8
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "review",
+    "notes": "研究用途需遵守科研诚信要求。具体图件的许可与披露请向会议核实。"
+  },
+  "notes": [
+    "使用当届 USENIX Security 模板，正文和嵌入图形须在灰度打印时可辨。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers",
+      "scope": "Author instructions · 主会论文 / formatting / AI policy"
+    },
+    {
+      "url": "https://www.usenix.org/sites/default/files/conference-files/usenixsecurity2026_latex_templates.zip",
+      "scope": "usenix.sty · textwidth / columnsep"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "review",
+      "appliesTo": "USENIX Security 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "US Letter 双栏。版心 7 in、栏距 0.33 in，单栏 (7 − 0.33) × 25.4 / 2 mm",
+      "details": {
+        "single": 84.71,
+        "double": 177.8
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": "review",
+      "appliesTo": "USENIX Security 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 84.71
+        },
+        "double": {
+          "max": 177.8
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "accessibility",
+      "stage": "review",
+      "appliesTo": "USENIX Security 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": "正文图表",
+      "details": {
+        "grayscale": true
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "USENIX Security 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "使用当届 USENIX Security 模板，正文和嵌入图形须在灰度打印时可辨。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review"
+      ],
+      "appliesTo": "USENIX Security 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "review",
+        "notes": "研究用途需遵守科研诚信要求。具体图件的许可与披露请向会议核实。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "series": "usenix-security",
+  "year": 2026,
+  "track": "主会论文",
+  "stages": [
+    "review"
+  ],
+  "widthRangeMm": {
+    "single": {
+      "max": 84.71
+    },
+    "double": {
+      "max": 177.8
+    }
+  }
+}

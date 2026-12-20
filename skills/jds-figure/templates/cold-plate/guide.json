@@ -1,0 +1,72 @@
+{
+  "id": "cold-plate",
+  "discipline": {
+    "id": "energy",
+    "en": "Energy & Engineering",
+    "zh": "能源工程"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "液冷板的流道与散热",
+  "question": "并联流道如何改变温度和压降",
+  "composition": "a 分层装配。b 表面温度。c 压降 (kPa)。d 热阻 (K W⁻¹)。八条平行流道共用两个集流腔。温度场包含三个热源，压降和热阻曲线为独立理想模型。 教学示意与模拟数据。",
+  "slots": "几何、入口温度、体积流量与压降",
+  "avoid": "热场为解析示意，不能当作流体仿真结果",
+  "code": "../atlas/energy.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "液冷板的流道与散热，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 几何、入口温度、体积流量与压降 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Exploded assembly. b, Surface temperature. c, Pressure drop (kPa). d, Resistance (K W⁻¹). Eight parallel channels share two headers. The temperature field shows three heat sources. The pressure and thermal resistance curves are independent idealizations. Synthetic data and schematic illustrations.",
+    "zh": "a 分层装配。b 表面温度。c 压降 (kPa)。d 热阻 (K W⁻¹)。八条平行流道共用两个集流腔。温度场包含三个热源，压降和热阻曲线为独立理想模型。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 89.87,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.459,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.462,
+      "y": 0.515
+    },
+    {
+      "letter": "d",
+      "x": 0.733,
+      "y": 0.515
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Heat spreading in a liquid cold plate"
+}

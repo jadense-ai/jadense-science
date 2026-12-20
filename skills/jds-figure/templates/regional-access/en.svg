@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>Regional gaps in service access</title>
+  <desc>a, District coverage. b, District coverage. c, District rank. d, Coverage (%). Twelve fictitious districts have equal map area. Lines in the ranking show change in rank. Points share the same two annual coverage estimates. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · District coverage">
+  <g id="regional-access-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="regional-access-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">2020</text>
+  <path id="regional-access-shape-3" d="M86.01 96.75 L57 113.5 L27.99 96.75 L27.99 63.25 L57 46.5 L86.01 63.25 Z" fill="#a8d3bc" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-4" x="57" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">A</text>
+  <path id="regional-access-shape-5" d="M145.01 96.75 L116 113.5 L86.99 96.75 L86.99 63.25 L116 46.5 L145.01 63.25 Z" fill="#55a5aa" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-6" x="116" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">B</text>
+  <path id="regional-access-shape-7" d="M204.01 96.75 L175 113.5 L145.99 96.75 L145.99 63.25 L175 46.5 L204.01 63.25 Z" fill="#236b8f" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-8" x="175" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">C</text>
+  <path id="regional-access-shape-9" d="M263.01 96.75 L234 113.5 L204.99 96.75 L204.99 63.25 L234 46.5 L263.01 63.25 Z" fill="#83c8b8" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-10" x="234" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">D</text>
+  <path id="regional-access-shape-11" d="M115.51 147.75 L86.5 164.5 L57.49 147.75 L57.49 114.25 L86.5 97.5 L115.51 114.25 Z" fill="#65b4b0" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-12" x="86.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">E</text>
+  <path id="regional-access-shape-13" d="M174.51 147.75 L145.5 164.5 L116.49 147.75 L116.49 114.25 L145.5 97.5 L174.51 114.25 Z" fill="#2f829c" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-14" x="145.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">F</text>
+  <path id="regional-access-shape-15" d="M233.51 147.75 L204.5 164.5 L175.49 147.75 L175.49 114.25 L204.5 97.5 L233.51 114.25 Z" fill="#bbd8bf" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-16" x="204.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">G</text>
+  <path id="regional-access-shape-17" d="M292.51 147.75 L263.5 164.5 L234.49 147.75 L234.49 114.25 L263.5 97.5 L292.51 114.25 Z" fill="#4495a3" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-18" x="263.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">H</text>
+  <path id="regional-access-shape-19" d="M86.01 198.75 L57 215.5 L27.99 198.75 L27.99 165.25 L57 148.5 L86.01 165.25 Z" fill="#237294" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-20" x="57" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">I</text>
+  <path id="regional-access-shape-21" d="M145.01 198.75 L116 215.5 L86.99 198.75 L86.99 165.25 L116 148.5 L145.01 165.25 Z" fill="#89cab8" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-22" x="116" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">J</text>
+  <path id="regional-access-shape-23" d="M204.01 198.75 L175 215.5 L145.99 198.75 L145.99 165.25 L175 148.5 L204.01 165.25 Z" fill="#72c0b4" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-24" x="175" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">K</text>
+  <path id="regional-access-shape-25" d="M263.01 198.75 L234 215.5 L204.99 198.75 L204.99 165.25 L234 148.5 L263.01 165.25 Z" fill="#34869d" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-26" x="234" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">L</text>
+  <path id="regional-access-shape-27" d="M53 235 L56.62 235 L56.62 244 L53 244 Z" fill="#f4e9c6" fill-rule="evenodd" stroke="#f4e9c6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-28" d="M56.62 235 L60.23 235 L60.23 244 L56.62 244 Z" fill="#eee7c5" fill-rule="evenodd" stroke="#eee7c5" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-29" d="M60.23 235 L63.85 235 L63.85 244 L60.23 244 Z" fill="#e8e5c4" fill-rule="evenodd" stroke="#e8e5c4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-30" d="M63.85 235 L67.47 235 L67.47 244 L63.85 244 Z" fill="#e2e4c4" fill-rule="evenodd" stroke="#e2e4c4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-31" d="M67.47 235 L71.08 235 L71.08 244 L67.47 244 Z" fill="#dce2c3" fill-rule="evenodd" stroke="#dce2c3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-32" d="M71.08 235 L74.7 235 L74.7 244 L71.08 244 Z" fill="#d6e0c2" fill-rule="evenodd" stroke="#d6e0c2" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-33" d="M74.7 235 L78.32 235 L78.32 244 L74.7 244 Z" fill="#d0dec1" fill-rule="evenodd" stroke="#d0dec1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-34" d="M78.32 235 L81.93 235 L81.93 244 L78.32 244 Z" fill="#caddc1" fill-rule="evenodd" stroke="#caddc1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-35" d="M81.93 235 L85.55 235 L85.55 244 L81.93 244 Z" fill="#bed9bf" fill-rule="evenodd" stroke="#bed9bf" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-36" d="M85.55 235 L89.17 235 L89.17 244 L85.55 244 Z" fill="#b8d7be" fill-rule="evenodd" stroke="#b8d7be" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-37" d="M89.17 235 L92.78 235 L92.78 244 L89.17 244 Z" fill="#b2d6be" fill-rule="evenodd" stroke="#b2d6be" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-38" d="M92.78 235 L96.4 235 L96.4 244 L92.78 244 Z" fill="#acd4bd" fill-rule="evenodd" stroke="#acd4bd" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-39" d="M96.4 235 L100.02 235 L100.02 244 L96.4 244 Z" fill="#a6d2bc" fill-rule="evenodd" stroke="#a6d2bc" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-40" d="M100.02 235 L103.63 235 L103.63 244 L100.02 244 Z" fill="#a0d0bb" fill-rule="evenodd" stroke="#a0d0bb" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-41" d="M103.63 235 L107.25 235 L107.25 244 L103.63 244 Z" fill="#9acfbb" fill-rule="evenodd" stroke="#9acfbb" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-42" d="M107.25 235 L110.87 235 L110.87 244 L107.25 244 Z" fill="#94cdba" fill-rule="evenodd" stroke="#94cdba" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-43" d="M110.87 235 L114.48 235 L114.48 244 L110.87 244 Z" fill="#8ecbb9" fill-rule="evenodd" stroke="#8ecbb9" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-44" d="M114.48 235 L118.1 235 L118.1 244 L114.48 244 Z" fill="#88c9b8" fill-rule="evenodd" stroke="#88c9b8" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-45" d="M118.1 235 L121.72 235 L121.72 244 L118.1 244 Z" fill="#82c8b8" fill-rule="evenodd" stroke="#82c8b8" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-46" d="M121.72 235 L125.33 235 L125.33 244 L121.72 244 Z" fill="#7cc6b7" fill-rule="evenodd" stroke="#7cc6b7" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-47" d="M125.33 235 L128.95 235 L128.95 244 L125.33 244 Z" fill="#76c4b6" fill-rule="evenodd" stroke="#76c4b6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-48" d="M128.95 235 L132.57 235 L132.57 244 L128.95 244 Z" fill="#72c0b5" fill-rule="evenodd" stroke="#72c0b5" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-49" d="M132.57 235 L136.18 235 L136.18 244 L132.57 244 Z" fill="#6ebdb3" fill-rule="evenodd" stroke="#6ebdb3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-50" d="M136.18 235 L139.8 235 L139.8 244 L136.18 244 Z" fill="#66b5b0" fill-rule="evenodd" stroke="#66b5b0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-51" d="M139.8 235 L143.42 235 L143.42 244 L139.8 244 Z" fill="#62b1af" fill-rule="evenodd" stroke="#62b1af" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-52" d="M143.42 235 L147.03 235 L147.03 244 L143.42 244 Z" fill="#5eaead" fill-rule="evenodd" stroke="#5eaead" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-53" d="M147.03 235 L150.65 235 L150.65 244 L147.03 244 Z" fill="#5aaaac" fill-rule="evenodd" stroke="#5aaaac" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-54" d="M150.65 235 L154.27 235 L154.27 244 L150.65 244 Z" fill="#56a6aa" fill-rule="evenodd" stroke="#56a6aa" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-55" d="M154.27 235 L157.88 235 L157.88 244 L154.27 244 Z" fill="#52a3a9" fill-rule="evenodd" stroke="#52a3a9" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-56" d="M157.88 235 L161.5 235 L161.5 244 L157.88 244 Z" fill="#4e9fa7" fill-rule="evenodd" stroke="#4e9fa7" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-57" d="M161.5 235 L165.12 235 L165.12 244 L161.5 244 Z" fill="#4b9ba6" fill-rule="evenodd" stroke="#4b9ba6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-58" d="M165.12 235 L168.73 235 L168.73 244 L165.12 244 Z" fill="#4797a4" fill-rule="evenodd" stroke="#4797a4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-59" d="M168.73 235 L172.35 235 L172.35 244 L168.73 244 Z" fill="#4394a3" fill-rule="evenodd" stroke="#4394a3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-60" d="M172.35 235 L175.97 235 L175.97 244 L172.35 244 Z" fill="#3f90a1" fill-rule="evenodd" stroke="#3f90a1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-61" d="M175.97 235 L179.58 235 L179.58 244 L175.97 244 Z" fill="#3b8ca0" fill-rule="evenodd" stroke="#3b8ca0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-62" d="M179.58 235 L183.2 235 L183.2 244 L179.58 244 Z" fill="#37899e" fill-rule="evenodd" stroke="#37899e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-63" d="M183.2 235 L186.82 235 L186.82 244 L183.2 244 Z" fill="#33859d" fill-rule="evenodd" stroke="#33859d" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-64" d="M186.82 235 L190.43 235 L190.43 244 L186.82 244 Z" fill="#2b7d9a" fill-rule="evenodd" stroke="#2b7d9a" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-65" d="M190.43 235 L194.05 235 L194.05 244 L190.43 244 Z" fill="#277a98" fill-rule="evenodd" stroke="#277a98" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-66" d="M194.05 235 L197.67 235 L197.67 244 L194.05 244 Z" fill="#237697" fill-rule="evenodd" stroke="#237697" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-67" d="M197.67 235 L201.28 235 L201.28 244 L197.67 244 Z" fill="#237294" fill-rule="evenodd" stroke="#237294" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-68" d="M201.28 235 L204.9 235 L204.9 244 L201.28 244 Z" fill="#236f92" fill-rule="evenodd" stroke="#236f92" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-69" d="M204.9 235 L208.52 235 L208.52 244 L204.9 244 Z" fill="#236b8f" fill-rule="evenodd" stroke="#236b8f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-70" d="M208.52 235 L212.13 235 L212.13 244 L208.52 244 Z" fill="#23688d" fill-rule="evenodd" stroke="#23688d" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-71" d="M212.13 235 L215.75 235 L215.75 244 L212.13 244 Z" fill="#23648a" fill-rule="evenodd" stroke="#23648a" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-72" d="M215.75 235 L219.37 235 L219.37 244 L215.75 244 Z" fill="#236188" fill-rule="evenodd" stroke="#236188" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-73" d="M219.37 235 L222.98 235 L222.98 244 L219.37 244 Z" fill="#235d85" fill-rule="evenodd" stroke="#235d85" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-74" d="M222.98 235 L226.6 235 L226.6 244 L222.98 244 Z" fill="#235983" fill-rule="evenodd" stroke="#235983" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-75" d="M226.6 235 L230.22 235 L230.22 244 L226.6 244 Z" fill="#235680" fill-rule="evenodd" stroke="#235680" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-76" d="M230.22 235 L233.83 235 L233.83 244 L230.22 244 Z" fill="#23527e" fill-rule="evenodd" stroke="#23527e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-77" d="M233.83 235 L237.45 235 L237.45 244 L233.83 244 Z" fill="#234f7b" fill-rule="evenodd" stroke="#234f7b" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-78" d="M237.45 235 L241.07 235 L241.07 244 L237.45 244 Z" fill="#234b79" fill-rule="evenodd" stroke="#234b79" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-79" d="M241.07 235 L244.68 235 L244.68 244 L241.07 244 Z" fill="#234474" fill-rule="evenodd" stroke="#234474" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-80" d="M244.68 235 L248.3 235 L248.3 244 L244.68 244 Z" fill="#234071" fill-rule="evenodd" stroke="#234071" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-81" d="M248.3 235 L251.92 235 L251.92 244 L248.3 244 Z" fill="#233d6f" fill-rule="evenodd" stroke="#233d6f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-82" d="M251.92 235 L255.53 235 L255.53 244 L251.92 244 Z" fill="#23396c" fill-rule="evenodd" stroke="#23396c" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-83" d="M255.53 235 L259.15 235 L259.15 244 L255.53 244 Z" fill="#23366a" fill-rule="evenodd" stroke="#23366a" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-84" d="M259.15 235 L262.77 235 L262.77 244 L259.15 244 Z" fill="#233267" fill-rule="evenodd" stroke="#233267" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-85" d="M262.77 235 L266.38 235 L266.38 244 L262.77 244 Z" fill="#232f65" fill-rule="evenodd" stroke="#232f65" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-86" d="M266.38 235 L270 235 L270 244 L266.38 244 Z" fill="#232b62" fill-rule="evenodd" stroke="#232b62" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-87" x="53" y="261.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <text id="regional-access-text-88" x="270" y="261.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <text id="regional-access-text-89" x="161.5" y="261.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">Coverage (%)</text>
+  </g>
+  <g id="import-group-89" aria-label="B · District coverage">
+  <g id="regional-access-text-90">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="327" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="regional-access-text-91" x="350" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">2025</text>
+  <path id="regional-access-shape-92" d="M402.01 96.75 L373 113.5 L343.99 96.75 L343.99 63.25 L373 46.5 L402.01 63.25 Z" fill="#51a1a8" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-93" x="373" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">A</text>
+  <path id="regional-access-shape-94" d="M461.01 96.75 L432 113.5 L402.99 96.75 L402.99 63.25 L432 46.5 L461.01 63.25 Z" fill="#61b1ae" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-95" x="432" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">B</text>
+  <path id="regional-access-shape-96" d="M520.01 96.75 L491 113.5 L461.99 96.75 L461.99 63.25 L491 46.5 L520.01 63.25 Z" fill="#23547f" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-97" x="491" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">C</text>
+  <path id="regional-access-shape-98" d="M579.01 96.75 L550 113.5 L520.99 96.75 L520.99 63.25 L550 46.5 L579.01 63.25 Z" fill="#2b7e9a" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-99" x="550" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">D</text>
+  <path id="regional-access-shape-100" d="M431.51 147.75 L402.5 164.5 L373.49 147.75 L373.49 114.25 L402.5 97.5 L431.51 114.25 Z" fill="#23678c" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-101" x="402.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">E</text>
+  <path id="regional-access-shape-102" d="M490.51 147.75 L461.5 164.5 L432.49 147.75 L432.49 114.25 L461.5 97.5 L490.51 114.25 Z" fill="#234d7a" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-103" x="461.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">F</text>
+  <path id="regional-access-shape-104" d="M549.51 147.75 L520.5 164.5 L491.49 147.75 L491.49 114.25 L520.5 97.5 L549.51 114.25 Z" fill="#6ab8b1" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-105" x="520.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">G</text>
+  <path id="regional-access-shape-106" d="M608.51 147.75 L579.5 164.5 L550.49 147.75 L550.49 114.25 L579.5 97.5 L608.51 114.25 Z" fill="#3c8da0" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-107" x="579.5" y="135.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">H</text>
+  <path id="regional-access-shape-108" d="M402.01 198.75 L373 215.5 L343.99 198.75 L343.99 165.25 L373 148.5 L402.01 165.25 Z" fill="#23366a" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-109" x="373" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">I</text>
+  <path id="regional-access-shape-110" d="M461.01 198.75 L432 215.5 L402.99 198.75 L402.99 165.25 L432 148.5 L461.01 165.25 Z" fill="#55a5aa" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-111" x="432" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">J</text>
+  <path id="regional-access-shape-112" d="M520.01 198.75 L491 215.5 L461.99 198.75 L461.99 165.25 L491 148.5 L520.01 165.25 Z" fill="#4495a3" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-113" x="491" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">K</text>
+  <path id="regional-access-shape-114" d="M579.01 198.75 L550 215.5 L520.99 198.75 L520.99 165.25 L550 148.5 L579.01 165.25 Z" fill="#236f92" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-115" x="550" y="186.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#ffffff">L</text>
+  <path id="regional-access-shape-116" d="M369 235 L372.62 235 L372.62 244 L369 244 Z" fill="#f4e9c6" fill-rule="evenodd" stroke="#f4e9c6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-117" d="M372.62 235 L376.23 235 L376.23 244 L372.62 244 Z" fill="#eee7c5" fill-rule="evenodd" stroke="#eee7c5" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-118" d="M376.23 235 L379.85 235 L379.85 244 L376.23 244 Z" fill="#e8e5c4" fill-rule="evenodd" stroke="#e8e5c4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-119" d="M379.85 235 L383.47 235 L383.47 244 L379.85 244 Z" fill="#e2e4c4" fill-rule="evenodd" stroke="#e2e4c4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-120" d="M383.47 235 L387.08 235 L387.08 244 L383.47 244 Z" fill="#dce2c3" fill-rule="evenodd" stroke="#dce2c3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-121" d="M387.08 235 L390.7 235 L390.7 244 L387.08 244 Z" fill="#d6e0c2" fill-rule="evenodd" stroke="#d6e0c2" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-122" d="M390.7 235 L394.32 235 L394.32 244 L390.7 244 Z" fill="#d0dec1" fill-rule="evenodd" stroke="#d0dec1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-123" d="M394.32 235 L397.93 235 L397.93 244 L394.32 244 Z" fill="#caddc1" fill-rule="evenodd" stroke="#caddc1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-124" d="M397.93 235 L401.55 235 L401.55 244 L397.93 244 Z" fill="#bed9bf" fill-rule="evenodd" stroke="#bed9bf" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-125" d="M401.55 235 L405.17 235 L405.17 244 L401.55 244 Z" fill="#b8d7be" fill-rule="evenodd" stroke="#b8d7be" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-126" d="M405.17 235 L408.78 235 L408.78 244 L405.17 244 Z" fill="#b2d6be" fill-rule="evenodd" stroke="#b2d6be" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-127" d="M408.78 235 L412.4 235 L412.4 244 L408.78 244 Z" fill="#acd4bd" fill-rule="evenodd" stroke="#acd4bd" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-128" d="M412.4 235 L416.02 235 L416.02 244 L412.4 244 Z" fill="#a6d2bc" fill-rule="evenodd" stroke="#a6d2bc" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-129" d="M416.02 235 L419.63 235 L419.63 244 L416.02 244 Z" fill="#a0d0bb" fill-rule="evenodd" stroke="#a0d0bb" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-130" d="M419.63 235 L423.25 235 L423.25 244 L419.63 244 Z" fill="#9acfbb" fill-rule="evenodd" stroke="#9acfbb" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-131" d="M423.25 235 L426.87 235 L426.87 244 L423.25 244 Z" fill="#94cdba" fill-rule="evenodd" stroke="#94cdba" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-132" d="M426.87 235 L430.48 235 L430.48 244 L426.87 244 Z" fill="#8ecbb9" fill-rule="evenodd" stroke="#8ecbb9" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-133" d="M430.48 235 L434.1 235 L434.1 244 L430.48 244 Z" fill="#88c9b8" fill-rule="evenodd" stroke="#88c9b8" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-134" d="M434.1 235 L437.72 235 L437.72 244 L434.1 244 Z" fill="#82c8b8" fill-rule="evenodd" stroke="#82c8b8" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-135" d="M437.72 235 L441.33 235 L441.33 244 L437.72 244 Z" fill="#7cc6b7" fill-rule="evenodd" stroke="#7cc6b7" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-136" d="M441.33 235 L444.95 235 L444.95 244 L441.33 244 Z" fill="#76c4b6" fill-rule="evenodd" stroke="#76c4b6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-137" d="M444.95 235 L448.57 235 L448.57 244 L444.95 244 Z" fill="#72c0b5" fill-rule="evenodd" stroke="#72c0b5" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-138" d="M448.57 235 L452.18 235 L452.18 244 L448.57 244 Z" fill="#6ebdb3" fill-rule="evenodd" stroke="#6ebdb3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-139" d="M452.18 235 L455.8 235 L455.8 244 L452.18 244 Z" fill="#66b5b0" fill-rule="evenodd" stroke="#66b5b0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-140" d="M455.8 235 L459.42 235 L459.42 244 L455.8 244 Z" fill="#62b1af" fill-rule="evenodd" stroke="#62b1af" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-141" d="M459.42 235 L463.03 235 L463.03 244 L459.42 244 Z" fill="#5eaead" fill-rule="evenodd" stroke="#5eaead" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-142" d="M463.03 235 L466.65 235 L466.65 244 L463.03 244 Z" fill="#5aaaac" fill-rule="evenodd" stroke="#5aaaac" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-143" d="M466.65 235 L470.27 235 L470.27 244 L466.65 244 Z" fill="#56a6aa" fill-rule="evenodd" stroke="#56a6aa" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-144" d="M470.27 235 L473.88 235 L473.88 244 L470.27 244 Z" fill="#52a3a9" fill-rule="evenodd" stroke="#52a3a9" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-145" d="M473.88 235 L477.5 235 L477.5 244 L473.88 244 Z" fill="#4e9fa7" fill-rule="evenodd" stroke="#4e9fa7" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-146" d="M477.5 235 L481.12 235 L481.12 244 L477.5 244 Z" fill="#4b9ba6" fill-rule="evenodd" stroke="#4b9ba6" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-147" d="M481.12 235 L484.73 235 L484.73 244 L481.12 244 Z" fill="#4797a4" fill-rule="evenodd" stroke="#4797a4" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-148" d="M484.73 235 L488.35 235 L488.35 244 L484.73 244 Z" fill="#4394a3" fill-rule="evenodd" stroke="#4394a3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-149" d="M488.35 235 L491.97 235 L491.97 244 L488.35 244 Z" fill="#3f90a1" fill-rule="evenodd" stroke="#3f90a1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-150" d="M491.97 235 L495.58 235 L495.58 244 L491.97 244 Z" fill="#3b8ca0" fill-rule="evenodd" stroke="#3b8ca0" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-151" d="M495.58 235 L499.2 235 L499.2 244 L495.58 244 Z" fill="#37899e" fill-rule="evenodd" stroke="#37899e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-152" d="M499.2 235 L502.82 235 L502.82 244 L499.2 244 Z" fill="#33859d" fill-rule="evenodd" stroke="#33859d" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-153" d="M502.82 235 L506.43 235 L506.43 244 L502.82 244 Z" fill="#2b7d9a" fill-rule="evenodd" stroke="#2b7d9a" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-154" d="M506.43 235 L510.05 235 L510.05 244 L506.43 244 Z" fill="#277a98" fill-rule="evenodd" stroke="#277a98" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-155" d="M510.05 235 L513.67 235 L513.67 244 L510.05 244 Z" fill="#237697" fill-rule="evenodd" stroke="#237697" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-156" d="M513.67 235 L517.28 235 L517.28 244 L513.67 244 Z" fill="#237294" fill-rule="evenodd" stroke="#237294" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-157" d="M517.28 235 L520.9 235 L520.9 244 L517.28 244 Z" fill="#236f92" fill-rule="evenodd" stroke="#236f92" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-158" d="M520.9 235 L524.52 235 L524.52 244 L520.9 244 Z" fill="#236b8f" fill-rule="evenodd" stroke="#236b8f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-159" d="M524.52 235 L528.13 235 L528.13 244 L524.52 244 Z" fill="#23688d" fill-rule="evenodd" stroke="#23688d" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-160" d="M528.13 235 L531.75 235 L531.75 244 L528.13 244 Z" fill="#23648a" fill-rule="evenodd" stroke="#23648a" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-161" d="M531.75 235 L535.37 235 L535.37 244 L531.75 244 Z" fill="#236188" fill-rule="evenodd" stroke="#236188" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-162" d="M535.37 235 L538.98 235 L538.98 244 L535.37 244 Z" fill="#235d85" fill-rule="evenodd" stroke="#235d85" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-163" d="M538.98 235 L542.6 235 L542.6 244 L538.98 244 Z" fill="#235983" fill-rule="evenodd" stroke="#235983" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-164" d="M542.6 235 L546.22 235 L546.22 244 L542.6 244 Z" fill="#235680" fill-rule="evenodd" stroke="#235680" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-165" d="M546.22 235 L549.83 235 L549.83 244 L546.22 244 Z" fill="#23527e" fill-rule="evenodd" stroke="#23527e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-166" d="M549.83 235 L553.45 235 L553.45 244 L549.83 244 Z" fill="#234f7b" fill-rule="evenodd" stroke="#234f7b" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-167" d="M553.45 235 L557.07 235 L557.07 244 L553.45 244 Z" fill="#234b79" fill-rule="evenodd" stroke="#234b79" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-168" d="M557.07 235 L560.68 235 L560.68 244 L557.07 244 Z" fill="#234474" fill-rule="evenodd" stroke="#234474" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-169" d="M560.68 235 L564.3 235 L564.3 244 L560.68 244 Z" fill="#234071" fill-rule="evenodd" stroke="#234071" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-170" d="M564.3 235 L567.92 235 L567.92 244 L564.3 244 Z" fill="#233d6f" fill-rule="evenodd" stroke="#233d6f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-171" d="M567.92 235 L571.53 235 L571.53 244 L567.92 244 Z" fill="#23396c" fill-rule="evenodd" stroke="#23396c" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-172" d="M571.53 235 L575.15 235 L575.15 244 L571.53 244 Z" fill="#23366a" fill-rule="evenodd" stroke="#23366a" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-173" d="M575.15 235 L578.77 235 L578.77 244 L575.15 244 Z" fill="#233267" fill-rule="evenodd" stroke="#233267" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-174" d="M578.77 235 L582.38 235 L582.38 244 L578.77 244 Z" fill="#232f65" fill-rule="evenodd" stroke="#232f65" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="regional-access-shape-175" d="M582.38 235 L586 235 L586 244 L582.38 244 Z" fill="#232b62" fill-rule="evenodd" stroke="#232b62" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="regional-access-text-176" x="369" y="261.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <text id="regional-access-text-177" x="586" y="261.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <text id="regional-access-text-178" x="477.5" y="261.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">Coverage (%)</text>
+  </g>
+  <g id="import-group-178" aria-label="C · District rank">
+  <g id="regional-access-text-179">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="679" y="20.272616879174254">c</tspan>
+    </text>
+  </g>
+  <text id="regional-access-text-180" x="702" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Rank</text>
+  <text id="regional-access-text-181" x="773" y="51.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#2863a2">2020</text>
+  <text id="regional-access-text-182" x="1040" y="51.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#007e79">2025</text>
+  <g id="regional-access-connector-183">
+    <path d="M 792 496 L 1016 414" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-184" x="731" y="500.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">11</text>
+  <text id="regional-access-text-185" x="768" y="500.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">A</text>
+  <text id="regional-access-text-186" x="1043" y="418.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">A</text>
+  <g id="regional-access-shape-187">
+    <ellipse cx="792" cy="496" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-188">
+    <ellipse cx="1016" cy="414" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-189">
+    <path d="M 792 291 L 1016 496" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-190" x="731" y="295.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <text id="regional-access-text-191" x="768" y="295.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">B</text>
+  <text id="regional-access-text-192" x="1043" y="500.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">B</text>
+  <g id="regional-access-shape-193">
+    <ellipse cx="792" cy="291" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-194">
+    <ellipse cx="1016" cy="496" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-195">
+    <path d="M 792 86 L 1016 168" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-196" x="731" y="90.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <text id="regional-access-text-197" x="768" y="90.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">C</text>
+  <text id="regional-access-text-198" x="1043" y="172.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">C</text>
+  <g id="regional-access-shape-199">
+    <ellipse cx="792" cy="86" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-200">
+    <ellipse cx="1016" cy="168" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-201">
+    <path d="M 792 414 L 1016 291" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-202" x="731" y="418.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">9</text>
+  <text id="regional-access-text-203" x="768" y="418.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">D</text>
+  <text id="regional-access-text-204" x="1043" y="295.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">D</text>
+  <g id="regional-access-shape-205">
+    <ellipse cx="792" cy="414" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-206">
+    <ellipse cx="1016" cy="291" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-207">
+    <path d="M 792 332 L 1016 209" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-208" x="731" y="336.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">7</text>
+  <text id="regional-access-text-209" x="768" y="336.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">E</text>
+  <text id="regional-access-text-210" x="1043" y="213.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">E</text>
+  <g id="regional-access-shape-211">
+    <ellipse cx="792" cy="332" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-212">
+    <ellipse cx="1016" cy="209" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-213">
+    <path d="M 792 168 L 1016 127" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-214" x="731" y="172.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <text id="regional-access-text-215" x="768" y="172.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">F</text>
+  <text id="regional-access-text-216" x="1043" y="131.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">F</text>
+  <g id="regional-access-shape-217">
+    <ellipse cx="792" cy="168" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-218">
+    <ellipse cx="1016" cy="127" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-219">
+    <path d="M 792 537 L 1016 537" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-220" x="731" y="541.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <text id="regional-access-text-221" x="768" y="541.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">G</text>
+  <text id="regional-access-text-222" x="1043" y="541.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">G</text>
+  <g id="regional-access-shape-223">
+    <ellipse cx="792" cy="537" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-224">
+    <ellipse cx="1016" cy="537" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-225">
+    <path d="M 792 250 L 1016 332" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-226" x="731" y="254.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">5</text>
+  <text id="regional-access-text-227" x="768" y="254.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">H</text>
+  <text id="regional-access-text-228" x="1043" y="336.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">H</text>
+  <g id="regional-access-shape-229">
+    <ellipse cx="792" cy="250" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-230">
+    <ellipse cx="1016" cy="332" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-231">
+    <path d="M 792 127 L 1016 86" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-232" x="731" y="131.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <text id="regional-access-text-233" x="768" y="131.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">I</text>
+  <text id="regional-access-text-234" x="1043" y="90.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">I</text>
+  <g id="regional-access-shape-235">
+    <ellipse cx="792" cy="127" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-236">
+    <ellipse cx="1016" cy="86" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-237">
+    <path d="M 792 455 L 1016 455" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-238" x="731" y="459.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <text id="regional-access-text-239" x="768" y="459.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">J</text>
+  <text id="regional-access-text-240" x="1043" y="459.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">J</text>
+  <g id="regional-access-shape-241">
+    <ellipse cx="792" cy="455" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-242">
+    <ellipse cx="1016" cy="455" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-243">
+    <path d="M 792 373 L 1016 373" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-244" x="731" y="377.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <text id="regional-access-text-245" x="768" y="377.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">K</text>
+  <text id="regional-access-text-246" x="1043" y="377.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">K</text>
+  <g id="regional-access-shape-247">
+    <ellipse cx="792" cy="373" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-248">
+    <ellipse cx="1016" cy="373" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-249">
+    <path d="M 792 209 L 1016 250" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-250" x="731" y="213.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <text id="regional-access-text-251" x="768" y="213.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">L</text>
+  <text id="regional-access-text-252" x="1043" y="254.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#192f41">L</text>
+  <g id="regional-access-shape-253">
+    <ellipse cx="792" cy="209" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-254">
+    <ellipse cx="1016" cy="250" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  </g>
+  <g id="import-group-254" aria-label="D · Coverage (%)">
+  <g id="regional-access-text-255">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="321.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="regional-access-text-256" x="34" y="321.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Coverage (%)</text>
+  <g id="regional-access-connector-257">
+    <path d="M 47 526 L 52 526" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-258" x="43" y="530.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="regional-access-connector-259">
+    <path d="M 52 481.5 L 602 481.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-connector-260">
+    <path d="M 47 481.5 L 52 481.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-261" x="43" y="486.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">45</text>
+  <g id="regional-access-connector-262">
+    <path d="M 52 437 L 602 437" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-connector-263">
+    <path d="M 47 437 L 52 437" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-264" x="43" y="441.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">60</text>
+  <g id="regional-access-connector-265">
+    <path d="M 52 392.5 L 602 392.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-connector-266">
+    <path d="M 47 392.5 L 52 392.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-267" x="43" y="397.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">75</text>
+  <g id="regional-access-connector-268">
+    <path d="M 52 348 L 602 348" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-connector-269">
+    <path d="M 47 348 L 52 348" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-270" x="43" y="352.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <g id="regional-access-connector-271">
+    <path d="M 52 348 L 52 526" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-connector-272">
+    <path d="M 52 526 L 602 526" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-connector-273">
+    <path d="M 52 526 L 52 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-274" x="52" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">A</text>
+  <g id="regional-access-connector-275">
+    <path d="M 102 526 L 102 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-276" x="102" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">B</text>
+  <g id="regional-access-connector-277">
+    <path d="M 152 526 L 152 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-278" x="152" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">C</text>
+  <g id="regional-access-connector-279">
+    <path d="M 202 526 L 202 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-280" x="202" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">D</text>
+  <g id="regional-access-connector-281">
+    <path d="M 252 526 L 252 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-282" x="252" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">E</text>
+  <g id="regional-access-connector-283">
+    <path d="M 302 526 L 302 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-284" x="302" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">F</text>
+  <g id="regional-access-connector-285">
+    <path d="M 352 526 L 352 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-286" x="352" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">G</text>
+  <g id="regional-access-connector-287">
+    <path d="M 402 526 L 402 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-288" x="402" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">H</text>
+  <g id="regional-access-connector-289">
+    <path d="M 452 526 L 452 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-290" x="452" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">I</text>
+  <g id="regional-access-connector-291">
+    <path d="M 502 526 L 502 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-292" x="502" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">J</text>
+  <g id="regional-access-connector-293">
+    <path d="M 552 526 L 552 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-294" x="552" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">K</text>
+  <g id="regional-access-connector-295">
+    <path d="M 602 526 L 602 531" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-296" x="602" y="547.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">L</text>
+  <text id="regional-access-text-297" x="327" y="569.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">District</text>
+  <g id="regional-access-connector-298">
+    <path d="M 384 318 L 406 318" fill="none" stroke="#2863a2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-299" x="412" y="322.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">2020</text>
+  <g id="regional-access-connector-300">
+    <path d="M 489 318 L 511 318" fill="none" stroke="#007e79" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="regional-access-text-301" x="517" y="322.55" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">2025</text>
+  <g id="regional-access-connector-302">
+    <path d="M 52 490.4 L 52 439.9666666666667" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-303">
+    <ellipse cx="52" cy="490.4" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-304">
+    <ellipse cx="52" cy="439.9666666666667" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-305">
+    <path d="M 102 442.93333333333334 L 102 451.8333333333333" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-306">
+    <ellipse cx="102" cy="442.93333333333334" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-307">
+    <ellipse cx="102" cy="451.8333333333333" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-308">
+    <path d="M 152 398.43333333333334 L 152 380.6333333333333" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-309">
+    <ellipse cx="152" cy="398.43333333333334" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-310">
+    <ellipse cx="152" cy="380.6333333333333" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-311">
+    <path d="M 202 472.6 L 202 413.26666666666665" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-312">
+    <ellipse cx="202" cy="472.6" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-313">
+    <ellipse cx="202" cy="413.26666666666665" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-314">
+    <path d="M 252 454.8 L 252 395.4666666666667" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-315">
+    <ellipse cx="252" cy="454.8" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-316">
+    <ellipse cx="252" cy="395.4666666666667" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-317">
+    <path d="M 302 416.23333333333335 L 302 374.7" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-318">
+    <ellipse cx="302" cy="416.23333333333335" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-319">
+    <ellipse cx="302" cy="374.7" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-320">
+    <path d="M 352 499.3 L 352 457.76666666666665" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-321">
+    <ellipse cx="352" cy="499.3" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-322">
+    <ellipse cx="352" cy="457.76666666666665" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-323">
+    <path d="M 402 431.06666666666666 L 402 425.1333333333333" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-324">
+    <ellipse cx="402" cy="431.06666666666666" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-325">
+    <ellipse cx="402" cy="425.1333333333333" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-326">
+    <path d="M 452 404.3666666666667 L 452 356.9" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-327">
+    <ellipse cx="452" cy="404.3666666666667" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-328">
+    <ellipse cx="452" cy="356.9" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-329">
+    <path d="M 502 475.56666666666666 L 502 442.93333333333334" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-330">
+    <ellipse cx="502" cy="475.56666666666666" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-331">
+    <ellipse cx="502" cy="442.93333333333334" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-332">
+    <path d="M 552 463.7 L 552 431.06666666666666" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-333">
+    <ellipse cx="552" cy="463.7" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-334">
+    <ellipse cx="552" cy="431.06666666666666" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-connector-335">
+    <path d="M 602 419.2 L 602 401.4" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="regional-access-shape-336">
+    <ellipse cx="602" cy="419.2" rx="4" ry="4" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="regional-access-shape-337">
+    <ellipse cx="602" cy="401.4" rx="4" ry="4" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  </g>
+</svg>

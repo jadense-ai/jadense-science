@@ -1,0 +1,127 @@
+{
+  "id": "optics-express",
+  "name": "Optics Express",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Optics Express · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "restricted",
+    "notes": "不得用生成式工具生成或改动原始研究数据、曲线或测量结果。辅助作图需记录工具、版本、模型及用途，数据图须在图注注明，并先确认适用范围。"
+  },
+  "notes": [
+    "每幅图使用一个文件，置于文中首次提及处附近，不超出版心。图注置于图下，建议 8 pt。",
+    "不超过 6.6 cm 的小图可并排。此数值是并排条件。"
+  ],
+  "sources": [
+    {
+      "url": "https://opg.optica.org/content/author/portal/item/templates-default/",
+      "scope": "Style Guides and Templates · journal list"
+    },
+    {
+      "url": "https://opg.optica.org/content/author/portal/item/style-optica-styleguide/",
+      "scope": "Optica Publishing Group · Figures and figure captions"
+    },
+    {
+      "url": "https://opg.optica.org/content/author/portal/item/review-general-policies/",
+      "scope": "Optica · Text and Image Integrity"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Optics Express · 正文科研图",
+      "level": "recommended",
+      "condition": "仅图注",
+      "details": {
+        "fontPt": 8,
+        "position": "below",
+        "prefix": "Fig."
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Optics Express · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "每幅图使用一个文件，置于文中首次提及处附近，不超出版心。图注置于图下，建议 8 pt。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Optics Express · 正文科研图",
+      "level": "conditional",
+      "condition": "小图",
+      "details": {
+        "text": "不超过 6.6 cm 的小图可并排。此数值是并排条件。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Optics Express · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "restricted",
+        "notes": "不得用生成式工具生成或改动原始研究数据、曲线或测量结果。辅助作图需记录工具、版本、模型及用途，数据图须在图注注明，并先确认适用范围。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ]
+}

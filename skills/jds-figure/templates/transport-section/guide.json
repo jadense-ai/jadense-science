@@ -1,0 +1,73 @@
+{
+  "id": "transport-section",
+  "discipline": {
+    "id": "materials",
+    "en": "Materials Science",
+    "zh": "材料科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "多孔陶板中的跨尺度供液",
+  "question": "多孔介质如何供液",
+  "composition": "左半剖面，右上微结构，右下浸润前沿",
+  "slots": "孔径、润湿时刻与边界通量",
+  "avoid": "不要用示意孔径推断材料孔隙率",
+  "code": "../plotfig-review-figures.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "多孔陶板中的跨尺度供液，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 孔径、润湿时刻与边界通量 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Cutaway of the porous evaporator and reservoir. Arrows indicate heat, liquid and vapour transport. Layer thicknesses are schematic. b, Two synthetic pore sections (field width, 120 µm each). Corresponding pore mouths illustrate how radius changes meniscus curvature and capillary pressure at a common contact angle. c, Wetting fronts at four times in the same pore skeleton. d, Modelled height versus the square root of time for K = 0.36 and 0.16 mm² s⁻¹ in h² = Kt. Morphologies and data are simulated.",
+    "zh": "a 陶板与水槽的剖切示意。箭头表示热流、供水和蒸气逸出方向，层厚为示意。b 两种合成孔隙截面，视野均宽 120 µm。下方在相同接触角下比较两种半径的孔口弯月面与毛细压力差。c 同一骨架上四个时刻的液体前沿。d 浸润模型 h² = Kt，K 分别为 0.36 和 0.16 mm² s⁻¹。形貌与数据均由模型生成。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 83.98,
+    "textPt": [
+      5.56,
+      7
+    ],
+    "linePt": [
+      0.42,
+      3.71
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.006
+    },
+    {
+      "letter": "b",
+      "x": 0.579,
+      "y": 0.006
+    },
+    {
+      "letter": "c",
+      "x": 0.005,
+      "y": 0.595
+    },
+    {
+      "letter": "d",
+      "x": 0.502,
+      "y": 0.595
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "Capillary supply in a porous ceramic evaporator"
+}

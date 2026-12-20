@@ -1,0 +1,77 @@
+{
+  "id": "field-interpolation",
+  "discipline": {
+    "id": "earth",
+    "en": "Earth Science",
+    "zh": "地球科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "稀疏重力场的空间重建",
+  "question": "采样空区如何影响插值误差",
+  "composition": "a 参考场。b 插值场。c 残差。d 异常 (mGal)。e 估计 (mGal)。权重采用距离四次方的倒数。误差为估计减参考，虚线穿过场地中部。 教学示意与模拟数据。",
+  "slots": "站点、重力异常值和留出区域",
+  "avoid": "残差与异常值使用不同色标",
+  "code": "../atlas/earth.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "稀疏重力场的空间重建，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 站点、重力异常值和留出区域 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Reference. b, Interpolation. c, Residual. d, Anomaly (mGal). e, Estimate (mGal). Inverse-distance weights use the fourth power of distance. Residuals are estimates minus the reference. The dashed transect is at mid-height. Synthetic data and schematic illustrations.",
+    "zh": "a 参考场。b 插值场。c 残差。d 异常 (mGal)。e 估计 (mGal)。权重采用距离四次方的倒数。误差为估计减参考，虚线穿过场地中部。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.34,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.674,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.006,
+      "y": 0.553
+    },
+    {
+      "letter": "e",
+      "x": 0.61,
+      "y": 0.553
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Reconstructing a sparse gravity field"
+}

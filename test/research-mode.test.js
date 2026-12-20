@@ -15,9 +15,9 @@ import { RESEARCH_PRESET_ID, ResearchModeCoordinator } from '../src/research-mod
 
 const TEST_DIR = dirname(fileURLToPath(import.meta.url))
 
-test('清单兼容声明：engines.dsh 使用 SemVer 范围兼容 DSH 0.2.2-rc.5 与同小版本后续更新', async () => {
+test('清单同时接受旧版 DSH 0.2.2 与新版 0.3.0 的受支持版本', async () => {
   const pkg = JSON.parse(await readFile(join(TEST_DIR, '..', 'package.json'), 'utf8'))
-  assert.equal(pkg.engines?.dsh, '^0.2.2-rc.3')
+  assert.equal(pkg.engines?.dsh, '^0.2.2-rc.3 || ^0.3.0-rc.4')
 })
 
 test('双模兼容：普通代码目录零注入、含本地文献工作区自动启用、手动开闭随时接管', async () => {

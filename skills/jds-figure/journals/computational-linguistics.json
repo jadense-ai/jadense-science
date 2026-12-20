@@ -1,0 +1,90 @@
+{
+  "id": "computational-linguistics",
+  "name": "Computational Linguistics",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Computational Linguistics · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {
+    "review": "单倍行距 PDF",
+    "final": "单倍和双倍行距 PDF、含全部图件的 LaTeX 源码 ZIP"
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "按 CL 指定 LaTeX 样式排版。终稿打包完整源码与所有图件，核实单倍和双倍行距版本均能显示。"
+  ],
+  "sources": [
+    {
+      "url": "https://cljournal.org/index.php/cljournal/about/submissions",
+      "scope": "Submissions · Format"
+    },
+    {
+      "url": "https://cljournal.org/index.php/cljournal/StyleGuide",
+      "scope": "CL · Style Files and Guidelines / Formatting at a Glance"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Computational Linguistics · 正文科研图",
+      "level": "required",
+      "condition": "clv2025.cls",
+      "details": {
+        "review": "单倍行距 PDF",
+        "final": "单倍和双倍行距 PDF、含全部图件的 LaTeX 源码 ZIP"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Computational Linguistics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "按 CL 指定 LaTeX 样式排版。终稿打包完整源码与所有图件，核实单倍和双倍行距版本均能显示。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ]
+}

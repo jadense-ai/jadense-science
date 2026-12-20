@@ -187,7 +187,7 @@
       return
     }
     if (button.hasAttribute('data-hero-layer')) {
-      const active = button.closest('.h-canvas').classList.toggle('h-layer-active')
+      const active = button.closest('.h-figure-page').classList.toggle('h-layer-active')
       button.setAttribute('aria-pressed', String(active))
       return
     }

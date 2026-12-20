@@ -1,0 +1,165 @@
+{
+  "id": "nature-photonics",
+  "name": "Nature Photonics",
+  "stage": "final",
+  "scope": "Nature Photonics · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": 5,
+      "max": 7,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "outputMinDpi": 300
+  },
+  "formats": {
+    "editable": "标注、比例尺和误差线应保持可编辑"
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "集团 FAQ 原则上限制生成图。稿件政策对有可核查来源、方法和人工复核的视觉内容列出条件，须披露模型、用途和贡献，核实授权及期刊更严格的条款。不得将纯提示生成的图像当研究证据。"
+  },
+  "notes": [
+    "原则接收后的正文分图用无衬线字体，希腊字母用 Symbol。用比例尺表示大小，说明误差线的含义和计算方法。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nature.com/nphoton/submission-guidelines/aip-and-formatting",
+      "scope": "AIP and formatting · Figures / Images"
+    },
+    {
+      "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation",
+      "scope": "AI Use in Manuscript Preparation · Visual content"
+    },
+    {
+      "url": "https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers",
+      "scope": "Group FAQ · Generative AI images"
+    },
+    {
+      "url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+      "scope": "Nature Portfolio · AI policy"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "fontPt",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "required",
+      "condition": "常规图内标注，不含希腊字母",
+      "details": {
+        "min": 5,
+        "max": 7,
+        "default": null
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "category": "sans-serif",
+        "greek": "Symbol"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "recommended",
+      "condition": "位图分图",
+      "details": {
+        "photographMinDpi": 300,
+        "outputMinDpi": 300
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "recommended",
+      "condition": "分图保存上限，不代表双栏宽度",
+      "details": {
+        "any": {
+          "max": 180
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "editable": "标注、比例尺和误差线应保持可编辑"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "原则接收后的正文分图用无衬线字体，希腊字母用 Symbol。用比例尺表示大小，说明误差线的含义和计算方法。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "final",
+      "appliesTo": "Nature Photonics · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "集团 FAQ 原则上限制生成图。稿件政策对有可核查来源、方法和人工复核的视觉内容列出条件，须披露模型、用途和贡献，核实授权及期刊更严格的条款。不得将纯提示生成的图像当研究证据。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "widthRangeMm": {
+    "any": {
+      "max": 180
+    }
+  }
+}

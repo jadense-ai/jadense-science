@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>Separating a three-component mixture</title>
+  <desc>a, Column at successive times. b, Response (a.u.). c, Response (a.u.). d, Peak area A (a.u. min). Zones migrate at different speeds. The traces show Gaussian peaks, an enlarged doublet and a calibration line for component A. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · Column at successive times">
+  <g id="chromatography-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="chromatography-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Migration</text>
+  <g id="chromatography-connector-3">
+    <path d="M 166 16 L 391.44 16" fill="none" stroke="#192f41" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="chromatography-shape-4" d="M396 16 L389 18.96 L389 13.04 Z" fill="#192f41" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="chromatography-text-5" x="50" y="64.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0 min</text>
+  <g id="chromatography-shape-6">
+    <rect x="90" y="44" width="320" height="32" rx="0" ry="0" fill="#f6f8f9" stroke="#526878" stroke-width="1" />
+  </g>
+  <g id="chromatography-shape-7">
+    <ellipse cx="98" cy="60" rx="6" ry="15" fill="#c9d8e8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-8">
+    <ellipse cx="98" cy="60" rx="5.39" ry="15" fill="#bacde1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-9">
+    <ellipse cx="98" cy="60" rx="4.78" ry="15" fill="#aac1da" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-10">
+    <ellipse cx="98" cy="60" rx="4.17" ry="15" fill="#9ab6d3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-11">
+    <ellipse cx="98" cy="60" rx="3.56" ry="15" fill="#8aaacd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-12">
+    <ellipse cx="98" cy="60" rx="2.95" ry="15" fill="#7b9fc6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-13">
+    <ellipse cx="98" cy="60" rx="2.34" ry="15" fill="#6b94bf" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-14">
+    <ellipse cx="98" cy="60" rx="1.7300000000000004" ry="15" fill="#5b88b8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-15">
+    <ellipse cx="98" cy="60" rx="1.12" ry="15" fill="#4c7db1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-16">
+    <ellipse cx="98" cy="60" rx="6" ry="15" fill="#f0d3cc" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-17">
+    <ellipse cx="98" cy="60" rx="5.39" ry="15" fill="#ecc6bd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-18">
+    <ellipse cx="98" cy="60" rx="4.78" ry="15" fill="#e7b9ae" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-19">
+    <ellipse cx="98" cy="60" rx="4.17" ry="15" fill="#e3ac9f" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-20">
+    <ellipse cx="98" cy="60" rx="3.56" ry="15" fill="#de9f90" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-21">
+    <ellipse cx="98" cy="60" rx="2.95" ry="15" fill="#da9281" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-22">
+    <ellipse cx="98" cy="60" rx="2.34" ry="15" fill="#d68572" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-23">
+    <ellipse cx="98" cy="60" rx="1.7300000000000004" ry="15" fill="#d17863" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-24">
+    <ellipse cx="98" cy="60" rx="1.12" ry="15" fill="#cd6b54" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-25">
+    <ellipse cx="98" cy="60" rx="6" ry="15" fill="#bfdfde" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-26">
+    <ellipse cx="98" cy="60" rx="5.39" ry="15" fill="#add5d4" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-27">
+    <ellipse cx="98" cy="60" rx="4.78" ry="15" fill="#9accca" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-28">
+    <ellipse cx="98" cy="60" rx="4.17" ry="15" fill="#87c2c0" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-29">
+    <ellipse cx="98" cy="60" rx="3.56" ry="15" fill="#75b9b6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-30">
+    <ellipse cx="98" cy="60" rx="2.95" ry="15" fill="#62b0ad" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-31">
+    <ellipse cx="98" cy="60" rx="2.34" ry="15" fill="#50a6a3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-32">
+    <ellipse cx="98" cy="60" rx="1.7300000000000004" ry="15" fill="#3d9d99" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-33">
+    <ellipse cx="98" cy="60" rx="1.12" ry="15" fill="#2a938f" stroke="none" stroke-width="0" />
+  </g>
+  <text id="chromatography-text-34" x="50" y="126.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1 min</text>
+  <g id="chromatography-shape-35">
+    <rect x="90" y="106" width="320" height="32" rx="0" ry="0" fill="#f6f8f9" stroke="#526878" stroke-width="1" />
+  </g>
+  <g id="chromatography-shape-36">
+    <ellipse cx="184.11111111111111" cy="122" rx="9" ry="15" fill="#c9d8e8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-37">
+    <ellipse cx="184.1111111111111" cy="122" rx="8.39" ry="15" fill="#bacde1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-38">
+    <ellipse cx="184.11111111111111" cy="122" rx="7.78" ry="15" fill="#aac1da" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-39">
+    <ellipse cx="184.11111111111111" cy="122" rx="7.17" ry="15" fill="#9ab6d3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-40">
+    <ellipse cx="184.11111111111111" cy="122" rx="6.5600000000000005" ry="15" fill="#8aaacd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-41">
+    <ellipse cx="184.11111111111111" cy="122" rx="5.95" ry="15" fill="#7b9fc6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-42">
+    <ellipse cx="184.11111111111111" cy="122" rx="5.34" ry="15" fill="#6b94bf" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-43">
+    <ellipse cx="184.11111111111111" cy="122" rx="4.73" ry="15" fill="#5b88b8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-44">
+    <ellipse cx="184.11111111111111" cy="122" rx="4.12" ry="15" fill="#4c7db1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-45">
+    <ellipse cx="149.66666666666666" cy="122" rx="9" ry="15" fill="#f0d3cc" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-46">
+    <ellipse cx="149.66666666666663" cy="122" rx="8.39" ry="15" fill="#ecc6bd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-47">
+    <ellipse cx="149.66666666666666" cy="122" rx="7.78" ry="15" fill="#e7b9ae" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-48">
+    <ellipse cx="149.66666666666666" cy="122" rx="7.17" ry="15" fill="#e3ac9f" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-49">
+    <ellipse cx="149.66666666666666" cy="122" rx="6.5600000000000005" ry="15" fill="#de9f90" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-50">
+    <ellipse cx="149.66666666666666" cy="122" rx="5.95" ry="15" fill="#da9281" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-51">
+    <ellipse cx="149.66666666666666" cy="122" rx="5.34" ry="15" fill="#d68572" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-52">
+    <ellipse cx="149.66666666666666" cy="122" rx="4.73" ry="15" fill="#d17863" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-53">
+    <ellipse cx="149.66666666666666" cy="122" rx="4.12" ry="15" fill="#cd6b54" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-54">
+    <ellipse cx="144.61654135338347" cy="122" rx="9" ry="15" fill="#bfdfde" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-55">
+    <ellipse cx="144.61654135338347" cy="122" rx="8.39" ry="15" fill="#add5d4" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-56">
+    <ellipse cx="144.61654135338347" cy="122" rx="7.78" ry="15" fill="#9accca" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-57">
+    <ellipse cx="144.61654135338347" cy="122" rx="7.17" ry="15" fill="#87c2c0" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-58">
+    <ellipse cx="144.61654135338347" cy="122" rx="6.5600000000000005" ry="15" fill="#75b9b6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-59">
+    <ellipse cx="144.61654135338347" cy="122" rx="5.95" ry="15" fill="#62b0ad" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-60">
+    <ellipse cx="144.61654135338347" cy="122" rx="5.34" ry="15" fill="#50a6a3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-61">
+    <ellipse cx="144.61654135338347" cy="122" rx="4.73" ry="15" fill="#3d9d99" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-62">
+    <ellipse cx="144.61654135338347" cy="122" rx="4.12" ry="15" fill="#2a938f" stroke="none" stroke-width="0" />
+  </g>
+  <text id="chromatography-text-63" x="50" y="188.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">2 min</text>
+  <g id="chromatography-shape-64">
+    <rect x="90" y="168" width="320" height="32" rx="0" ry="0" fill="#f6f8f9" stroke="#526878" stroke-width="1" />
+  </g>
+  <g id="chromatography-shape-65">
+    <ellipse cx="270.22222222222223" cy="184" rx="12" ry="15" fill="#c9d8e8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-66">
+    <ellipse cx="270.22222222222223" cy="184" rx="11.39" ry="15" fill="#bacde1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-67">
+    <ellipse cx="270.22222222222223" cy="184" rx="10.78" ry="15" fill="#aac1da" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-68">
+    <ellipse cx="270.22222222222223" cy="184" rx="10.17" ry="15" fill="#9ab6d3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-69">
+    <ellipse cx="270.22222222222223" cy="184" rx="9.56" ry="15" fill="#8aaacd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-70">
+    <ellipse cx="270.22222222222223" cy="184" rx="8.95" ry="15" fill="#7b9fc6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-71">
+    <ellipse cx="270.22222222222223" cy="184" rx="8.34" ry="15" fill="#6b94bf" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-72">
+    <ellipse cx="270.22222222222223" cy="184" rx="7.73" ry="15" fill="#5b88b8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-73">
+    <ellipse cx="270.22222222222223" cy="184" rx="7.12" ry="15" fill="#4c7db1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-74">
+    <ellipse cx="201.33333333333331" cy="184" rx="12" ry="15" fill="#f0d3cc" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-75">
+    <ellipse cx="201.33333333333331" cy="184" rx="11.39" ry="15" fill="#ecc6bd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-76">
+    <ellipse cx="201.33333333333331" cy="184" rx="10.78" ry="15" fill="#e7b9ae" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-77">
+    <ellipse cx="201.33333333333331" cy="184" rx="10.17" ry="15" fill="#e3ac9f" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-78">
+    <ellipse cx="201.33333333333331" cy="184" rx="9.56" ry="15" fill="#de9f90" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-79">
+    <ellipse cx="201.33333333333331" cy="184" rx="8.95" ry="15" fill="#da9281" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-80">
+    <ellipse cx="201.33333333333331" cy="184" rx="8.34" ry="15" fill="#d68572" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-81">
+    <ellipse cx="201.33333333333331" cy="184" rx="7.73" ry="15" fill="#d17863" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-82">
+    <ellipse cx="201.33333333333331" cy="184" rx="7.12" ry="15" fill="#cd6b54" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-83">
+    <ellipse cx="191.2330827067669" cy="184" rx="12" ry="15" fill="#bfdfde" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-84">
+    <ellipse cx="191.23308270676688" cy="184" rx="11.39" ry="15" fill="#add5d4" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-85">
+    <ellipse cx="191.2330827067669" cy="184" rx="10.78" ry="15" fill="#9accca" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-86">
+    <ellipse cx="191.2330827067669" cy="184" rx="10.17" ry="15" fill="#87c2c0" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-87">
+    <ellipse cx="191.2330827067669" cy="184" rx="9.56" ry="15" fill="#75b9b6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-88">
+    <ellipse cx="191.2330827067669" cy="184" rx="8.95" ry="15" fill="#62b0ad" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-89">
+    <ellipse cx="191.2330827067669" cy="184" rx="8.34" ry="15" fill="#50a6a3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-90">
+    <ellipse cx="191.2330827067669" cy="184" rx="7.73" ry="15" fill="#3d9d99" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-91">
+    <ellipse cx="191.2330827067669" cy="184" rx="7.12" ry="15" fill="#2a938f" stroke="none" stroke-width="0" />
+  </g>
+  <text id="chromatography-text-92" x="50" y="250.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">3 min</text>
+  <g id="chromatography-shape-93">
+    <rect x="90" y="230" width="320" height="32" rx="0" ry="0" fill="#f6f8f9" stroke="#526878" stroke-width="1" />
+  </g>
+  <g id="chromatography-shape-94">
+    <ellipse cx="356.3333333333333" cy="246" rx="15" ry="15" fill="#c9d8e8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-95">
+    <ellipse cx="356.3333333333333" cy="246" rx="14.39" ry="15" fill="#bacde1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-96">
+    <ellipse cx="356.3333333333333" cy="246" rx="13.78" ry="15" fill="#aac1da" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-97">
+    <ellipse cx="356.3333333333333" cy="246" rx="13.17" ry="15" fill="#9ab6d3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-98">
+    <ellipse cx="356.3333333333333" cy="246" rx="12.56" ry="15" fill="#8aaacd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-99">
+    <ellipse cx="356.3333333333333" cy="246" rx="11.95" ry="15" fill="#7b9fc6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-100">
+    <ellipse cx="356.3333333333333" cy="246" rx="11.34" ry="15" fill="#6b94bf" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-101">
+    <ellipse cx="356.3333333333333" cy="246" rx="10.73" ry="15" fill="#5b88b8" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-102">
+    <ellipse cx="356.3333333333333" cy="246" rx="10.120000000000001" ry="15" fill="#4c7db1" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-103">
+    <ellipse cx="253" cy="246" rx="15" ry="15" fill="#f0d3cc" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-104">
+    <ellipse cx="253" cy="246" rx="14.39" ry="15" fill="#ecc6bd" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-105">
+    <ellipse cx="253" cy="246" rx="13.78" ry="15" fill="#e7b9ae" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-106">
+    <ellipse cx="253" cy="246" rx="13.17" ry="15" fill="#e3ac9f" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-107">
+    <ellipse cx="253" cy="246" rx="12.56" ry="15" fill="#de9f90" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-108">
+    <ellipse cx="253" cy="246" rx="11.95" ry="15" fill="#da9281" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-109">
+    <ellipse cx="253" cy="246" rx="11.34" ry="15" fill="#d68572" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-110">
+    <ellipse cx="253" cy="246" rx="10.73" ry="15" fill="#d17863" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-111">
+    <ellipse cx="253" cy="246" rx="10.120000000000001" ry="15" fill="#cd6b54" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-112">
+    <ellipse cx="237.84962406015038" cy="246" rx="15" ry="15" fill="#bfdfde" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-113">
+    <ellipse cx="237.84962406015035" cy="246" rx="14.39" ry="15" fill="#add5d4" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-114">
+    <ellipse cx="237.84962406015038" cy="246" rx="13.78" ry="15" fill="#9accca" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-115">
+    <ellipse cx="237.84962406015038" cy="246" rx="13.17" ry="15" fill="#87c2c0" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-116">
+    <ellipse cx="237.84962406015038" cy="246" rx="12.56" ry="15" fill="#75b9b6" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-117">
+    <ellipse cx="237.84962406015038" cy="246" rx="11.95" ry="15" fill="#62b0ad" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-118">
+    <ellipse cx="237.84962406015038" cy="246" rx="11.34" ry="15" fill="#50a6a3" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-119">
+    <ellipse cx="237.84962406015038" cy="246" rx="10.73" ry="15" fill="#3d9d99" stroke="none" stroke-width="0" />
+  </g>
+  <g id="chromatography-shape-120">
+    <ellipse cx="237.84962406015038" cy="246" rx="10.120000000000001" ry="15" fill="#2a938f" stroke="none" stroke-width="0" />
+  </g>
+  </g>
+  <g id="import-group-120" aria-label="B · Response (a.u.)">
+  <g id="chromatography-text-121">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="461" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="chromatography-text-122" x="484" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Response (a.u.)</text>
+  <g id="chromatography-connector-123">
+    <path d="M 497 238 L 502 238" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-124" x="493" y="242.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="chromatography-connector-125">
+    <path d="M 502 158.41666666666666 L 1097 158.41666666666666" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-126">
+    <path d="M 497 158.41666666666666 L 502 158.41666666666666" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-127" x="493" y="162.96666666666667" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.5</text>
+  <g id="chromatography-connector-128">
+    <path d="M 502 78.83333333333331 L 1097 78.83333333333331" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-129">
+    <path d="M 497 78.83333333333331 L 502 78.83333333333331" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-130" x="493" y="83.38333333333331" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="chromatography-connector-131">
+    <path d="M 502 47 L 1097 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-132">
+    <path d="M 497 47 L 502 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-133" x="493" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1.2</text>
+  <g id="chromatography-connector-134">
+    <path d="M 502 47 L 502 238" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-135">
+    <path d="M 502 238 L 1097 238" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-136">
+    <path d="M 502 238 L 502 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-137" x="502" y="259.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="chromatography-connector-138">
+    <path d="M 621 238 L 621 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-139" x="621" y="259.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="chromatography-connector-140">
+    <path d="M 740 238 L 740 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-141" x="740" y="259.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="chromatography-connector-142">
+    <path d="M 859 238 L 859 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-143" x="859" y="259.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <g id="chromatography-connector-144">
+    <path d="M 978 238 L 978 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-145" x="978" y="259.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="chromatography-connector-146">
+    <path d="M 1097 238 L 1097 243" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-147" x="1097" y="259.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <text id="chromatography-text-148" x="799.5" y="281.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Retention time (min)</text>
+  <path id="chromatography-shape-149" d="M656.7 238 L775.7 238 L775.7 238 L774.85 238 L774 238 L773.15 238 L772.3 238 L771.45 238 L770.6 238 L769.75 238 L768.9 238 L768.05 238 L767.2 238 L766.35 238 L765.5 238 L764.65 238 L763.8 238 L762.95 238 L762.1 238 L761.25 238 L760.4 238 L759.55 238 L758.7 238 L757.85 238 L757 238 L756.15 238 L755.3 238 L754.45 238 L753.6 237.99 L752.75 237.99 L751.9 237.99 L751.05 237.98 L750.2 237.96 L749.35 237.95 L748.5 237.92 L747.65 237.88 L746.8 237.82 L745.95 237.75 L745.1 237.64 L744.25 237.48 L743.4 237.28 L742.55 236.99 L741.7 236.62 L740.85 236.12 L740 235.47 L739.15 234.64 L738.3 233.57 L737.45 232.22 L736.6 230.54 L735.75 228.47 L734.9 225.96 L734.05 222.94 L733.2 219.35 L732.35 215.16 L731.5 210.3 L730.65 204.77 L729.8 198.54 L728.95 191.63 L728.1 184.07 L727.25 175.93 L726.4 167.3 L725.55 158.31 L724.7 149.11 L723.85 139.86 L723 130.78 L722.15 122.07 L721.3 113.95 L720.45 106.64 L719.6 100.34 L718.75 95.23 L717.9 91.47 L717.05 89.16 L716.2 88.38 L715.35 89.16 L714.5 91.47 L713.65 95.23 L712.8 100.34 L711.95 106.64 L711.1 113.95 L710.25 122.07 L709.4 130.78 L708.55 139.86 L707.7 149.11 L706.85 158.31 L706 167.3 L705.15 175.93 L704.3 184.07 L703.45 191.63 L702.6 198.54 L701.75 204.77 L700.9 210.3 L700.05 215.16 L699.2 219.35 L698.35 222.94 L697.5 225.96 L696.65 228.47 L695.8 230.54 L694.95 232.22 L694.1 233.57 L693.25 234.64 L692.4 235.47 L691.55 236.12 L690.7 236.62 L689.85 236.99 L689 237.28 L688.15 237.48 L687.3 237.64 L686.45 237.75 L685.6 237.82 L684.75 237.88 L683.9 237.92 L683.05 237.95 L682.2 237.96 L681.35 237.98 L680.5 237.99 L679.65 237.99 L678.8 237.99 L677.95 238 L677.1 238 L676.25 238 L675.4 238 L674.55 238 L673.7 238 L672.85 238 L672 238 L671.15 238 L670.3 238 L669.45 238 L668.6 238 L667.75 238 L666.9 238 L666.05 238 L665.2 238 L664.35 238 L663.5 238 L662.65 238 L661.8 238 L660.95 238 L660.1 238 L659.25 238 L658.4 238 L657.55 238 L656.7 238 Z" fill="#cbdae9" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="chromatography-text-150" x="716.2" y="77.36666666666665" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">A</text>
+  <path id="chromatography-shape-151" d="M799.5 238 L918.5 238 L918.5 238 L917.65 238 L916.8 238 L915.95 238 L915.1 238 L914.25 238 L913.4 238 L912.55 238 L911.7 238 L910.85 238 L910 238 L909.15 238 L908.3 238 L907.45 238 L906.6 238 L905.75 238 L904.9 238 L904.05 238 L903.2 238 L902.35 238 L901.5 237.99 L900.65 237.99 L899.8 237.99 L898.95 237.98 L898.1 237.97 L897.25 237.96 L896.4 237.94 L895.55 237.92 L894.7 237.89 L893.85 237.84 L893 237.78 L892.15 237.71 L891.3 237.61 L890.45 237.47 L889.6 237.3 L888.75 237.08 L887.9 236.79 L887.05 236.43 L886.2 235.98 L885.35 235.42 L884.5 234.73 L883.65 233.89 L882.8 232.87 L881.95 231.64 L881.1 230.19 L880.25 228.47 L879.4 226.47 L878.55 224.16 L877.7 221.51 L876.85 218.52 L876 215.15 L875.15 211.41 L874.3 207.29 L873.45 202.82 L872.6 198 L871.75 192.87 L870.9 187.49 L870.05 181.9 L869.2 176.17 L868.35 170.39 L867.5 164.63 L866.65 159.01 L865.8 153.61 L864.95 148.54 L864.1 143.9 L863.25 139.79 L862.4 136.29 L861.55 133.49 L860.7 131.44 L859.85 130.19 L859 129.77 L858.15 130.19 L857.3 131.44 L856.45 133.49 L855.6 136.29 L854.75 139.79 L853.9 143.9 L853.05 148.54 L852.2 153.61 L851.35 159.01 L850.5 164.63 L849.65 170.39 L848.8 176.17 L847.95 181.9 L847.1 187.49 L846.25 192.87 L845.4 198 L844.55 202.82 L843.7 207.29 L842.85 211.41 L842 215.15 L841.15 218.52 L840.3 221.51 L839.45 224.16 L838.6 226.47 L837.75 228.47 L836.9 230.19 L836.05 231.64 L835.2 232.87 L834.35 233.89 L833.5 234.73 L832.65 235.42 L831.8 235.98 L830.95 236.43 L830.1 236.79 L829.25 237.08 L828.4 237.3 L827.55 237.47 L826.7 237.61 L825.85 237.71 L825 237.78 L824.15 237.84 L823.3 237.89 L822.45 237.92 L821.6 237.94 L820.75 237.96 L819.9 237.97 L819.05 237.98 L818.2 237.99 L817.35 237.99 L816.5 237.99 L815.65 238 L814.8 238 L813.95 238 L813.1 238 L812.25 238 L811.4 238 L810.55 238 L809.7 238 L808.85 238 L808 238 L807.15 238 L806.3 238 L805.45 238 L804.6 238 L803.75 238 L802.9 238 L802.05 238 L801.2 238 L800.35 238 L799.5 238 Z" fill="#f1d4ce" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="chromatography-text-152" x="859" y="118.74999999999999" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#c34d32">B</text>
+  <path id="chromatography-shape-153" d="M838.17 238 L957.17 238 L957.17 238 L956.33 238 L955.47 238 L954.62 238 L953.78 238 L952.93 238 L952.07 238 L951.22 238 L950.38 238 L949.52 238 L948.67 238 L947.83 238 L946.98 238 L946.12 238 L945.27 237.99 L944.43 237.99 L943.57 237.99 L942.72 237.98 L941.88 237.98 L941.03 237.97 L940.17 237.96 L939.32 237.94 L938.48 237.92 L937.62 237.89 L936.77 237.86 L935.93 237.81 L935.08 237.76 L934.22 237.69 L933.38 237.59 L932.53 237.48 L931.67 237.33 L930.82 237.15 L929.98 236.93 L929.13 236.66 L928.27 236.33 L927.42 235.94 L926.58 235.46 L925.72 234.89 L924.87 234.22 L924.03 233.43 L923.18 232.51 L922.32 231.44 L921.47 230.21 L920.63 228.8 L919.77 227.21 L918.92 225.42 L918.08 223.41 L917.23 221.2 L916.37 218.76 L915.52 216.09 L914.68 213.21 L913.82 210.12 L912.97 206.83 L912.13 203.36 L911.28 199.74 L910.42 195.99 L909.57 192.15 L908.73 188.27 L907.87 184.37 L907.02 180.53 L906.18 176.77 L905.33 173.16 L904.47 169.75 L903.63 166.6 L902.78 163.74 L901.92 161.24 L901.07 159.13 L900.23 157.45 L899.38 156.22 L898.52 155.48 L897.67 155.23 L896.83 155.48 L895.97 156.22 L895.12 157.45 L894.28 159.13 L893.43 161.24 L892.57 163.74 L891.72 166.6 L890.88 169.75 L890.02 173.16 L889.17 176.77 L888.33 180.53 L887.48 184.37 L886.62 188.27 L885.77 192.15 L884.93 195.99 L884.07 199.74 L883.22 203.36 L882.38 206.83 L881.53 210.12 L880.67 213.21 L879.82 216.09 L878.98 218.76 L878.12 221.2 L877.27 223.41 L876.43 225.42 L875.58 227.21 L874.72 228.8 L873.88 230.21 L873.03 231.44 L872.17 232.51 L871.32 233.43 L870.48 234.22 L869.63 234.89 L868.77 235.46 L867.92 235.94 L867.08 236.33 L866.22 236.66 L865.37 236.93 L864.53 237.15 L863.68 237.33 L862.82 237.48 L861.97 237.59 L861.13 237.69 L860.27 237.76 L859.42 237.81 L858.58 237.86 L857.73 237.89 L856.87 237.92 L856.02 237.94 L855.18 237.96 L854.32 237.97 L853.47 237.98 L852.63 237.98 L851.78 237.99 L850.92 237.99 L850.07 237.99 L849.23 238 L848.37 238 L847.52 238 L846.68 238 L845.83 238 L844.97 238 L844.13 238 L843.28 238 L842.42 238 L841.57 238 L840.73 238 L839.88 238 L839.02 238 L838.17 238 Z" fill="#c2e0df" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="chromatography-text-154" x="897.675" y="144.21666666666667" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#007e79">C</text>
+  <path id="chromatography-shape-155" d="M502 238 L503.07 238 L504.13 238 L505.2 238 L506.26 238 L507.32 238 L508.38 238 L509.45 238 L510.51 238 L511.58 238 L512.64 238 L513.71 238 L514.77 238 L515.84 238 L516.9 238 L517.96 238 L519.03 238 L520.09 238 L521.16 238 L522.22 238 L523.29 238 L524.35 238 L525.42 238 L526.48 238 L527.54 238 L528.61 238 L529.67 238 L530.74 238 L531.8 238 L532.87 238 L533.93 238 L535 238 L536.06 238 L537.12 238 L538.19 238 L539.25 238 L540.32 238 L541.38 238 L542.45 238 L543.51 238 L544.58 238 L545.64 238 L546.7 238 L547.77 238 L548.83 238 L549.9 238 L550.96 238 L552.03 238 L553.09 238 L554.16 238 L555.22 238 L556.28 238 L557.35 238 L558.41 238 L559.48 238 L560.54 238 L561.61 238 L562.67 238 L563.74 238 L564.8 238 L565.86 238 L566.93 238 L567.99 238 L569.06 238 L570.12 238 L571.19 238 L572.25 238 L573.32 238 L574.38 238 L575.44 238 L576.51 238 L577.57 238 L578.64 238 L579.7 238 L580.77 238 L581.83 238 L582.9 238 L583.96 238 L585.02 238 L586.09 238 L587.15 238 L588.22 238 L589.28 238 L590.35 238 L591.41 238 L592.48 238 L593.54 238 L594.61 238 L595.66 238 L596.73 238 L597.79 238 L598.86 238 L599.93 238 L600.99 238 L602.06 238 L603.12 238 L604.19 238 L605.24 238 L606.31 238 L607.37 238 L608.44 238 L609.5 238 L610.57 238 L611.63 238 L612.7 238 L613.76 238 L614.82 238 L615.89 238 L616.95 238 L618.02 238 L619.08 238 L620.15 238 L621.21 238 L622.28 238 L623.34 238 L624.4 238 L625.47 238 L626.53 238 L627.6 238 L628.66 238 L629.73 238 L630.79 238 L631.86 238 L632.92 238 L633.98 238 L635.05 238 L636.11 238 L637.18 238 L638.24 238 L639.31 238 L640.37 238 L641.44 238 L642.5 238 L643.56 238 L644.63 238 L645.69 238 L646.76 238 L647.82 238 L648.89 238 L649.95 238 L651.02 238 L652.08 238 L653.15 238 L654.21 238 L655.27 238 L656.34 238 L657.4 238 L658.47 238 L659.53 238 L660.6 238 L661.66 238 L662.73 238 L663.79 238 L664.85 238 L665.92 238 L666.98 238 L668.05 238 L669.11 238 L670.18 238 L671.24 238 L672.31 238 L673.37 238 L674.43 238 L675.5 238 L676.56 238 L677.63 238 L678.69 237.99 L679.76 237.99 L680.82 237.98 L681.89 237.97 L682.95 237.95 L684.01 237.91 L685.08 237.86 L686.14 237.78 L687.21 237.65 L688.27 237.46 L689.34 237.18 L690.4 236.76 L691.47 236.18 L692.52 235.36 L693.59 234.24 L694.66 232.72 L695.72 230.71 L696.79 228.1 L697.85 224.78 L698.92 220.63 L699.98 215.54 L701.05 209.42 L702.1 202.23 L703.17 193.96 L704.23 184.66 L705.3 174.44 L706.36 163.48 L707.43 152.05 L708.49 140.47 L709.56 129.13 L710.62 118.43 L711.69 108.81 L712.75 100.67 L713.81 94.39 L714.88 90.25 L715.94 88.45 L717.01 89.09 L718.07 92.12 L719.14 97.4 L720.2 104.69 L721.27 113.65 L722.33 123.88 L723.39 134.97 L724.46 146.49 L725.52 158.03 L726.59 169.25 L727.65 179.86 L728.72 189.62 L729.78 198.4 L730.85 206.11 L731.91 212.73 L732.97 218.3 L734.04 222.9 L735.1 226.61 L736.17 229.54 L737.23 231.83 L738.3 233.56 L739.36 234.87 L740.43 235.82 L741.49 236.51 L742.55 237 L743.62 237.34 L744.68 237.57 L745.75 237.72 L746.81 237.83 L747.88 237.89 L748.94 237.93 L750.01 237.96 L751.07 237.98 L752.13 237.99 L753.2 237.99 L754.26 238 L755.33 238 L756.39 238 L757.46 238 L758.52 238 L759.59 238 L760.65 238 L761.71 238 L762.78 238 L763.84 238 L764.91 238 L765.97 238 L767.04 238 L768.1 238 L769.17 238 L770.23 238 L771.29 238 L772.36 238 L773.42 238 L774.49 238 L775.55 238 L776.62 238 L777.68 238 L778.75 238 L779.81 238 L780.87 238 L781.94 238 L783 238 L784.07 238 L785.13 238 L786.2 238 L787.26 238 L788.33 238 L789.39 238 L790.45 238 L791.52 238 L792.58 238 L793.65 238 L794.71 238 L795.78 238 L796.84 238 L797.91 238 L798.97 238 L800.03 238 L801.09 238 L802.16 238 L803.22 238 L804.29 238 L805.35 238 L806.42 238 L807.48 238 L808.55 238 L809.61 238 L810.67 238 L811.74 238 L812.8 238 L813.87 238 L814.93 238 L816 238 L817.06 237.99 L818.13 237.99 L819.19 237.98 L820.25 237.97 L821.32 237.95 L822.38 237.92 L823.45 237.88 L824.51 237.82 L825.58 237.74 L826.64 237.61 L827.71 237.44 L828.77 237.21 L829.83 236.89 L830.9 236.46 L831.96 235.88 L833.03 235.13 L834.09 234.16 L835.16 232.92 L836.22 231.37 L837.29 229.44 L838.35 227.09 L839.41 224.26 L840.48 220.91 L841.54 217 L842.61 212.51 L843.67 207.43 L844.74 201.78 L845.8 195.61 L846.87 188.99 L847.93 182.03 L848.99 174.84 L850.06 167.6 L851.12 160.48 L852.19 153.67 L853.25 147.37 L854.32 141.78 L855.38 137.08 L856.45 133.43 L857.51 130.95 L858.57 129.73 L859.64 129.81 L860.7 131.17 L861.77 133.76 L862.83 137.47 L863.9 142.16 L864.96 147.65 L866.03 153.74 L867.09 160.22 L868.15 166.87 L869.22 173.47 L870.28 179.83 L871.35 185.76 L872.41 191.11 L873.48 195.76 L874.54 199.62 L875.61 202.61 L876.67 204.69 L877.73 205.87 L878.8 206.15 L879.86 205.57 L880.93 204.17 L881.99 202.04 L883.06 199.26 L884.12 195.92 L885.19 192.13 L886.25 188 L887.31 183.67 L888.38 179.25 L889.44 174.88 L890.51 170.69 L891.57 166.79 L892.64 163.31 L893.7 160.35 L894.77 158 L895.83 156.33 L896.9 155.4 L897.95 155.23 L899.02 155.84 L900.08 157.2 L901.15 159.29 L902.21 162.05 L903.28 165.39 L904.34 169.24 L905.41 173.51 L906.48 178.07 L907.53 182.84 L908.6 187.7 L909.66 192.56 L910.73 197.35 L911.79 201.97 L912.86 206.36 L913.92 210.48 L914.99 214.29 L916.05 217.77 L917.11 220.9 L918.18 223.68 L919.24 226.12 L920.31 228.23 L921.37 230.05 L922.44 231.59 L923.5 232.88 L924.57 233.95 L925.63 234.82 L926.69 235.53 L927.76 236.1 L928.82 236.56 L929.89 236.91 L930.95 237.18 L932.02 237.4 L933.08 237.56 L934.15 237.68 L935.21 237.77 L936.27 237.83 L937.34 237.88 L938.4 237.92 L939.47 237.94 L940.53 237.96 L941.6 237.97 L942.66 237.98 L943.73 237.99 L944.79 237.99 L945.85 238 L946.92 238 L947.98 238 L949.05 238 L950.11 238 L951.18 238 L952.24 238 L953.31 238 L954.37 238 L955.44 238 L956.5 238 L957.56 238 L958.63 238 L959.69 238 L960.76 238 L961.82 238 L962.89 238 L963.95 238 L965.02 238 L966.08 238 L967.14 238 L968.21 238 L969.27 238 L970.34 238 L971.4 238 L972.47 238 L973.53 238 L974.6 238 L975.66 238 L976.72 238 L977.79 238 L978.85 238 L979.92 238 L980.98 238 L982.05 238 L983.11 238 L984.18 238 L985.24 238 L986.3 238 L987.37 238 L988.43 238 L989.5 238 L990.56 238 L991.63 238 L992.69 238 L993.76 238 L994.81 238 L995.88 238 L996.94 238 L998.01 238 L999.07 238 L1000.14 238 L1001.2 238 L1002.27 238 L1003.34 238 L1004.39 238 L1005.46 238 L1006.52 238 L1007.59 238 L1008.65 238 L1009.72 238 L1010.78 238 L1011.85 238 L1012.91 238 L1013.98 238 L1015.04 238 L1016.1 238 L1017.17 238 L1018.23 238 L1019.3 238 L1020.36 238 L1021.43 238 L1022.49 238 L1023.56 238 L1024.62 238 L1025.68 238 L1026.75 238 L1027.81 238 L1028.88 238 L1029.94 238 L1031.01 238 L1032.07 238 L1033.14 238 L1034.2 238 L1035.26 238 L1036.33 238 L1037.39 238 L1038.46 238 L1039.52 238 L1040.59 238 L1041.65 238 L1042.72 238 L1043.78 238 L1044.84 238 L1045.91 238 L1046.97 238 L1048.04 238 L1049.1 238 L1050.17 238 L1051.23 238 L1052.3 238 L1053.36 238 L1054.42 238 L1055.49 238 L1056.55 238 L1057.62 238 L1058.68 238 L1059.75 238 L1060.81 238 L1061.88 238 L1062.94 238 L1064 238 L1065.07 238 L1066.13 238 L1067.2 238 L1068.26 238 L1069.33 238 L1070.39 238 L1071.46 238 L1072.52 238 L1073.58 238 L1074.65 238 L1075.71 238 L1076.78 238 L1077.84 238 L1078.91 238 L1079.97 238 L1081.04 238 L1082.1 238 L1083.16 238 L1084.23 238 L1085.29 238 L1086.36 238 L1087.42 238 L1088.49 238 L1089.55 238 L1090.62 238 L1091.68 238 L1092.74 238 L1093.8 238 L1094.87 238 L1095.93 238 L1097 238" fill="none" fill-rule="evenodd" stroke="#192f41" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="import-group-155" aria-label="C · Response (a.u.)">
+  <g id="chromatography-text-156">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="328.2726168791743">c</tspan>
+    </text>
+  </g>
+  <text id="chromatography-text-157" x="34" y="328.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Response (a.u.)</text>
+  <g id="chromatography-connector-158">
+    <path d="M 47 528 L 52 528" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-159" x="43" y="532.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="chromatography-connector-160">
+    <path d="M 52 484.75 L 552 484.75" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-161">
+    <path d="M 47 484.75 L 52 484.75" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-162" x="43" y="489.3" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.2</text>
+  <g id="chromatography-connector-163">
+    <path d="M 52 441.5 L 552 441.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-164">
+    <path d="M 47 441.5 L 52 441.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-165" x="43" y="446.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.4</text>
+  <g id="chromatography-connector-166">
+    <path d="M 52 398.25 L 552 398.25" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-167">
+    <path d="M 47 398.25 L 52 398.25" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-168" x="43" y="402.8" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.6</text>
+  <g id="chromatography-connector-169">
+    <path d="M 52 355 L 552 355" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-170">
+    <path d="M 47 355 L 52 355" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-171" x="43" y="359.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.8</text>
+  <g id="chromatography-connector-172">
+    <path d="M 52 355 L 52 528" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-173">
+    <path d="M 52 528 L 552 528" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-174">
+    <path d="M 52 528 L 52 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-175" x="52" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5.4</text>
+  <g id="chromatography-connector-176">
+    <path d="M 151.9999999999999 528 L 151.9999999999999 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-177" x="151.9999999999999" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5.8</text>
+  <g id="chromatography-connector-178">
+    <path d="M 251.99999999999994 528 L 251.99999999999994 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-179" x="251.99999999999994" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6.2</text>
+  <g id="chromatography-connector-180">
+    <path d="M 351.99999999999983 528 L 351.99999999999983 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-181" x="351.99999999999983" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6.6</text>
+  <g id="chromatography-connector-182">
+    <path d="M 451.9999999999999 528 L 451.9999999999999 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-183" x="451.9999999999999" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">7</text>
+  <g id="chromatography-connector-184">
+    <path d="M 552 528 L 552 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-185" x="552" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">7.4</text>
+  <text id="chromatography-text-186" x="302" y="571.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Retention time (min)</text>
+  <path id="chromatography-shape-187" d="M52 527.85 L56.16 527.78 L60.34 527.68 L64.5 527.54 L68.66 527.35 L72.84 527.09 L77 526.74 L81.16 526.28 L85.33 525.68 L89.5 524.9 L93.66 523.89 L97.84 522.62 L102 521.02 L106.16 519.05 L110.34 516.65 L114.5 513.75 L118.67 510.29 L122.83 506.24 L127 501.53 L131.17 496.14 L135.34 490.06 L139.5 483.3 L143.66 475.88 L147.84 467.88 L152 459.37 L156.16 450.49 L160.33 441.38 L164.5 432.21 L168.67 423.2 L172.83 414.54 L177 406.46 L181.16 399.17 L185.34 392.89 L189.5 387.79 L193.67 384.03 L197.83 381.73 L202 380.95 L206.16 381.73 L210.34 384.03 L214.5 387.79 L218.67 392.89 L222.83 399.17 L227 406.46 L231.16 414.54 L235.34 423.2 L239.5 432.21 L243.66 441.38 L247.84 450.49 L252 459.37 L256.17 467.88 L260.33 475.88 L264.5 483.3 L268.66 490.06 L272.84 496.14 L277 501.53 L281.17 506.24 L285.33 510.29 L289.5 513.75 L293.66 516.65 L297.84 519.05 L302 521.02 L306.16 522.62 L310.33 523.89 L314.5 524.9 L318.66 525.68 L322.83 526.28 L327 526.74 L331.17 527.09 L335.33 527.35 L339.5 527.54 L343.67 527.68 L347.84 527.78 L352 527.85 L356.17 527.9 L360.34 527.93 L364.5 527.95 L368.66 527.97 L372.83 527.98 L377 527.99 L381.16 527.99 L385.33 527.99 L389.5 528 L393.67 528 L397.83 528 L402 528 L406.17 528 L410.34 528 L414.5 528 L418.67 528 L422.84 528 L427 528 L431.16 528 L435.33 528 L439.5 528 L443.66 528 L447.83 528 L452 528 L456.17 528 L460.33 528 L464.5 528 L468.67 528 L472.84 528 L477 528 L481.17 528 L485.34 528 L489.5 528 L493.66 528 L497.83 528 L502 528 L506.16 528 L510.33 528 L514.5 528 L518.66 528 L522.84 528 L527 528 L531.16 528 L535.34 528 L539.5 528 L543.66 528 L547.84 528 L552 528" fill="none" fill-rule="evenodd" stroke="#c34d32" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6.300000000000001 4.2" />
+  <path id="chromatography-shape-188" d="M52 528 L56.16 528 L60.34 528 L64.5 528 L68.66 528 L72.84 528 L77 528 L81.16 528 L85.33 528 L89.5 528 L93.66 528 L97.84 528 L102 528 L106.16 528 L110.34 528 L114.5 528 L118.67 528 L122.83 528 L127 528 L131.17 528 L135.34 528 L139.5 528 L143.66 528 L147.84 528 L152 528 L156.16 528 L160.33 527.99 L164.5 527.99 L168.67 527.99 L172.83 527.98 L177 527.97 L181.16 527.96 L185.34 527.94 L189.5 527.92 L193.67 527.89 L197.83 527.84 L202 527.78 L206.16 527.7 L210.34 527.59 L214.5 527.45 L218.67 527.26 L222.83 527.02 L227 526.71 L231.16 526.32 L235.34 525.82 L239.5 525.2 L243.66 524.43 L247.84 523.49 L252 522.35 L256.17 520.98 L260.33 519.34 L264.5 517.41 L268.66 515.16 L272.84 512.56 L277 509.58 L281.17 506.21 L285.33 502.43 L289.5 498.23 L293.66 493.64 L297.84 488.66 L302 483.32 L306.16 477.68 L310.33 471.78 L314.5 465.71 L318.66 459.55 L322.83 453.39 L327 447.34 L331.17 441.52 L335.33 436.03 L339.5 430.99 L343.67 426.51 L347.84 422.69 L352 419.63 L356.17 417.38 L360.34 416.01 L364.5 415.55 L368.66 416.01 L372.83 417.38 L377 419.63 L381.16 422.69 L385.33 426.51 L389.5 430.99 L393.67 436.03 L397.83 441.52 L402 447.34 L406.17 453.39 L410.34 459.55 L414.5 465.71 L418.67 471.78 L422.84 477.68 L427 483.32 L431.16 488.66 L435.33 493.64 L439.5 498.23 L443.66 502.43 L447.83 506.21 L452 509.58 L456.17 512.56 L460.33 515.16 L464.5 517.41 L468.67 519.34 L472.84 520.98 L477 522.35 L481.17 523.49 L485.34 524.43 L489.5 525.2 L493.66 525.82 L497.83 526.32 L502 526.71 L506.16 527.02 L510.33 527.26 L514.5 527.45 L518.66 527.59 L522.84 527.7 L527 527.78 L531.16 527.84 L535.34 527.89 L539.5 527.92 L543.66 527.94 L547.84 527.96 L552 527.97" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6.300000000000001 4.2" />
+  <path id="chromatography-shape-189" d="M52 527.85 L56.16 527.77 L60.34 527.68 L64.5 527.54 L68.66 527.35 L72.84 527.09 L77 526.74 L81.16 526.28 L85.33 525.68 L89.5 524.9 L93.66 523.89 L97.84 522.62 L102 521.02 L106.16 519.05 L110.34 516.65 L114.5 513.75 L118.67 510.29 L122.83 506.23 L127 501.53 L131.17 496.14 L135.34 490.06 L139.5 483.3 L143.66 475.88 L147.84 467.88 L152 459.37 L156.16 450.48 L160.33 441.37 L164.5 432.21 L168.67 423.18 L172.83 414.52 L177 406.43 L181.16 399.13 L185.34 392.83 L189.5 387.71 L193.67 383.92 L197.83 381.57 L202 380.73 L206.16 381.43 L210.34 383.62 L214.5 387.24 L218.67 392.15 L222.83 398.19 L227 405.17 L231.16 412.85 L235.34 421.02 L239.5 429.41 L243.66 437.81 L247.84 445.98 L252 453.72 L256.17 460.85 L260.33 467.22 L264.5 472.71 L268.66 477.22 L272.84 480.7 L277 483.11 L281.17 484.44 L285.33 484.72 L289.5 483.98 L293.66 482.29 L297.84 479.71 L302 476.35 L306.16 472.3 L310.33 467.67 L314.5 462.61 L318.66 457.23 L322.83 451.67 L327 446.09 L331.17 440.61 L335.33 435.37 L339.5 430.53 L343.67 426.19 L347.84 422.47 L352 419.47 L356.17 417.27 L360.34 415.94 L364.5 415.5 L368.66 415.98 L372.83 417.36 L377 419.61 L381.16 422.69 L385.33 426.51 L389.5 430.99 L393.67 436.03 L397.83 441.51 L402 447.34 L406.17 453.39 L410.34 459.55 L414.5 465.71 L418.67 471.78 L422.84 477.68 L427 483.32 L431.16 488.66 L435.33 493.64 L439.5 498.23 L443.66 502.43 L447.83 506.21 L452 509.58 L456.17 512.56 L460.33 515.16 L464.5 517.41 L468.67 519.34 L472.84 520.98 L477 522.35 L481.17 523.49 L485.34 524.43 L489.5 525.2 L493.66 525.82 L497.83 526.32 L502 526.71 L506.16 527.02 L510.33 527.26 L514.5 527.45 L518.66 527.59 L522.84 527.7 L527 527.78 L531.16 527.84 L535.34 527.89 L539.5 527.92 L543.66 527.94 L547.84 527.96 L552 527.97" fill="none" fill-rule="evenodd" stroke="#192f41" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="import-group-189" aria-label="D · Peak area A (a.u. min)">
+  <g id="chromatography-text-190">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="614" y="328.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="chromatography-text-191" x="637" y="328.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Peak area A (a.u. min)</text>
+  <g id="chromatography-connector-192">
+    <path d="M 650 528 L 655 528" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-193" x="646" y="532.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="chromatography-connector-194">
+    <path d="M 655 484.75 L 1097 484.75" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-195">
+    <path d="M 650 484.75 L 655 484.75" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-196" x="646" y="489.3" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.2</text>
+  <g id="chromatography-connector-197">
+    <path d="M 655 441.5 L 1097 441.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-198">
+    <path d="M 650 441.5 L 655 441.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-199" x="646" y="446.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.4</text>
+  <g id="chromatography-connector-200">
+    <path d="M 655 398.25 L 1097 398.25" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-201">
+    <path d="M 650 398.25 L 655 398.25" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-202" x="646" y="402.8" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.6</text>
+  <g id="chromatography-connector-203">
+    <path d="M 655 355 L 1097 355" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-204">
+    <path d="M 650 355 L 655 355" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-205" x="646" y="359.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.8</text>
+  <g id="chromatography-connector-206">
+    <path d="M 655 355 L 655 528" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-207">
+    <path d="M 655 528 L 1097 528" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="chromatography-connector-208">
+    <path d="M 655 528 L 655 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-209" x="655" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="chromatography-connector-210">
+    <path d="M 743.4 528 L 743.4 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-211" x="743.4" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="chromatography-connector-212">
+    <path d="M 831.8 528 L 831.8 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-213" x="831.8" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="chromatography-connector-214">
+    <path d="M 920.2 528 L 920.2 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-215" x="920.2" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <g id="chromatography-connector-216">
+    <path d="M 1008.6 528 L 1008.6 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-217" x="1008.6" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="chromatography-connector-218">
+    <path d="M 1097 528 L 1097 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="chromatography-text-219" x="1097" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <text id="chromatography-text-220" x="876" y="571.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Concentration (µM)</text>
+  <path id="chromatography-shape-221" d="M655 528 L1097 370.14" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="chromatography-shape-222">
+    <ellipse cx="655" cy="528" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-223">
+    <ellipse cx="699.2" cy="509.85412317738735" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-224">
+    <ellipse cx="743.4" cy="498.39140247532407" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-225">
+    <ellipse cx="787.6" cy="481.3663332178262" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-226">
+    <ellipse cx="831.8" cy="462.28761535001235" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-227">
+    <ellipse cx="876" cy="450.4804847827579" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-228">
+    <ellipse cx="920.2" cy="434.6749067222111" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-229">
+    <ellipse cx="964.4" cy="414.9256239119718" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-230">
+    <ellipse cx="1008.6" cy="402.45710910674586" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-231">
+    <ellipse cx="1052.8" cy="387.87256190537255" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="chromatography-shape-232">
+    <ellipse cx="1097" cy="367.7684070743618" rx="4" ry="4" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  </g>
+</svg>

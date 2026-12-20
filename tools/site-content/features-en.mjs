@@ -44,8 +44,8 @@ export default {
   drawSteps: [
     ['183 mm', 'Choose the print width, panel sequence and type sizes, such as 7 pt axis labels and bold 8 pt panel letters.'],
     ['measurements.csv', 'Read the measurements with a workspace script. Draw the curve, uncertainty band and labels as separate elements.'],
-    ['mean.svg', 'Save the grouped SVG in the workspace and include its source link in the final reply.'],
-    ['Open figure', 'Select an axis label or curve in the editor. Later redraws can use the same source path.'],
+    ['mean.svg', 'Export a layered SVG from the project board and link it in the final reply.'],
+    ['Open figure', 'Select an axis label or curve in the editor. Reopen the project board for later edits.'],
   ],
   workshopTitle: '25-source search, manuscript workflow, talks & migration',
   workshopLead: 'Connect 17 /jds-* commands and Research Workshop into one local workflow spanning search, manuscript audits, offline Word, defense talks, open skills, and resumable project transfers.',

@@ -11,7 +11,7 @@ export const RESEARCH_MODE_OPTIONS = [
   {
     id: 'auto',
     title: '自动感知',
-    desc: '项目具有文献库与绘图库时自动启用科研 Harness，普通项目保持休眠',
+    desc: '项目包含已入库文献时自动启用科研 Harness，普通项目保持休眠',
   },
   {
     id: 'on',
@@ -29,7 +29,7 @@ export const SETTINGS_RESEARCH_MODE_OPTIONS = [
   {
     id: 'auto',
     title: '自动感知',
-    desc: '项目具有文献库与绘图库时自动启用科研 Harness，普通项目保持休眠',
+    desc: '项目包含已入库文献时自动启用科研 Harness，普通项目保持休眠',
   },
   {
     id: 'on',

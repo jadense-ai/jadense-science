@@ -1,0 +1,139 @@
+{
+  "id": "conf-osdi-2026-main",
+  "name": "OSDI 2026",
+  "stage": "review",
+  "scope": "OSDI 2026 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 84.71,
+    "double": 177.8
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "review",
+    "notes": "本届禁止全部或大部分由 AI 生成的论文，编辑辅助条款没有单独授权图像生成。"
+  },
+  "notes": [
+    "正文图表计入送审稿 12 页上限，黑白打印时无需放大也应清晰。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.usenix.org/conference/osdi26/call-for-papers",
+      "scope": "Author instructions · 主会论文 / formatting / AI policy"
+    },
+    {
+      "url": "https://files.usenix.org/s3fs-public/usenix2019_v3.sty",
+      "scope": "USENIX LaTeX style · textwidth / columnsep"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "review",
+      "appliesTo": "OSDI 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "US Letter 双栏。版心 7 in、栏距 0.33 in，单栏 (7 − 0.33) × 25.4 / 2 mm",
+      "details": {
+        "single": 84.71,
+        "double": 177.8
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": "review",
+      "appliesTo": "OSDI 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 84.71
+        },
+        "double": {
+          "max": 177.8
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "accessibility",
+      "stage": "review",
+      "appliesTo": "OSDI 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": "正文图表",
+      "details": {
+        "grayscale": true
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "OSDI 2026 · 主会论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "正文图表计入送审稿 12 页上限，黑白打印时无需放大也应清晰。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review"
+      ],
+      "appliesTo": "OSDI 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "review",
+        "notes": "本届禁止全部或大部分由 AI 生成的论文，编辑辅助条款没有单独授权图像生成。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "series": "osdi",
+  "year": 2026,
+  "track": "主会论文",
+  "stages": [
+    "review"
+  ],
+  "widthRangeMm": {
+    "single": {
+      "max": 84.71
+    },
+    "double": {
+      "max": 177.8
+    }
+  }
+}

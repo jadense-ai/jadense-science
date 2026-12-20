@@ -1,0 +1,80 @@
+{
+  "id": "psychological-science",
+  "name": "Psychological Science",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Psychological Science · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "修回时另交匿名图件文件。接收稿中图应嵌入讨论位置附近，图注紧随其下。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.psychologicalscience.org/publications/psychological_science/ps-submissions",
+      "scope": "Preparation of Graphics"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Science · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "修回时另交匿名图件文件。接收稿中图应嵌入讨论位置附近，图注紧随其下。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Science · 正文科研图",
+      "level": "required",
+      "condition": "接收稿",
+      "details": {
+        "position": "below"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

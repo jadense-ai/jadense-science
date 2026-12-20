@@ -1,0 +1,185 @@
+{
+  "id": "analytical-chemistry",
+  "name": "Analytical Chemistry",
+  "stage": "final",
+  "scope": "Analytical Chemistry · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": [
+      "Helvetica",
+      "Arial"
+    ],
+    "fontPt": {
+      "min": 4.5,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.5,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "byType": {
+      "lineArt": 1200,
+      "grayscale": 600,
+      "color": 300
+    }
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "restricted",
+    "notes": "不得用生成式工具伪造、修改或增强研究结果图，也不得制作目录图。研究方法中的 AI 使用须完整说明。获准的示意图在图注和稿件披露工具、版本、用途与影响范围。"
+  },
+  "notes": [
+    "单栏和双栏均为允许范围，请手动选择范围内的实际宽度。图注必须能独立说明图意。封面和目录图另查专规。"
+  ],
+  "sources": [
+    {
+      "url": "https://researcher-resources.acs.org/publish/author_guidelines?coden=ancham",
+      "scope": "Appendix 2 · Preparing Graphics · Resolution / Size"
+    },
+    {
+      "url": "https://researcher-resources.acs.org/publish/aipolicy",
+      "scope": "ACS · Use of AI by Authors / Required Disclosures / ToC Graphics"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "widthRangeMm",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "required",
+      "condition": "按 72 pt/in 换算。单栏不超过 240 pt，双栏 300–504 pt",
+      "details": {
+        "single": {
+          "max": 84.67
+        },
+        "double": {
+          "min": 105.83,
+          "max": 177.8
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "heightWithCaptionMm",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "required",
+      "condition": "660 pt 含图注，每行图注预留 12 pt",
+      "details": 232.83,
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "recommended",
+      "condition": "最终印刷尺寸",
+      "details": {
+        "min": 4.5,
+        "max": null,
+        "default": null
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "min": 0.5,
+        "max": null
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": [
+        "Helvetica",
+        "Arial"
+      ],
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "required",
+      "condition": "黑白线稿、灰度和彩色位图分别检查",
+      "details": {
+        "photographMinDpi": null,
+        "byType": {
+          "lineArt": 1200,
+          "grayscale": 600,
+          "color": 300
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "单栏和双栏均为允许范围，请手动选择范围内的实际宽度。图注必须能独立说明图意。封面和目录图另查专规。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "final",
+      "appliesTo": "Analytical Chemistry · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "restricted",
+        "notes": "不得用生成式工具伪造、修改或增强研究结果图，也不得制作目录图。研究方法中的 AI 使用须完整说明。获准的示意图在图注和稿件披露工具、版本、用途与影响范围。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "widthRangeMm": {
+    "single": {
+      "max": 84.67
+    },
+    "double": {
+      "min": 105.83,
+      "max": 177.8
+    }
+  },
+  "heightWithCaptionMm": 232.83
+}

@@ -1,0 +1,302 @@
+{
+  "id": "applied-physics-letters",
+  "name": "Applied Physics Letters",
+  "stage": "初投合并PDF，录用后另有生产文件规范",
+  "scope": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+  "columnWidthsMm": {
+    "single": 85,
+    "double": 170
+  },
+  "maxHeightMm": 211,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": 8,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.5,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "lineArtBW": {
+      "value": 600,
+      "level": "required",
+      "mode": "1-bit bitmap"
+    },
+    "halftone": {
+      "value": 264,
+      "level": "required",
+      "mode": "grayscale"
+    },
+    "combination": {
+      "value": 600,
+      "level": "required",
+      "mode": "grayscale"
+    },
+    "colorOnline": {
+      "value": 300,
+      "level": "required",
+      "mode": "RGB"
+    },
+    "productionPDF": {
+      "shadedOrPhotographic": {
+        "value": 600,
+        "unit": "ppi",
+        "level": "required"
+      },
+      "unshadedLineArt": {
+        "value": 1200,
+        "unit": "ppi",
+        "level": "recommended"
+      }
+    }
+  },
+  "formats": {
+    "accepted": [
+      "SVG",
+      "EPS",
+      "PS",
+      "TIFF",
+      "PDF",
+      "JPEG",
+      "PNG"
+    ],
+    "productionPreferred": [
+      "PS",
+      "EPS",
+      "TIFF"
+    ],
+    "colorOnline": [
+      "TIFF",
+      "PS",
+      "EPS"
+    ],
+    "productionPDF": "无法生成优先格式时有条件接受，须嵌入字体"
+  },
+  "panelLabels": {
+    "pattern": "(a), (b), (c)",
+    "case": "lowercase",
+    "level": "required",
+    "position": null,
+    "fontPt": null
+  },
+  "aiImagePolicy": {
+    "scope": "AIP Publishing通则",
+    "status": "restricted",
+    "prohibited": [
+      "生成或篡改原始研究数据和结果",
+      "改变原图准确性或含义的调整"
+    ],
+    "required": "可能影响研究发现或结论的AI图像分析应在方法部分披露工具名称、版本、厂商、用途和原因。保留原始图像及数据供核查。",
+    "illustrationOnly": null
+  },
+  "notes": [
+    "APL建议最多5幅图，允许将逻辑相关且清晰的内容组合为多面板图。",
+    "初投须提交带图的单一稿件PDF，无需单独上传图源。",
+    "出版须提供视觉内容替代文本。",
+    "所有图中文字建议嵌入字体。",
+    "尺寸采用官方公制原值，原网页英制与公制标注存在轻微换算差异。",
+    "常规半色调264 dpi与录用后PDF照片600 ppi适用条件不同。"
+  ],
+  "sources": [
+    {
+      "scope": "AIP通用制图指南及APL专规",
+      "url": "https://pubs.aip.org/pages/author-instructions/"
+    },
+    {
+      "scope": "AIP生成式AI政策",
+      "url": "https://publishing.aip.org/resources/researchers/policies-and-ethics/ai-policy/"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "single": {
+          "max": 85
+        },
+        "double": {
+          "max": 170
+        },
+        "level": "required"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "value": 211,
+        "level": "recommended"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "recommended",
+      "condition": "最终尺寸下的图例及标签",
+      "details": {
+        "min": 8,
+        "level": "recommended",
+        "condition": "最终尺寸下的图例及标签"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "min": 0.5,
+        "level": "required"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "lineArtBW": {
+          "value": 600,
+          "level": "required",
+          "mode": "1-bit bitmap"
+        },
+        "halftone": {
+          "value": 264,
+          "level": "required",
+          "mode": "grayscale"
+        },
+        "combination": {
+          "value": 600,
+          "level": "required",
+          "mode": "grayscale"
+        },
+        "colorOnline": {
+          "value": 300,
+          "level": "required",
+          "mode": "RGB"
+        },
+        "productionPDF": {
+          "shadedOrPhotographic": {
+            "value": 600,
+            "unit": "ppi",
+            "level": "required"
+          },
+          "unshadedLineArt": {
+            "value": 1200,
+            "unit": "ppi",
+            "level": "recommended"
+          }
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "accepted": [
+          "SVG",
+          "EPS",
+          "PS",
+          "TIFF",
+          "PDF",
+          "JPEG",
+          "PNG"
+        ],
+        "productionPreferred": [
+          "PS",
+          "EPS",
+          "TIFF"
+        ],
+        "colorOnline": [
+          "TIFF",
+          "PS",
+          "EPS"
+        ],
+        "productionPDF": "无法生成优先格式时有条件接受，须嵌入字体"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "pattern": "(a), (b), (c)",
+        "case": "lowercase",
+        "level": "required",
+        "position": null,
+        "fontPt": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "初投合并PDF，录用后另有生产文件规范",
+      "appliesTo": "AIP Publishing通用制图指南的非JMP期刊规则，叠加APL专用投稿要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "scope": "AIP Publishing通则",
+        "status": "restricted",
+        "prohibited": [
+          "生成或篡改原始研究数据和结果",
+          "改变原图准确性或含义的调整"
+        ],
+        "required": "可能影响研究发现或结论的AI图像分析应在方法部分披露工具名称、版本、厂商、用途和原因。保留原始图像及数据供核查。",
+        "illustrationOnly": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ]
+}

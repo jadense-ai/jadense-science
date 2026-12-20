@@ -1,0 +1,156 @@
+{
+  "id": "acta-automatica-sinica",
+  "name": "自动化学报",
+  "stage": "final",
+  "scope": "自动化学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": 80,
+    "double": 160
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": [
+      "Times New Roman"
+    ],
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": 8
+    },
+    "panelLabelPt": null,
+    "cjkFamily": "SimSun"
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "byType": {
+      "grayscale": 600
+    }
+  },
+  "formats": {
+    "requiredOneOf": [
+      "EPS"
+    ],
+    "colorMode": "grayscale",
+    "sourceFiles": true
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "定稿图采用灰度 EPS 并随附原文件。实线 1 px 以上，虚线和点画线 3 px 以上，按原图核查。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.aas.net.cn/news/lunwenmoban.htm",
+      "scope": "论文模板 · 说明 / 图片格式"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "recommended",
+      "condition": "定稿常用单栏 8 cm、通栏 16 cm",
+      "details": {
+        "single": 80,
+        "double": 160
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "required",
+      "condition": "英文标注",
+      "details": [
+        "Times New Roman"
+      ],
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "required",
+      "condition": "中文标注",
+      "details": {
+        "cjk": "宋体"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "default": 8
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "required",
+      "condition": "定稿灰度图",
+      "details": {
+        "photographMinDpi": null,
+        "byType": {
+          "grayscale": 600
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredOneOf": [
+          "EPS"
+        ],
+        "colorMode": "grayscale",
+        "sourceFiles": true
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "自动化学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "定稿图采用灰度 EPS 并随附原文件。实线 1 px 以上，虚线和点画线 3 px 以上，按原图核查。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

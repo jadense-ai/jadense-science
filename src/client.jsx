@@ -5,7 +5,6 @@ import { AccountLoginDialog } from './account-login.jsx'
 import { ResearchPanel } from './sidebar.jsx'
 import { ToolsSettings } from './tools-settings.jsx'
 import { HelpPanel } from './help-panel.jsx'
-import { flushFigureForEditing, prepareFigureForChat } from './plotfig-continue.js'
 import {
   HelpCircleIcon,
   HelpGuideIcon,
@@ -40,11 +39,9 @@ import { installFigureLinks } from './plotfig-link.js'
 import { LiteratureToolView, ScholarToolView } from './tool-views.jsx'
 import { notifyPlotfigConfigChanged, PlotfigByokSettings } from './plotfig-settings.jsx'
 import {
-  PLOTFIG_CANVAS_UPDATED_EVENT,
   PlotfigNavIcon,
   PlotfigToolView,
   PlotfigTurnAssets,
-  publishPlotfigFocus,
 } from './plotfig-composer.jsx'
 import {
   PLOTFIG_PANEL_ID,
@@ -234,11 +231,11 @@ function AccountSection({ accountCall, researchCall, onOpenWorkspace, onOpenLibr
   const [revision, bump] = useState(0)
   const mounted = useRef(false)
 
-  const act = useCallback(async method => {
+  const act = useCallback(async (method, input) => {
     setBusy(true)
     setError('')
     try {
-      const next = await accountCall(method)
+      const next = await accountCall(method, input)
       if (!mounted.current) return
       setState(next)
       if (method === 'status') bump(n => n + 1)
@@ -342,7 +339,7 @@ function AccountSection({ accountCall, researchCall, onOpenWorkspace, onOpenLibr
               className="jds-account-action-btn"
               disabled={busy}
               aria-busy={busy || undefined}
-              onClick={() => act('status')}
+              onClick={() => act('status', { refreshModels: true })}
             >
               {busy && <SettingSpinnerIcon size={13} />}
               <span>刷新</span>
@@ -463,6 +460,7 @@ export function apply(ctx) {
   let layoutRef = getSvc(ctx, 'layout') ?? null
   let uiWorkspaceRef = getSvc(ctx, 'uiWorkspace') ?? null
   let sidebarRightRef = getSvc(ctx, 'sidebarRight') ?? null
+  let lastPlotSession = null
   let uiSettingsRef = getSvc(ctx, 'uiSettings') ?? null
   let initialLibraryTarget = null
   let initialPlotfigTarget = null
@@ -525,32 +523,6 @@ export function apply(ctx) {
     selectMainPanel(PLOTFIG_PANEL_ID)
   }
 
-  const openPlotfigEditor = async (target = null, element = null) => {
-    if (target?.figureId && !target?.legacy) {
-      await continueFigure({
-        figureId: target.figureId,
-        itemId: target.itemId || target.figureId,
-        title: target.title || '',
-        target: target.target || (target.sessionId ? 'session' : 'current'),
-        sessionId: target.sessionId || null,
-        element,
-      })
-      return
-    }
-    if (target) publishPlotfigFocus({ ...target, autoFit: true })
-    await ensureConversationOnScreen()
-    const sr = sidebarRightRef
-    if (sr) {
-      try {
-        openSidebarTab(sr, PLOTFIG_TAB_KIND, element)
-      } catch {
-        setTimeout(() => {
-          try { openSidebarTab(sidebarRightRef, PLOTFIG_TAB_KIND, null) } catch { /* ignore */ }
-        }, 60)
-      }
-    }
-  }
-
   const getMountedSessionId = () => {
     try {
       return sidebarRightRef?.mounted?.getSnapshot?.() || null
@@ -594,98 +566,6 @@ export function apply(ctx) {
       timer = setTimeout(() => finish(null), timeoutMs)
       check()
     })
-
-  /**
-   * 在指定去向继续编辑插图资产：切换（或新建）会话 → 挂载资产到该会话画布 → 开启会话绘图模式 →
-   * 打开右侧「科研绘图」标签页并聚焦。原对话不可用时提示并提供「改为在新对话继续」。
-   */
-  const continueFigure = async ({ figureId, itemId = null, title = '', target = 'new', sessionId = null, element = null } = {}) => {
-    if (!figureId) return false
-    try {
-      await flushFigureForEditing(figureId, itemId)
-    } catch (e) {
-      showToast({ id: 'plotfig-continue', tone: 'error', text: e.message })
-      return false
-    }
-    if (layoutRef?.panelInfo?.getSnapshot?.()?.activePanelId != null) {
-      selectMainPanel(null)
-      await new Promise(r => setTimeout(r, 35))
-    }
-
-    let mode = target
-    let resolvedSessionId = null
-    const mounted = getMountedSessionId()
-    if (mode === 'session' && sessionId && mounted === sessionId) {
-      resolvedSessionId = mounted
-    } else if (mode === 'session' && sessionId) {
-      if (typeof uiWorkspaceRef?.openSession === 'function') {
-        try {
-          uiWorkspaceRef.openSession(sessionId)
-          resolvedSessionId = await waitForMountedSession(id => id === sessionId)
-        } catch {
-          resolvedSessionId = null
-        }
-      }
-      if (!resolvedSessionId) {
-        showToast({
-          id: 'plotfig-continue',
-          tone: 'error',
-          text: '无法打开该插图的原对话（可能已被删除或宿主不支持跳转）。',
-          persistent: true,
-          actions: [
-            createNavigateAction('改为在新对话继续', () => {
-              void continueFigure({ figureId, itemId, title, target: 'new', element })
-            }),
-          ],
-        })
-        return false
-      }
-    } else if (mode === 'current') {
-      resolvedSessionId = mounted
-      if (!resolvedSessionId) mode = 'new'
-    }
-
-    if (!resolvedSessionId) {
-      try {
-        const workspaces = getSvc(ctx, 'workspaces')?.list?.getSnapshot?.()?.items || []
-        const workspace = workspaces.find(w => w.sessionIds?.includes(mounted)) || (workspaces.length === 1 ? workspaces[0] : null)
-        if (workspace && typeof uiWorkspaceRef?.openWorkspace === 'function') {
-          // DSH 的新对话可以复用空白会话，使用宿主实际选中的 ID 等待右栏挂载。
-          let openedId
-          await uiWorkspaceRef.openWorkspace(workspace.workspaceId, id => { openedId = id })
-          if (openedId) resolvedSessionId = await waitForMountedSession(id => id === openedId)
-        } else if (typeof uiWorkspaceRef?.startSession === 'function') {
-          uiWorkspaceRef.startSession()
-          resolvedSessionId = await waitForMountedSession(id => Boolean(id) && id !== mounted)
-        } else {
-          showToast({ id: 'plotfig-continue', tone: 'error', text: '当前宿主不支持新建对话，请先手动打开一个对话。' })
-          return false
-        }
-      } catch {
-        // 宿主拒绝或取消打开时，只保留绘图库里的原图。
-      }
-      if (!resolvedSessionId) {
-        showToast({ id: 'plotfig-continue', tone: 'error', text: '新对话未能就绪，请稍后重试。' })
-        return false
-      }
-    }
-
-    try {
-      const { attached, source } = await prepareFigureForChat(researchCall, resolvedSessionId, figureId, itemId)
-      publishPlotfigFocus({ canvasId: attached.canvasId, itemId: attached.focusItemId || itemId || figureId, autoFit: true })
-      window.dispatchEvent(new CustomEvent(PLOTFIG_CANVAS_UPDATED_EVENT, { detail: { canvasId: attached.canvasId } }))
-      openSidebarTab(sidebarRightRef, PLOTFIG_TAB_KIND, element)
-      showToast({
-        id: 'plotfig-continue',
-        tone: 'success',
-        text: `已在对话中打开《${title || source.title || '插图'}》，续改源稿为 ${source.filePath}`,
-      })
-      return true
-    } catch (e) {
-      showToast({ id: 'plotfig-continue', tone: 'error', text: e?.message || '关联插图失败' })
-      return false
-    }
-  }
 
   const openByokSettings = async () => {
     try {
@@ -815,9 +695,14 @@ export function apply(ctx) {
     openSidebarTab(sidebarRight, LIBRARY_TAB_KIND, element)
   }
 
-  const openPlotfigTab = (sidebarRight, element, target = null) => {
-    if (target) publishPlotfigFocus(target)
-    openSidebarTab(sidebarRight, PLOTFIG_TAB_KIND, element)
+  async function openFigureStudio(target = {}) {
+    await ensureConversationOnScreen()
+    const sessionId = getMountedSessionId() || await waitForMountedSession(Boolean)
+    if (!sessionId || !sidebarRightRef?.openTab) {
+      showToast({ id: 'plotfig-open', tone: 'error', text: '请在本地工作区打开对话，再进入科研绘图。' })
+      return
+    }
+    sidebarRightRef.openTab(PLOTFIG_TAB_KIND, { params: { ...target, jumpSeq: Date.now() } })
   }
 
   const openMigratedWorkspace = workspaceId => {
@@ -879,7 +764,7 @@ export function apply(ctx) {
     }),
   }, LibraryMainPage))
 
-  // 注册左侧导航栏与中央全屏主视图：绘图库（跨会话可编辑插图与分层画板记录库）
+  // 注册左侧导航栏与中央全屏主视图：绘图库（项目画板与只读旧版插图）
   ctx.slots.inject('sidebar.panellist', () => ctx.slots.register({
     name: 'sidebar.panellist',
     id: PLOTFIG_PANEL_ID,
@@ -893,10 +778,9 @@ export function apply(ctx) {
     inject: () => ({
       researchCall,
       initialTarget: initialPlotfigTarget,
-      onOpenPlotfigEditor: (target, el) => { void openPlotfigEditor(target, el) },
-      onContinueFigure: options => { void continueFigure(options) },
-      getMountedSessionId,
-      onOpenSettings: openByokSettings,
+      onClosePreview: () => { initialPlotfigTarget = null },
+      onOpenStudio: openFigureStudio,
+      getStudioSessionId: () => getMountedSessionId() || lastPlotSession,
     }),
   }, PlotfigMainPage))
 
@@ -921,17 +805,10 @@ export function apply(ctx) {
     }),
   }, LiteratureToolView))
 
-  for (const plotToolName of ['jadense_plotfig_generate', 'jadense_plotfig_canvas']) {
-    ctx.slots.inject('tool.call.toolview', () => ctx.slots.register({
-      name: 'tool.call.toolview',
-      key: plotToolName,
-      inject: sessionId => ({
-        sessionId,
-        toolName: plotToolName,
-        onOpenPlotfigMain: openPlotfigMain,
-      }),
-    }, PlotfigToolView))
-  }
+  ctx.slots.inject('tool.call.toolview', () => ctx.slots.register({
+    name: 'tool.call.toolview',
+    key: 'jadense_plotfig_generate',
+  }, PlotfigToolView))
 
   ctx.slots.inject('conversation.chat.turnTail', () => ctx.slots.register({
     name: 'conversation.chat.turnTail',
@@ -940,21 +817,11 @@ export function apply(ctx) {
     inject: sessionId => ({ sessionId, researchCall }),
   }, PlotfigTurnAssets))
 
-  let figureNavigation = 0
-  ctx.effect(() => installFigureLinks(async (figureId, element) => {
-    const request = ++figureNavigation
-    const sessionId = getMountedSessionId()
-    try {
-      const target = await researchCall('plotfig', { action: 'locateFigure', sessionId, figureId })
-      if (request !== figureNavigation || sessionId !== getMountedSessionId()) return
-      if (target.canvasId) openPlotfigTab(sidebarRightRef, element, { ...target, autoFit: true })
-      else openPlotfigMain(target)
-    } catch (error) {
-      if (request === figureNavigation && sessionId === getMountedSessionId()) {
-        showToast({ id: 'plotfig-open', tone: 'error', text: error.message || '无法打开插图。' })
-      }
-    }
-  }))
+  // Historical result links open the archive even if the original session is gone.
+  ctx.effect(() => installFigureLinks(
+    itemId => openPlotfigMain({ itemId }),
+    target => { void openFigureStudio(target) },
+  ))
 
   // 注册原生文档预览器顶栏「学术阅读」一键升维按钮（仅对 .pdf 生效）
   ctx.slots.inject('sidebar.right.tab.document.actions', () => ctx.slots.register({
@@ -1016,7 +883,14 @@ export function apply(ctx) {
     if (sidebarRight) {
       sub.effect(() => {
         sidebarRightRef = sidebarRight
-        return () => { if (sidebarRightRef === sidebarRight) sidebarRightRef = null }
+        // The host unmounts the conversation while a main panel is visible.
+        const remember = () => { lastPlotSession = getMountedSessionId() || lastPlotSession }
+        remember()
+        const unsubscribe = sidebarRight.mounted?.subscribe?.(remember)
+        return () => {
+          unsubscribe?.()
+          if (sidebarRightRef === sidebarRight) sidebarRightRef = null
+        }
       })
     }
 
@@ -1045,7 +919,7 @@ export function apply(ctx) {
           id: 'jadense-plotfig',
           order: 59.5,
           title: () => '科研绘图',
-          description: () => '进入无限画布微调可编辑科研插图图层、尺寸与多格式导出',
+          description: () => '用 jds-figure 规划、绘制和续改项目插图，检查期刊规范并导出成图',
           icon: PlotfigGuideIcon,
         }],
       }))
@@ -1108,7 +982,6 @@ export function apply(ctx) {
         sessionId,
         researchCall,
         onOpenPlotfigMain: target => openPlotfigMain(target),
-        onOpenSettings: openByokSettings,
       }),
     }, PlotfigSidebarTab)))
 
@@ -1177,7 +1050,7 @@ export function apply(ctx) {
       inject: () => ({
         openResearchTab: element => openResearchTab(sidebarRight, element),
         openLibraryTab: element => openLibraryTab(sidebarRight, element),
-        openPlotfigTab: element => openPlotfigTab(sidebarRight, element),
+        openPlotfigTab: element => openSidebarTab(sidebarRight, PLOTFIG_TAB_KIND, element),
         openHelpTab: element => openHelpTab(sidebarRight, element),
       }),
     }, SessionHeaderUtility)))

@@ -49,7 +49,7 @@ export function renderFeatures(context) {
   ${renderFigureIndex(context)}
   <section class="ft-part fg-wrap" id="workspace-plots">
     ${title(copy.figuresTitle, copy.figuresLead)}
-    <div class="ft-data"><a href="${screenshot('figure-editor.png')}" data-lightbox data-caption="${h(copy.figuresTitle)}"><img loading="lazy" src="${screenshot('figure-editor.png')}" alt="${lang === 'en' ? 'DSH figure editor with a selected artboard and editable layers' : '科研绘图编辑台中的画板、工具栏和可编辑图层'}"></a>
+    <div class="ft-data"><a href="${screenshot('figure-editor.png')}" data-lightbox data-caption="${h(copy.figuresTitle)}"><img loading="lazy" src="${screenshot('figure-editor.png')}" alt="${lang === 'en' ? 'jds-figure Studio with a single page, board selector and layer inspector' : 'jds-figure 工作台中的单页画板、图件选择和图层检查器'}"></a>
       <ol>${copy.drawSteps.map(([code,body]) => `<li><code>${h(code)}</code><p>${h(body)}</p></li>`).join('')}</ol>
     </div>
   </section>

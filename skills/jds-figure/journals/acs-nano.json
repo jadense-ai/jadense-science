@@ -1,0 +1,315 @@
+{
+  "id": "acs-nano",
+  "name": "ACS Nano",
+  "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+  "scope": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+  "columnWidthsMm": {
+    "single": 84.67,
+    "double": 177.8
+  },
+  "maxHeightMm": 232.83,
+  "typography": {
+    "fontFamilies": [
+      "Arial"
+    ],
+    "fontPt": {
+      "min": 6,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.5,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "lineArtBW": {
+      "min": 1200,
+      "level": "recommended"
+    },
+    "grayscale": {
+      "min": 600,
+      "level": "recommended"
+    },
+    "color": {
+      "min": 300,
+      "level": "recommended"
+    },
+    "photographic": {
+      "min": 300,
+      "level": "required",
+      "condition": "修回检查表，RGB TIFF"
+    },
+    "combination": null,
+    "vector": {
+      "min": 1200,
+      "level": "recommended",
+      "condition": "修回检查表原文针对EPS的要求"
+    }
+  },
+  "formats": {
+    "accepted": [
+      "TIFF",
+      "PDF",
+      "EPS"
+    ],
+    "photographicRequired": [
+      "TIFF"
+    ],
+    "vectorRecommended": [
+      "EPS"
+    ]
+  },
+  "panelLabels": {
+    "pattern": null,
+    "citationExample": "Figure 1A",
+    "position": null,
+    "fontPt": null
+  },
+  "aiImagePolicy": {
+    "scope": "ACS Publications通则，ACS Nano作者指南引用",
+    "status": "restricted",
+    "prohibited": [
+      "生成、修改或增强研究结果图像及原始数据",
+      "AI生成的TOC图片"
+    ],
+    "conditional": "AI属于研究方法时可例外，须详述方法并按要求提供原始数据。封面图满足授权和披露条件时允许。",
+    "required": "允许使用的生成式AI图片须在致谢及相应图注披露，说明工具、用途和涉及内容，深度使用须补充方法说明。"
+  },
+  "notes": [
+    "栏宽及高度由官方240、300–504、660 pt换算。",
+    "期刊检查表给出6 pt和Arial，作者指南附录给出4.5 pt及Helvetica或Arial，保留两层规则。",
+    "初投建议图文嵌入，修回可按需另交图源。",
+    "EPS的1200 dpi为检查表原文，不宜对纯矢量路径执行位图分辨率校验。",
+    "Figure 1A仅为正文引用示例，未确认图内标签强制样式。"
+  ],
+  "sources": [
+    {
+      "scope": "期刊作者指南及附录2",
+      "url": "https://researcher-resources.acs.org/publish/author_guidelines?coden=ancac3"
+    },
+    {
+      "scope": "期刊修回检查表",
+      "url": "https://pubsapp.acs.org/paragonplus/submission/ancac3/ancac3_checklist.pdf"
+    },
+    {
+      "scope": "ACS投稿文件格式",
+      "url": "https://pubs.acs.org/page/4authors/submission/software.html"
+    },
+    {
+      "scope": "ACS生成式AI政策",
+      "url": "https://researcher-resources.acs.org/publish/aipolicy"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "single": {
+          "max": 84.67
+        },
+        "double": {
+          "min": 105.83,
+          "max": 177.8
+        },
+        "level": "required"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "value": 232.83,
+        "level": "required",
+        "includesCaption": true,
+        "captionLinePt": 12
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "recommended",
+      "condition": "ACS Nano修回检查表，最终出版尺寸",
+      "details": {
+        "min": 6,
+        "level": "recommended",
+        "condition": "ACS Nano修回检查表，最终出版尺寸",
+        "generalGuidelineMin": 4.5
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journalChecklist": [
+          "Arial"
+        ],
+        "generalRecommended": [
+          "Helvetica",
+          "Arial"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "min": 0.5,
+        "level": "recommended"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "lineArtBW": {
+          "min": 1200,
+          "level": "recommended"
+        },
+        "grayscale": {
+          "min": 600,
+          "level": "recommended"
+        },
+        "color": {
+          "min": 300,
+          "level": "recommended"
+        },
+        "photographic": {
+          "min": 300,
+          "level": "required",
+          "condition": "修回检查表，RGB TIFF"
+        },
+        "combination": null,
+        "vector": {
+          "min": 1200,
+          "level": "recommended",
+          "condition": "修回检查表原文针对EPS的要求"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "accepted": [
+          "TIFF",
+          "PDF",
+          "EPS"
+        ],
+        "photographicRequired": [
+          "TIFF"
+        ],
+        "vectorRecommended": [
+          "EPS"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "pattern": null,
+        "citationExample": "Figure 1A",
+        "position": null,
+        "fontPt": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "初投采用Fast Format，修回及最终出版执行详细制图规范",
+      "appliesTo": "ACS Nano期刊作者指南及修回检查表，辅以ACS出版通则",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "scope": "ACS Publications通则，ACS Nano作者指南引用",
+        "status": "restricted",
+        "prohibited": [
+          "生成、修改或增强研究结果图像及原始数据",
+          "AI生成的TOC图片"
+        ],
+        "conditional": "AI属于研究方法时可例外，须详述方法并按要求提供原始数据。封面图满足授权和披露条件时允许。",
+        "required": "允许使用的生成式AI图片须在致谢及相应图注披露，说明工具、用途和涉及内容，深度使用须补充方法说明。"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

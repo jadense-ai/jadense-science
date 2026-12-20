@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 548" width="183mm" height="89.539286mm">
+  <title>海岛微电网的一天</title>
+  <desc>a 能源网络。b 功率 (kW)。c 电池功率 (kW)。d 电量 (kWh)。储能吸收多余发电量，忽略损耗，充电为正。初始电量为 150 kWh，逐时累积净功率。 教学示意与模拟数据。</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="548" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · 能源网络">
+  <g id="microgrid-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <g id="microgrid-connector-2">
+    <path d="M 61 79 L 61 157" fill="none" stroke="#526878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-3" d="M61 79 L71.8 71.77 L81.9 57.48 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-4" d="M61 79 L61.86 91.97 L69.19 107.86 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-5" d="M61 79 L49.34 73.26 L31.91 71.66 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-shape-6">
+    <ellipse cx="61" cy="79" rx="3" ry="3" fill="#192f41" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-connector-7">
+    <path d="M 108 101 L 108 157" fill="none" stroke="#526878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-8" d="M108 101 L118.8 93.77 L128.9 79.48 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-9" d="M108 101 L108.86 113.97 L116.19 129.86 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-10" d="M108 101 L96.34 95.26 L78.91 93.66 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-shape-11">
+    <ellipse cx="108" cy="101" rx="3" ry="3" fill="#192f41" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-connector-12">
+    <path d="M 155 79 L 155 157" fill="none" stroke="#526878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-13" d="M155 79 L165.8 71.77 L175.9 57.48 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-14" d="M155 79 L155.86 91.97 L163.19 107.86 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-15" d="M155 79 L143.34 73.26 L125.91 71.66 Z" fill="#9eb9d5" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-shape-16">
+    <ellipse cx="155" cy="79" rx="3" ry="3" fill="#192f41" stroke="none" stroke-width="0" />
+  </g>
+  <path id="microgrid-shape-17" d="M249 64 L269 64 L263 82 L243 82 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-18" d="M243 83 L263 83 L257 101 L237 101 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-19" d="M237 102 L257 102 L251 120 L231 120 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-20" d="M231 121 L251 121 L245 139 L225 139 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-21" d="M270 64 L290 64 L284 82 L264 82 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-22" d="M264 83 L284 83 L278 101 L258 101 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-23" d="M258 102 L278 102 L272 120 L252 120 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-24" d="M252 121 L272 121 L266 139 L246 139 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-25" d="M291 64 L311 64 L305 82 L285 82 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-26" d="M285 83 L305 83 L299 101 L279 101 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-27" d="M279 102 L299 102 L293 120 L273 120 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-28" d="M273 121 L293 121 L287 139 L267 139 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-29" d="M312 64 L332 64 L326 82 L306 82 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-30" d="M306 83 L326 83 L320 101 L300 101 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-31" d="M300 102 L320 102 L314 120 L294 120 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-32" d="M294 121 L314 121 L308 139 L288 139 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-33" d="M333 64 L353 64 L347 82 L327 82 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-34" d="M327 83 L347 83 L341 101 L321 101 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-35" d="M321 102 L341 102 L335 120 L315 120 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-36" d="M315 121 L335 121 L329 139 L309 139 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-37" d="M354 64 L374 64 L368 82 L348 82 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-38" d="M348 83 L368 83 L362 101 L342 101 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-39" d="M342 102 L362 102 L356 120 L336 120 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="microgrid-shape-40" d="M336 121 L356 121 L350 139 L330 139 Z" fill="#eccb99" fill-rule="evenodd" stroke="#d7922a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="microgrid-text-41" x="109" y="188.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#2863a2">风电</text>
+  <text id="microgrid-text-42" x="297" y="188.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">光伏</text>
+  <g id="microgrid-connector-43">
+    <path d="M 109 205 L 109 245.44" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-44" d="M109 250 L106.04 243 L111.96 243 Z" fill="#526878" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-connector-45">
+    <path d="M 297 205 L 297 245.44" fill="none" stroke="#526878" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-46" d="M297 250 L294.04 243 L299.96 243 Z" fill="#526878" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-connector-47">
+    <path d="M 47 253 L 359 253" fill="none" stroke="#192f41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-shape-48">
+    <rect x="44" y="354" width="29" height="89" rx="0" ry="0" fill="#cce5e4" stroke="#007e79" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-49">
+    <rect x="52" y="347" width="13" height="7" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-50">
+    <rect x="49" y="425" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-51">
+    <rect x="49" y="411" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-52">
+    <rect x="78" y="354" width="29" height="89" rx="0" ry="0" fill="#cce5e4" stroke="#007e79" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-53">
+    <rect x="86" y="347" width="13" height="7" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-54">
+    <rect x="83" y="425" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-55">
+    <rect x="83" y="411" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-56">
+    <rect x="83" y="397" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-57">
+    <rect x="112" y="354" width="29" height="89" rx="0" ry="0" fill="#cce5e4" stroke="#007e79" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-58">
+    <rect x="120" y="347" width="13" height="7" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-59">
+    <rect x="117" y="425" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-60">
+    <rect x="117" y="411" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-61">
+    <rect x="117" y="397" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-62">
+    <rect x="117" y="383" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-63">
+    <rect x="146" y="354" width="29" height="89" rx="0" ry="0" fill="#cce5e4" stroke="#007e79" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-64">
+    <rect x="154" y="347" width="13" height="7" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-65">
+    <rect x="151" y="425" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-66">
+    <rect x="151" y="411" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-67">
+    <rect x="151" y="397" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-68">
+    <rect x="151" y="383" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-69">
+    <rect x="151" y="369" width="19" height="10" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-70">
+    <rect x="236" y="365" width="117" height="78" rx="0" ry="0" fill="#f3dbd6" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <path id="microgrid-shape-71" d="M224 365 L294 311 L365 365 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-shape-72">
+    <rect x="247" y="383" width="16" height="34" rx="0" ry="0" fill="#ffffff" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-73">
+    <rect x="273" y="383" width="16" height="34" rx="0" ry="0" fill="#ffffff" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-74">
+    <rect x="299" y="383" width="16" height="34" rx="0" ry="0" fill="#ffffff" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <g id="microgrid-shape-75">
+    <rect x="325" y="383" width="16" height="34" rx="0" ry="0" fill="#ffffff" stroke="#c34d32" stroke-width="1" />
+  </g>
+  <g id="microgrid-connector-76">
+    <path d="M 99 260 L 99 326.44" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-77" d="M99 331 L96.04 324 L101.96 324 Z" fill="#007e79" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-connector-78">
+    <path d="M 118 331 L 118 264.56" fill="none" stroke="#007e79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-79" d="M118 260 L120.96 267 L115.04 267 Z" fill="#007e79" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-connector-80">
+    <path d="M 297 260 L 297 299.44" fill="none" stroke="#c34d32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="microgrid-shape-81" d="M297 304 L294.04 297 L299.96 297 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="microgrid-text-82" x="109" y="480.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#007e79">储能</text>
+  <text id="microgrid-text-83" x="297" y="480.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#c34d32">负荷</text>
+  </g>
+  <g id="import-group-83" aria-label="B · 功率 (kW)">
+  <g id="microgrid-text-84">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="411" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="microgrid-text-85" x="434" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">功率 (kW)</text>
+  <g id="microgrid-connector-86">
+    <path d="M 447 219 L 452 219" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-87" x="443" y="223.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="microgrid-connector-88">
+    <path d="M 452 176 L 1097 176" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-89">
+    <path d="M 447 176 L 452 176" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-90" x="443" y="180.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">20</text>
+  <g id="microgrid-connector-91">
+    <path d="M 452 133 L 1097 133" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-92">
+    <path d="M 447 133 L 452 133" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-93" x="443" y="137.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">40</text>
+  <g id="microgrid-connector-94">
+    <path d="M 452 90 L 1097 90" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-95">
+    <path d="M 447 90 L 452 90" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-96" x="443" y="94.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">60</text>
+  <g id="microgrid-connector-97">
+    <path d="M 452 47 L 1097 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-98">
+    <path d="M 447 47 L 452 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-99" x="443" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">80</text>
+  <g id="microgrid-connector-100">
+    <path d="M 452 47 L 452 219" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-101">
+    <path d="M 452 219 L 1097 219" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-102">
+    <path d="M 452 219 L 452 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-103" x="452" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="microgrid-connector-104">
+    <path d="M 559.5 219 L 559.5 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-105" x="559.5" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="microgrid-connector-106">
+    <path d="M 667 219 L 667 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-107" x="667" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="microgrid-connector-108">
+    <path d="M 774.5 219 L 774.5 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-109" x="774.5" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <g id="microgrid-connector-110">
+    <path d="M 882 219 L 882 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-111" x="882" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">16</text>
+  <g id="microgrid-connector-112">
+    <path d="M 989.5 219 L 989.5 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-113" x="989.5" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">20</text>
+  <g id="microgrid-connector-114">
+    <path d="M 1097 219 L 1097 224" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-115" x="1097" y="240.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">24</text>
+  <text id="microgrid-text-116" x="774.5" y="262.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">小时</text>
+  <g id="microgrid-connector-117">
+    <path d="M 775 16 L 797 16" fill="none" stroke="#2863a2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-118" x="803" y="20.549999999999997" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">风电</text>
+  <g id="microgrid-connector-119">
+    <path d="M 889 16 L 911 16" fill="none" stroke="#d7922a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-120" x="917" y="20.549999999999997" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">光伏</text>
+  <g id="microgrid-connector-121">
+    <path d="M 1003 16 L 1025 16" fill="none" stroke="#c34d32" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-122" x="1031" y="20.549999999999997" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">负荷</text>
+  </g>
+  <g id="import-group-122" aria-label="C · 电池功率 (kW)">
+  <g id="microgrid-text-123">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="411" y="308.2726168791743">c</tspan>
+    </text>
+  </g>
+  <text id="microgrid-text-124" x="434" y="308.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">电池功率 (kW)</text>
+  <g id="microgrid-connector-125">
+    <path d="M 447 486 L 452 486" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-126" x="443" y="490.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−50</text>
+  <g id="microgrid-connector-127">
+    <path d="M 452 448.25 L 727 448.25" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-128">
+    <path d="M 447 448.25 L 452 448.25" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-129" x="443" y="452.8" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−25</text>
+  <g id="microgrid-connector-130">
+    <path d="M 452 410.5 L 727 410.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-131">
+    <path d="M 447 410.5 L 452 410.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-132" x="443" y="415.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="microgrid-connector-133">
+    <path d="M 452 372.75 L 727 372.75" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-134">
+    <path d="M 447 372.75 L 452 372.75" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-135" x="443" y="377.3" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="microgrid-connector-136">
+    <path d="M 452 335 L 727 335" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-137">
+    <path d="M 447 335 L 452 335" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-138" x="443" y="339.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="microgrid-connector-139">
+    <path d="M 452 335 L 452 486" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-140">
+    <path d="M 452 486 L 727 486" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-141">
+    <path d="M 452 486 L 452 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-142" x="452" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="microgrid-connector-143">
+    <path d="M 520.75 486 L 520.75 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-144" x="520.75" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <g id="microgrid-connector-145">
+    <path d="M 589.5 486 L 589.5 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-146" x="589.5" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <g id="microgrid-connector-147">
+    <path d="M 658.25 486 L 658.25 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-148" x="658.25" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">18</text>
+  <g id="microgrid-connector-149">
+    <path d="M 727 486 L 727 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-150" x="727" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">24</text>
+  <text id="microgrid-text-151" x="589.5" y="529.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">小时</text>
+  </g>
+  <g id="import-group-151" aria-label="D · 电量 (kWh)">
+  <g id="microgrid-text-152">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="774" y="308.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="microgrid-text-153" x="797" y="308.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">电量 (kWh)</text>
+  <g id="microgrid-connector-154">
+    <path d="M 810 486 L 815 486" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-155" x="806" y="490.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="microgrid-connector-156">
+    <path d="M 815 448.25 L 1097 448.25" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-157">
+    <path d="M 810 448.25 L 815 448.25" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-158" x="806" y="452.8" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">100</text>
+  <g id="microgrid-connector-159">
+    <path d="M 815 410.5 L 1097 410.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-160">
+    <path d="M 810 410.5 L 815 410.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-161" x="806" y="415.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">200</text>
+  <g id="microgrid-connector-162">
+    <path d="M 815 372.75 L 1097 372.75" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-163">
+    <path d="M 810 372.75 L 815 372.75" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-164" x="806" y="377.3" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">300</text>
+  <g id="microgrid-connector-165">
+    <path d="M 815 335 L 1097 335" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-166">
+    <path d="M 810 335 L 815 335" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-167" x="806" y="339.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">400</text>
+  <g id="microgrid-connector-168">
+    <path d="M 815 335 L 815 486" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-169">
+    <path d="M 815 486 L 1097 486" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="microgrid-connector-170">
+    <path d="M 815 486 L 815 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-171" x="815" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="microgrid-connector-172">
+    <path d="M 885.5 486 L 885.5 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-173" x="885.5" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <g id="microgrid-connector-174">
+    <path d="M 956 486 L 956 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-175" x="956" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <g id="microgrid-connector-176">
+    <path d="M 1026.5 486 L 1026.5 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-177" x="1026.5" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">18</text>
+  <g id="microgrid-connector-178">
+    <path d="M 1097 486 L 1097 491" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="microgrid-text-179" x="1097" y="507.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">24</text>
+  <text id="microgrid-text-180" x="956" y="529.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">小时</text>
+  <g id="microgrid-shape-181">
+    <rect x="452" y="169.55" width="25.875" height="49.44999999999999" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-182">
+    <rect x="452" y="410.5" width="10.458333333333314" height="1.5105444873915985" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-183">
+    <rect x="478.875" y="171.32089047791766" width="25.875" height="47.67910952208234" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-184">
+    <rect x="463.4583333333333" y="410.5" width="10.458333333333314" height="2.758300621604235" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-185">
+    <rect x="505.75" y="176.21681067116845" width="25.875" height="42.783189328831554" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-186">
+    <rect x="474.9166666666667" y="410.5" width="10.458333333333314" height="6.22199968497722" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-187">
+    <rect x="532.625" y="183.08558271252667" width="25.875" height="35.91441728747333" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-188">
+    <rect x="486.375" y="410.5" width="10.458333333333314" height="11.167357261055145" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-189">
+    <rect x="559.5" y="190.31074906006174" width="25.875" height="28.689250939938262" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-190">
+    <rect x="497.8333333333333" y="410.5" width="10.458333333333314" height="16.68790808176857" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-191">
+    <rect x="586.375" y="196.19198037341198" width="25.875" height="22.80801962658802" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-192">
+    <rect x="509.2916666666667" y="410.5" width="10.458333333333314" height="22.060550855053407" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-193">
+    <rect x="613.25" y="199.3452212995883" width="25.875" height="19.654778700411697" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-194">
+    <rect x="520.75" y="410.5" width="10.458333333333314" height="26.847973170613727" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-195">
+    <rect x="640.125" y="199.0284061467972" width="25.875" height="19.97159385320279" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-196">
+    <rect x="640.125" y="173.4312025861579" width="25.875" height="25.597203560639315" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-197">
+    <rect x="532.2083333333334" y="410.5" width="10.458333333333314" height="12.478619919284768" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-198">
+    <rect x="667" y="195.31609238179456" width="25.875" height="23.68390761820544" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-199">
+    <rect x="667" y="145.86609238179457" width="25.875" height="49.44999999999999" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-200">
+    <rect x="543.6666666666666" y="407.3693256482728" width="10.458333333333314" height="3.13067435172718" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-201">
+    <rect x="693.875" y="189.08191470192068" width="25.875" height="29.91808529807932" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-202">
+    <rect x="693.875" y="119.14905404257112" width="25.875" height="69.93286065934956" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-203">
+    <rect x="555.125" y="390.2022219907601" width="10.458333333333314" height="20.29777800923989" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-204">
+    <rect x="720.75" y="181.79298884019022" width="25.875" height="37.20701115980978" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-205">
+    <rect x="720.75" y="96.14307640590926" width="25.875" height="85.64991243428096" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-206">
+    <rect x="566.5833333333334" y="372.448601090645" width="10.458333333333314" height="38.05139890935499" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-207">
+    <rect x="747.625" y="175.1646489365084" width="25.875" height="43.8353510634916" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-208">
+    <rect x="747.625" y="79.63458471651956" width="25.875" height="95.53006421998884" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-209">
+    <rect x="578.0416666666666" y="357.11146667577833" width="10.458333333333314" height="53.38853332422167" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-210">
+    <rect x="774.5" y="170.7567706081286" width="25.875" height="48.24322939187141" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-211">
+    <rect x="774.5" y="71.85677060812856" width="25.875" height="98.90000000000003" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-212">
+    <rect x="589.5" y="347.86572579736844" width="10.458333333333314" height="62.63427420263156" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-213">
+    <rect x="801.375" y="169.60667874004048" width="25.875" height="49.39332125995952" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-214">
+    <rect x="801.375" y="74.0766145200516" width="25.875" height="95.53006421998887" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-215">
+    <rect x="600.9583333333334" y="347.0809734753352" width="10.458333333333314" height="63.41902652466479" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-216">
+    <rect x="828.25" y="171.98502937715142" width="25.875" height="47.01497062284858" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-217">
+    <rect x="828.25" y="86.33511694287043" width="25.875" height="85.64991243428099" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-218">
+    <rect x="612.4166666666666" y="355.29102289021046" width="10.458333333333314" height="55.208977109789544" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-219">
+    <rect x="855.125" y="177.33211507807812" width="25.875" height="41.66788492192188" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-220">
+    <rect x="855.125" y="107.3992544187286" width="25.875" height="69.93286065934952" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-221">
+    <rect x="623.875" y="371.9849694591177" width="10.458333333333314" height="38.51503054088232" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-222">
+    <rect x="882" y="184.38958326443117" width="25.875" height="34.61041673556883" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-223">
+    <rect x="882" y="134.93958326443115" width="25.875" height="49.45000000000002" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-224">
+    <rect x="635.3333333333334" y="396.06577578524127" width="10.458333333333314" height="14.434224214758729" rx="0" ry="0" fill="#007e79" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-225">
+    <rect x="908.875" y="191.49656972233413" width="25.875" height="27.50343027766587" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-226">
+    <rect x="908.875" y="165.8993661616948" width="25.875" height="25.597203560639343" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-227">
+    <rect x="646.7916666666666" y="410.5" width="10.458333333333314" height="14.520267438987275" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-228">
+    <rect x="935.75" y="196.980556890991" width="25.875" height="22.01944310900899" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-229">
+    <rect x="935.75" y="196.98055689099098" width="25.875" height="2.842170943040401e-14" rx="0" ry="0" fill="#d7922a" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-230">
+    <rect x="658.25" y="410.5" width="10.458333333333314" height="43.429421793201584" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-231">
+    <rect x="962.625" y="199.55097458329254" width="25.875" height="19.449025416707457" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-232">
+    <rect x="669.7083333333334" y="410.5" width="10.458333333333314" height="48.2505025618546" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-233">
+    <rect x="989.5" y="198.60291539517652" width="25.875" height="20.397084604823476" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-234">
+    <rect x="681.1666666666666" y="410.5" width="10.458333333333314" height="44.56830485422097" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-235">
+    <rect x="1016.375" y="194.35949015571106" width="25.875" height="24.640509844288943" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-236">
+    <rect x="692.625" y="410.5" width="10.458333333333314" height="34.503981839530695" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-237">
+    <rect x="1043.25" y="187.81932230015522" width="25.875" height="31.18067769984478" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-238">
+    <rect x="704.0833333333334" y="410.5" width="10.458333333333314" height="22.67484125233824" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-239">
+    <rect x="1070.125" y="180.52153754005548" width="25.875" height="38.478462459944524" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="microgrid-shape-240">
+    <rect x="715.5416666666667" y="410.5" width="10.458333333333314" height="12.689648202615388" rx="0" ry="0" fill="#c34d32" stroke="none" stroke-width="0" />
+  </g>
+  <path id="microgrid-shape-241" d="M465.44 167.4 L492.31 167.39 L519.19 167.36 L546.06 167.19 L572.94 166.55 L599.81 164.78 L626.69 161.12 L653.56 155.66 L680.44 150.32 L707.31 148.05 L734.19 150.32 L761.06 155.65 L787.94 161.04 L814.81 164.38 L841.69 164.94 L868.56 162.24 L895.44 155.49 L922.31 145.22 L949.19 135.14 L976.06 130.85 L1002.94 135.14 L1029.81 145.23 L1056.69 155.53 L1083.56 162.45" fill="none" fill-rule="evenodd" stroke="#c34d32" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="microgrid-shape-242">
+    <ellipse cx="465.4375" cy="167.39922473649546" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-243">
+    <ellipse cx="492.3125" cy="167.3935087981501" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-244">
+    <ellipse cx="519.1875" cy="167.35767204686314" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-245">
+    <ellipse cx="546.0625" cy="167.18504091698455" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-246">
+    <ellipse cx="572.9375" cy="166.54982033436477" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-247">
+    <ellipse cx="599.8125" cy="164.78126226853465" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-248">
+    <ellipse cx="626.6875" cy="161.1179747321582" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-249">
+    <ellipse cx="653.5625" cy="155.6636311779048" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-250">
+    <ellipse cx="680.4375" cy="150.32367506802865" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-251">
+    <ellipse cx="707.3125" cy="148.04986379082655" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-252">
+    <ellipse cx="734.1875" cy="150.32222054836836" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-253">
+    <ellipse cx="761.0625" cy="155.6513705755107" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-254">
+    <ellipse cx="787.9375" cy="161.03802195624635" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-255">
+    <ellipse cx="814.8125" cy="164.37522844589878" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-256">
+    <ellipse cx="841.6875" cy="164.94392541045153" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-257">
+    <ellipse cx="868.5625" cy="162.23853631468683" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-258">
+    <ellipse cx="895.4375" cy="155.49162436491548" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-259">
+    <ellipse cx="922.3125" cy="145.22481318565335" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-260">
+    <ellipse cx="949.1875" cy="135.14396294702848" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-261">
+    <ellipse cx="976.0625" cy="130.84992788926112" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-262">
+    <ellipse cx="1002.9375" cy="135.14473298684862" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-263">
+    <ellipse cx="1029.8125" cy="145.23130409280313" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-264">
+    <ellipse cx="1056.6875" cy="155.5339523051041" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="microgrid-shape-265">
+    <ellipse cx="1083.5625" cy="162.45349539725873" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="microgrid-shape-266" d="M815 429.38 L826.75 429.75 L838.5 430.44 L850.25 432 L862 434.79 L873.75 438.96 L885.5 444.48 L897.25 451.19 L909 454.31 L920.75 453.53 L932.5 448.45 L944.25 438.94 L956 425.59 L967.75 409.93 L979.5 394.08 L991.25 380.28 L1003 370.65 L1014.75 367.04 L1026.5 370.67 L1038.25 381.53 L1050 393.59 L1061.75 404.73 L1073.5 413.36 L1085.25 419.03 L1097 422.2" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

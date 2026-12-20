@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+base="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+node="$base/../runtime/node"
+[ -x "$node" ] || node=node
+exec "$node" "$base/jds-figure.mjs" "$@"

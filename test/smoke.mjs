@@ -1,7 +1,7 @@
 // 官方宿主以隔离账号和本机 HTTP 上游验证原生模型及边缘服务。
 import assert from 'node:assert/strict'
 import { execFileSync, spawn } from 'node:child_process'
-import { createHash } from 'node:crypto'
+import { createHash, randomUUID } from 'node:crypto'
 import { once } from 'node:events'
 import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
@@ -12,14 +12,13 @@ import { zipSync, strToU8 } from 'fflate'
 import { chromium } from 'playwright-core'
 import { SCIENCE_COMMANDS } from '../src/science-commands.js'
 import { createSampleAcademicPdf } from './pdf-fixture.js'
-import { decodePngRgba, encodePngRgba } from '../src/plotfig-pixels.js'
-import { replyToPreview, verifyPlotfigPreview } from './plotfig-preview-browser.mjs'
-import { verifyPlotfigDeletion } from './plotfig-deletion-browser.mjs'
-import { replyToLayeredFigure, verifyLayeredFigure } from './plotfig-layered-browser.mjs'
-const exe = process.env.DSH_DESKTOP_EXE
-if (!exe) throw new Error('请指定官方宿主 DSH_DESKTOP_EXE。')
+import { decodePngRgba } from '../src/plotfig-pixels.js'
+import { seedArchive } from './plotfig-archive-fixture.js'
+const exe = process.env.DSH_CLI_PATH ? process.execPath : process.env.DSH_DESKTOP_EXE
+if (!exe) throw new Error('请指定官方宿主 DSH_DESKTOP_EXE 或 DSH_CLI_PATH。')
 
-const cli = join(dirname(exe), 'resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-desktop-host/lib/cli.js')
+const cli = process.env.DSH_CLI_PATH || join(dirname(exe), 'resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-desktop-host/lib/cli.js')
+const studioTest = process.argv.includes('--plotfig-studio-only')
 const pkgIndex = process.argv.indexOf('--package')
 if (pkgIndex !== -1) {
   // --package 使用临时 profile，从真实安装包启动，宿主文档及合成账号数据只落在本次测试目录。
@@ -32,17 +31,23 @@ if (pkgIndex !== -1) {
   const documents = join(home, 'documents').replaceAll('\\', '/')
   await writeFile(join(home, 'profiles', 'web', 'cordis.patch.yml'),
     '- id: workspace-controller\n  config:\n    documentsDirectory: ' + JSON.stringify(documents) + '\n')
+  if (studioTest) {
+    await seedArchive(home)
+    const id = randomUUID()
+    const now = new Date().toISOString()
+    const path = join(documents, 'figure-smoke')
+    await mkdir(path, { recursive: true })
+    await mkdir(join(home, 'storages'), { recursive: true })
+    await writeFile(join(home, 'storages', 'workspace.json'), JSON.stringify({
+      unit: { name: 'workspace', version: 2 },
+      global: { initialized: true, workspaceIds: [id], archivedSessionIds: [], pinnedSessionIds: [], defaultWorkspaceId: id },
+      tables: { workspaces: { [id]: { path, title: 'figure-smoke', sessionIds: [], createdAt: now, updatedAt: now } } },
+    }))
+  }
   console.log('隔离的 DSH_HOME：' + home)
 }
 if (!process.env.DSH_HOME) throw new Error('请指定 --package 本地安装包，或使用预先建立的测试 DSH_HOME。')
 const transfers = process.argv.includes('--transfers')
-const accountImagesOnly = process.argv.includes('--account-images-only')
-const previewOnly = accountImagesOnly || process.argv.includes('--plotfig-preview-only')
-const deletionOnly = process.argv.includes('--plotfig-deletion-only')
-let accountImageCalls = 0
-const layeredFigureOnly = ['--plotfig-layered-only', '--plotfig-typography-only', '--plotfig-workspace-asset-only']
-  .some(flag => process.argv.includes(flag))
-const textOnlyPreview = process.argv.includes('--text-only-preview')
 let deferBrowser = false
 const oauthOnly = process.argv.includes('--oauth-only')
 const failStatus = process.argv.includes('--checkin-status-error')
@@ -412,25 +417,6 @@ async function handleRequest(req, res) {
     )
   }
   if (pathname.startsWith('/cloud-object/')) return res.end(cloudEntries.get(pathname.split('/').pop()))
-  if (accountImagesOnly && pathname === '/api/extension/dsh/service/image-models') {
-    assert.equal(req.headers.authorization, 'Bearer jdx_ext_install_fixture')
-    return res.end(JSON.stringify({ models: [{ id: 'online-image', name: '在线绘图测试' }] }))
-  }
-  if ((previewOnly || deletionOnly) && pathname === (accountImagesOnly ? '/api/extension/dsh/service/generate-image' : '/v1/images/generations')) {
-    const rgba = new Uint8Array(64 * 32 * 4)
-    for (let i = 0; i < 64 * 32; i++) {
-      if (i % 64 < 54) rgba.set([0, 150, 90, 255], 4 * i)
-    }
-    const png = encodePngRgba(64, 32, rgba)
-    if (accountImagesOnly) {
-      assert.equal(req.headers.authorization, 'Bearer jdx_ext_install_fixture')
-      assert.equal(JSON.parse(data).modelId, 'online-image')
-      accountImageCalls++
-      res.setHeader('content-type', 'image/png')
-      return res.end(png)
-    }
-    return res.end(JSON.stringify({ data: [{ b64_json: png.toString('base64') }] }))
-  }
   if (pathname === '/v1/chat/completions') {
     assert.equal(req.headers.authorization, 'Bearer jdx_api_fixture')
     const payload = JSON.parse(data)
@@ -453,7 +439,7 @@ async function handleRequest(req, res) {
                   id: 'jadense-test',
                   name: '科研测试模型',
                   supportedProtocols: ['chat_completions'],
-                  vision: layeredFigureOnly || (previewOnly && !textOnlyPreview),
+                  vision: false,
                   contextWindow: 128000,
                 },
               ],
@@ -790,8 +776,6 @@ function replyToSession(payload, res) {
     }) + '\n\ndata: [DONE]\n\n')
     return
   }
-  if (previewOnly && replyToPreview(payload, res, textOnlyPreview)) return
-  if (layeredFigureOnly && replyToLayeredFigure(payload, res)) return
   const steps = [
     ['DSH bootstrap', [], 'Ready.'],
     ['List my lab resources.', [['jadense_lab_resources', { action: 'list' }, 'items']], 'DSH native tool completed.'],
@@ -937,6 +921,9 @@ async function verifyScienceCommandCatalog(page) {
   assert.ok(!clean.some(skill => skill.name === 'slides-sci'))
 
   const upgraded = await mkdtemp(join(process.env.DSH_HOME, 'command-upgrade-'))
+  // DSH discovers project skills at the nearest Git root. Keep a test home
+  // nested inside a development checkout isolated from the parent repository.
+  await mkdir(join(upgraded, '.git'))
   const configDir = join(upgraded, '.jadense', 'paper-harness')
   const thirdPartyDir = join(upgraded, '.dsh', 'skills', 'paper-review')
   await mkdir(configDir, { recursive: true })
@@ -1091,33 +1078,27 @@ async function checkPanelAndWorkbench(page) {
   const onboarding = page.getByRole('button', { name: '继续', exact: true })
   // 全新 profile 的模型引导异步挂载，先完成它再打开设置，避免两个宿主弹窗争用焦点。
   const welcome = page.getByRole('dialog').filter({ hasText: '登录 DeepSeek 账号，或添加 API Key' })
-  if (pkgIndex !== -1) await onboarding.or(welcome).first().waitFor({ timeout: 30000 })
+  if (pkgIndex !== -1 || studioTest) await onboarding.or(welcome).first().waitFor({ timeout: 45000 })
   if (await onboarding.isVisible()) await onboarding.click()
-  if (pkgIndex !== -1 || await welcome.isVisible()) {
+  if (pkgIndex !== -1 || studioTest || await welcome.isVisible()) {
     await welcome.waitFor({ timeout: 30000 })
     await welcome.getByRole('button', { name: '添加 API Key', exact: true }).click()
     await page.getByRole('button', { name: '稍后配置' }).click()
     await welcome.waitFor({ state: 'hidden' })
   }
   await verifySidebarNavIcons(page)
+  if (studioTest) {
+    const { verifyFigureStudio } = await import('./plotfig-studio-browser.mjs')
+    await verifyFigureStudio(page, screenshots, pkgIndex !== -1)
+    console.log('jds-figure 工程内新建、持久化、旧图只读下载与绘图库重开画板通过。')
+    if (!oauthOnly) return
+  }
   if (process.argv.includes('--nav-icons-only')) {
     console.log('文献库与绘图库的侧栏图标轮廓完整。')
     return
   }
   if (process.argv.includes('--library-drop-only')) {
     await verifyMixedLibraryDrop(page)
-    return
-  }
-  if (process.argv.includes('--plotfig-samples-only')) {
-    const { verifyPlotfigSamples } = await import('./plotfig-samples-browser.mjs')
-    await verifyPlotfigSamples(page, screenshots)
-    console.log('八类中英文论文图例的预览、建图、窄屏浏览、文字与圆盘弧形标注编辑、矢量导出通过。')
-    return
-  }
-  if (process.argv.includes('--plotfig-interactions-only')) {
-    const { verifyPlotfigInteractions } = await import('./plotfig-interactions-browser.mjs')
-    await verifyPlotfigInteractions(page, screenshots)
-    console.log('无限画布历史、快捷键与页签横滚宿主验收通过。')
     return
   }
   if (process.argv.includes('--pdf-selection-only')) {
@@ -1154,6 +1135,13 @@ async function checkPanelAndWorkbench(page) {
   })
   assert.equal(await page.getByText('科研会话与长期项目').count(), 0)
   if (oauthOnly) {
+    assert.ok(modelIssued)
+    modelIssued = false
+    const refreshed = page.waitForResponse(r => r.url().endsWith('/api/jadenseAccount/status') &&
+      r.request().postDataJSON()?.payload?.refreshModels === true)
+    await page.getByRole('region', { name: '账号连接' }).getByRole('button', { name: '刷新', exact: true }).click()
+    assert.equal((await (await refreshed).json()).result?.ok, true)
+    assert.ok(modelIssued, '手动刷新应同步原生模型目录')
     await previous.click()
     await page.getByRole('button', { name: '连接账号', exact: true }).click()
     await previous.waitFor()
@@ -1191,33 +1179,6 @@ async function checkPanelAndWorkbench(page) {
     await composer.fill('DSH bootstrap')
     await composer.press('Enter')
     await page.getByText('Ready.', { exact: true }).first().waitFor()
-  }
-  if (deletionOnly) {
-    await verifyPlotfigDeletion(page, 'http://127.0.0.1:' + fixture.address().port)
-    console.log('画布整图和图层删除、撤销、手动生成新版本与跨会话管理宿主验收通过。')
-    return
-  }
-  if (previewOnly) {
-    await verifyPlotfigPreview(page, composer, accountImagesOnly ? null : 'http://127.0.0.1:' + fixture.address().port)
-    if (accountImagesOnly) {
-      await page.getByRole('button', { name: '科研绘图侧栏', exact: true }).click()
-      const panel = page.getByRole('region', { name: '科研绘图侧边面板' }).last()
-      await panel.getByRole('button', { name: 'AI 生图' }).click()
-      const canvasModelBtn = panel.getByRole('button', { name: '画布生图模型' })
-      assert.equal(await canvasModelBtn.getAttribute('data-model-key'), 'jadense-account/online-image')
-      assert.equal((await canvasModelBtn.textContent())?.trim(), '在线绘图测试')
-      await panel.getByLabel('输入科研插图构图提示词').fill('独立画布生图')
-      await panel.getByRole('button', { name: /生成新图页|生成子层/ }).click()
-      await page.getByText('已通过 在线绘图测试 · 攻玉账号 生成插图。').first().waitFor()
-      assert.equal(accountImageCalls, 2)
-      console.log('登录后的对话工具和画布分别生成了一张账号模型图片。')
-    }
-    return
-  }
-  if (layeredFigureOnly) {
-    await verifyLayeredFigure(page, composer, screenshots)
-    console.log('原生工作区绘图、同源续改、人工编辑与引用、矢量导出、无页面时的交付及重新打开通过。')
-    return
   }
   // 验证「帮助文档」与「科研工坊」为相互独立的原生右侧栏标签页：单独打开「帮助文档」时，「科研工坊」绝不自动出现。
   await page.getByRole('button', { name: '帮助文档', exact: true }).click()
@@ -1839,45 +1800,17 @@ async function checkPanelAndWorkbench(page) {
   await page.screenshot({ path: join(screenshots, 'research-conversation-tools-dark.png'), animations: 'disabled' })
   await page.emulateMedia({ colorScheme: 'light' })
 
-  // 5. 验证对话融合「可编辑科研插图」：输入框无常驻科研绘图按钮，通过顶栏入口打开右侧栏保活画布并与左侧「绘图库」联动
+  // 5. 验证对话融合「可编辑科研插图」：输入框无常驻科研绘图按钮，通过顶栏入口打开右侧栏项目工作台并与左侧「绘图库」联动
   assert.equal(await page.locator('.jds-pf-composer-wrap').count(), 0, '会话输入框不应常驻科研绘图按钮')
   assert.equal(await page.getByRole('dialog', { name: '科研绘图快捷配置' }).count(), 0, '不应存在已移除的科研绘图快捷配置卡片')
   await page.getByRole('button', { name: '科研绘图侧栏', exact: true }).last().click()
   const sidebarPlotfig = page.getByRole('region', { name: '科研绘图侧边面板', exact: true }).first()
   await sidebarPlotfig.waitFor()
-  // 验证空态引导按钮完整落入可视视口内（绝不超出底部可视边界）
-  const newFigureBtn = sidebarPlotfig.getByRole('button', { name: '新建图页', exact: true })
-  await newFigureBtn.waitFor()
-  const stageBox = await sidebarPlotfig.boundingBox()
-  const newFigureBox = await newFigureBtn.boundingBox()
-  assert.ok(stageBox && newFigureBox && newFigureBox.y + newFigureBox.height <= stageBox.y + stageBox.height - 8, '空态底部操作按钮必须完整处于可视范围内')
-  await newFigureBtn.click()
-  await sidebarPlotfig.locator('.jds-pf-canvas-item').first().waitFor()
-  assert.equal(await sidebarPlotfig.locator('[data-plotfig-layer]').count(), 0)
-  await sidebarPlotfig.getByRole('button', { name: '打开绘图库', exact: true }).click()
-  const mainPlotfigLib = page.getByRole('region', { name: '可编辑科研绘图库', exact: true })
-  await mainPlotfigLib.waitFor()
-  const blankFigureTitle = mainPlotfigLib.getByText('期刊双栏插图画板', { exact: true }).first()
-  await blankFigureTitle.waitFor()
+  await sidebarPlotfig.locator('iframe[title="jds-figure 科研绘图工作台"]').waitFor()
+  await sidebarPlotfig.getByRole('button', { name: '绘图库', exact: true }).click()
+  const mainPlotfigLib = page.getByRole('region', { name: '科研绘图库', exact: true })
+  await mainPlotfigLib.getByRole('button', { name: '打开绘图工作台' }).waitFor()
   await page.screenshot({ path: join(screenshots, 'plotfig-library-light.png'), animations: 'disabled' })
-  // 验证从绘图库选择「在新对话继续」挂载同一份插图资产，再通过「回到原对话」切回原对话
-  await blankFigureTitle.click()
-  const continueCaret = mainPlotfigLib.getByRole('button', { name: '选择继续编辑的对话', exact: true })
-  if (await continueCaret.isVisible().catch(() => false)) {
-    await continueCaret.click()
-    await page.getByRole('menuitem', { name: '在新对话继续', exact: true }).click()
-    await sidebarPlotfig.waitFor()
-    await sidebarPlotfig.locator('.jds-pf-canvas-item').first().waitFor()
-    await sidebarPlotfig.getByRole('button', { name: '打开绘图库', exact: true }).click()
-    await mainPlotfigLib.waitFor()
-    await blankFigureTitle.click()
-    await mainPlotfigLib.getByRole('button', { name: '选择继续编辑的对话', exact: true }).click()
-    await page.getByRole('menuitem', { name: /回到原对话/ }).first().click()
-    await sidebarPlotfig.waitFor()
-  } else {
-    await mainPlotfigLib.getByRole('button', { name: '编辑', exact: true }).first().click()
-    await sidebarPlotfig.waitFor()
-  }
   await verifyMixedLibraryDrop(page)
 
   await page.getByRole('button', { name: '账号菜单' }).click()
@@ -1940,7 +1873,7 @@ try {
   const hostOrigin = new URL(address).origin
   const fixtureOrigin = 'http://127.0.0.1:' + fixture.address().port
   // 核对实际界面选择的站点，再只对烟测账号的登录请求使用本机合成服务。
-  await page.route(url => url.origin === hostOrigin && /^\/api\/jadenseAccount\/startBrowser$/.test(url.pathname), async (route) => {
+  const interceptAccount = async (route) => {
     try {
       const message = route.request().postDataJSON()
       assert.equal(message.payload?.origin ?? 'https://jadense.cn', 'https://jadense.cn')
@@ -1949,7 +1882,7 @@ try {
       fixtureError(error)
       await route.abort().catch(() => {})
     }
-  })
+  }
   page.on('pageerror', (error) => {
     console.error('浏览器错误：', error.message)
     pageErrors.push(error.message)
@@ -1968,6 +1901,8 @@ try {
       console.log('插件资源', resp.status(), new URL(resp.url()).pathname)
   })
   await page.goto(address, { waitUntil: 'domcontentloaded', timeout: 45000 })
+  await page.getByRole('button', { name: '账号菜单' }).waitFor({ timeout: 45000 })
+  await page.route(url => url.origin === hostOrigin && /^\/api\/jadenseAccount\/startBrowser$/.test(url.pathname), interceptAccount)
   if (transfers) await page.evaluate(async () => {
     const method='jadenseResearch/saveSearchKey'
     for(const [ref,value] of [['OPENALEX_API_KEY','host-test-openalex'],['SERPAPI_API_KEY','host-test-serpapi']]) {
@@ -2006,6 +1941,11 @@ try {
     }
   }
   assert.deepEqual(pageErrors, [], '页面不得产生任何未捕获 JS 异常')
+  if (studioTest && pkgIndex !== -1) {
+    const { verifyInstalledFigureCli } = await import('./plotfig-studio-browser.mjs')
+    verifyInstalledFigureCli(process.env.DSH_HOME)
+    console.log('随包 CLI 读取原画板、期刊、会议和图例，并导出 SVG、PDF、PNG 与工程 ZIP 通过。')
+  }
 } finally {
   clearTimeout(timer)
   fixture.closeAllConnections()

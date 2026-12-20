@@ -1,0 +1,68 @@
+{
+  "id": "terrain-architecture",
+  "discipline": {
+    "id": "computing",
+    "en": "Computer Science",
+    "zh": "计算机科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "高程场重建的多尺度编码器与解码器",
+  "question": "地形如何进入预测模型",
+  "composition": "左侧三维地形，中段并行编码，右侧预测",
+  "slots": "高程、投影、模型输入及输出",
+  "avoid": "不要用透视投影比较绝对距离",
+  "code": "../plotfig-terrain-architecture.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "高程场重建的多尺度编码器与解码器，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 高程、投影、模型输入及输出 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Elevation and a binary observation mask enter a multiscale encoder. Each decoder stage concatenates a same-resolution skip tensor. Tensor shapes use side² × channels. b, A decoder block upsamples, concatenates, convolves and adds a projected residual. c, The binary mask m is 1 for observed cells and 0 for gaps. It combines observations zₒ and predictions ẑ into the output z*. Dashed lines on the three maps locate row 40. Shading in its transect marks missing columns. The accompanying CSV uses zero-based indices (row = 39). The terrain and illustrative prediction are analytic.",
+    "zh": "a 高程与二值观测掩膜为输入。编码器逐级降采样，解码器拼接同尺度跳跃特征。张量标记为高 × 宽 × 通道数，正方网格简写为边长²。b 解码块在上采样后进行拼接、卷积和残差相加。c 掩膜 m 在观测处取 1、缺测处取 0，用观测 zₒ 和预测 ẑ 合成输出 z*。三个地图的虚线标出第 40 行，剖线中的浅色区间对应缺测列。配套 CSV 从 0 计数，该剖线对应 row = 39。解析地形与示意预测用于解释计算图。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 63.97,
+    "textPt": [
+      5.61,
+      7
+    ],
+    "linePt": [
+      0.26,
+      1.31
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.008
+    },
+    {
+      "letter": "b",
+      "x": 0.005,
+      "y": 0.704
+    },
+    {
+      "letter": "c",
+      "x": 0.558,
+      "y": 0.008
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "A multiscale encoder–decoder for masked elevation fields"
+}

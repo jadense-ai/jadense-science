@@ -29,7 +29,6 @@ import {
   PlotfigService,
 } from '../src/plotfig-service.js'
 import {
-  buildLosslessPdfBytes,
   resolveConnectorPoints,
   serializeItemToEditableSvg,
 } from '../src/plotfig-export.js'
@@ -107,11 +106,19 @@ test('图像服务只把素材写入工作目录，同一付费调用重放只�
   assert.equal(first.file_path, join(root, first.relativePath))
   assert.ok(first.relativePath.startsWith('figures/materials/'))
   assert.deepEqual(await readFile(first.file_path), png)
+  assert.match(first.assetId, /^assets\/[a-f0-9]{64}\.png$/)
+  assert.equal(first.assetId, replay.assetId)
+  assert.deepEqual(await readFile(join(root, '.jds-figure', first.assetId)), png)
+  const manifest = await readFile(join(root, '.jds-figure', 'project.json'), 'utf8')
+  assert.doesNotMatch(manifest, /local-test/)
+  const [{ sources }] = Object.values(JSON.parse(manifest).assets)
+  assert.equal(sources[0].type, 'ai')
+  assert.equal(sources[0].model, 'material')
   assert.equal(first.width, 48)
   assert.equal(first.height, 48)
   assert.equal(paid, 1)
   assert.equal(first.figureId, undefined)
-  assert.equal((await service.getSessionPlotfigState(session)).canvasItemCount, 0)
+  assert.equal((await service.getSessionPlotfigState(session)).canvasItemCount, undefined)
   await assert.rejects(generate({ ...input, prompt: 'different prompt' }), /不一致/)
   assert.equal(paid, 1)
 
@@ -121,43 +128,16 @@ test('图像服务只把素材写入工作目录，同一付费调用重放只�
   await rename(materials + '-moved', materials)
   assert.deepEqual(await readFile((await generate(next)).file_path), png)
   assert.equal(paid, 2, '恢复本地写入应复用已经付费返回的图片')
-})
-
-test('会话页关闭时宿主仍登记完成回复中的 SVG，跳过普通会话、工具调用和中断回合', async t => {
-  const root = await mkdtemp(join(tmpdir(), 'jds-figure-delivery-hook-'))
-  t.after(() => rm(root, { recursive: true, force: true }))
-  const handlers = new Map()
-  const ctx = { on: (name, fn) => { handlers.set(name, fn) } }
-  const service = new PlotfigService({ ctx, dshHome: join(root, 'dsh'), dataRoot: join(root, 'data') })
-  service.installPromptHooks()
-  const hook = handlers.get('session/event')
-  const session = { id: 'delivery', cwd: root }
-  const filePath = 'native.svg'
-  await writeFile(join(root, filePath), '<svg xmlns="http://www.w3.org/2000/svg" width="80" height="60"><text x="2" y="12">Title</text></svg>')
-  const lookup = messageId => service.handle({ action: 'syncWorkspaceSvg', lookupOnly: true, messageId, filePath }, session)
-  const emit = (type, data) => hook(session, { type, data: { turn: 1, ...data } })
-  const content = [{ type: 'text', text: '[Editable](native.svg)' }]
-  const message = (id, blocks = content) => emit('assistant/message', { message: { id, content: blocks } })
-  const end = kind => emit('turn/end', { reason: { kind } })
-  await message('plain')
-  await end('completed')
-  assert.equal(await lookup('plain'), null)
-  await service.activateSessionFromSkill(session)
-  await message('tool', [...content, { type: 'tool-call', name: 'read' }])
-  await end('completed')
-  await message('interrupted')
-  await end('aborted')
-  assert.equal(await lookup('tool'), null)
-  assert.equal(await lookup('interrupted'), null)
-  await message('delivered')
-  assert.equal(await lookup('delivered'), null)
-  await end('completed')
-  const result = await lookup('delivered')
-  assert.equal(result.filePath, filePath)
-  assert.ok(result.layerCount >= 1)
-  const prompt = await service.buildPromptBlocks(session)
-  assert.ok(prompt.context.includes(filePath))
-  assert.ok(!prompt.context.includes(result.figureId))
+  moveMaterials = false
+  await rename(join(root, '.jds-figure'), join(root, 'saved-project'))
+  await writeFile(join(root, '.jds-figure'), 'occupied')
+  const blocked = { ...input, requestId: 'project-occupied' }
+  const saved = await generate(blocked)
+  assert.match(saved.notice, /勿重复生成/)
+  assert.equal(saved.assetId, undefined)
+  assert.deepEqual(await readFile(saved.file_path), png)
+  assert.equal((await generate(blocked)).file_path, saved.file_path)
+  assert.equal(paid, 3)
 })
 
 test('纯本地 PNG 编解码、白底反解去毛边、选区拆层平滑回填与预乘 Alpha 缩放确定性', () => {
@@ -314,284 +294,7 @@ test('BYOK 多协议配置密封存储（零明文落盘、容忍未知附加字
   }
 })
 
-test('PlotfigService 双模零污染注入、requestId 幂等防重扣、路径边界隔离与画布拆层OCC闭环', async () => {
-  const root = await mkdtemp(join(tmpdir(), 'jds-plotfig-svc-'))
-  const wsDir = join(root, 'workspace')
-  await rm(wsDir, { recursive: true, force: true }).catch(() => {})
-  await mkdtemp(join(root, 'ws-'))
-  try {
-    const creds = createMemoryCredentials()
-    const handlers = new Map()
-    const sections = []
-    const contexts = []
-    const ctx = {
-      credentials: creds,
-      workspaceRegistry: { list: () => [{ path: root, sessionIds: ['sess-1', 'sess-clean'] }] },
-      systemPrompt: {
-        section(def) { sections.push(def); return () => {} },
-        context(def) { contexts.push(def); return () => {} },
-      },
-      on(event, fn) { handlers.set(event, fn); return () => {} },
-      emit() {},
-      effect() {},
-    }
-
-    let upstreamHits = 0
-    const mockPng = createSyntheticTestPng(40, 40)
-    const service = new PlotfigService({
-      ctx,
-      dshHome: join(root, 'dsh-home'),
-      dataRoot: join(root, 'data-root'),
-      authorizeWorkspacePath: async p => p,
-      fetchFn: async () => {
-        upstreamHits++
-        return Response.json({ data: [{ b64_json: mockPng.toString('base64') }] })
-      },
-    })
-    service.installPromptHooks(ctx)
-
-    await service.handle({
-      action: 'saveProvider',
-      provider: {
-        id: 'openai-main',
-        name: 'OpenAI BYOK',
-        protocol: 'openai-images',
-        baseUrl: 'https://api.openai.com/v1',
-        apiKey: 'sk-live-test-0001',
-        models: [{ id: 'gpt-image-1', name: 'GPT Image 1' }],
-        setAsDefault: true,
-      },
-    })
-
-    // 1. 验证未开启会话 0 字节 systemPrompt 注入
-    const assembleHook = handlers.get('system-prompt/assemble')
-    const cleanSession = { id: 'sess-clean', cwd: root }
-    const cleanOut = await assembleHook({}, { agent: { session: cleanSession } }, async () => ({
-      sections: [{ name: 'jadense:plotfig-policy', text: 'stale' }],
-      contexts: [{ name: 'jadense:plotfig-context', text: 'stale' }],
-    }))
-    assert.equal(cleanOut.sections.length, 0, '未启用科研绘图的普通会话必须剥离全部绘图准则（0 字节污染）')
-    assert.equal(cleanOut.contexts.length, 0)
-
-    // 2. 开启 sess-1 科研绘图并执行幂等生成（含 {{macro}} 标题防插值校验）
-    const activeSession = { id: 'sess-1', cwd: root }
-    await service.handle({ action: 'setSessionState', enabled: true, stylePreset: 'line-art' }, activeSession)
-
-    const gen1 = await service.handle(
-      {
-        action: 'generate',
-        requestId: 'req-idem-1',
-        prompt: 'Quantum {{Hamiltonian}} circuit',
-        title: 'Fig {{1}} Circuit',
-        transparentBg: true,
-      },
-      activeSession,
-      undefined,
-      { callId: 'req-idem-1' },
-    )
-    const gen2 = await service.handle(
-      {
-        action: 'generate',
-        requestId: 'req-idem-1',
-        prompt: 'Quantum {{Hamiltonian}} circuit',
-        title: 'Fig {{1}} Circuit',
-        transparentBg: true,
-      },
-      activeSession,
-      undefined,
-      { callId: 'req-idem-1' },
-    )
-    assert.equal(upstreamHits, 1, '相同 requestId 重复投递只允许请求一次上游付费接口')
-    assert.equal(gen1.item.id, gen2.item.id)
-
-    await assert.rejects(
-      () =>
-        service.handle(
-          { action: 'generate', requestId: 'req-idem-1', prompt: 'Tampered prompt' },
-          activeSession,
-          undefined,
-          { callId: 'req-idem-1' },
-        ),
-      /不一致|不匹配/,
-    )
-
-    const activeOut = await assembleHook({}, { agent: { session: activeSession } }, async () => ({
-      sections: [],
-      contexts: [],
-    }))
-    assert.equal(activeOut.sections[0].interpolate, false, '动态提示词必须显式禁用模板插值防止 {{...}} 报错')
-    assert.equal(activeOut.contexts[0].interpolate, false)
-    assert.match(activeOut.contexts[0].text, /绘图指南目录/)
-    assert.ok(!activeOut.contexts[0].text.includes(gen1.item.id))
-
-    // 3. 验证浏览器端禁止读取任意主机路径，Agent 端禁止路径穿越逃逸
-    const outsideFile = join(tmpdir(), `outside-secret-${Date.now()}.png`)
-    await writeFile(outsideFile, mockPng)
-    try {
-      await assert.rejects(
-        () =>
-          service.handle(
-            { action: 'generate', prompt: 'Browser local probe', referenceImages: [outsideFile] },
-            activeSession,
-            undefined,
-            null, // Webview 调用
-          ),
-        /仅支持当前画布资产/,
-      )
-      await assert.rejects(
-        () =>
-          service.handle(
-            { action: 'generate', prompt: 'Agent path escape', referencePaths: [outsideFile] },
-            activeSession,
-            undefined,
-            { callId: 'escape' }, // Agent 调用越界路径
-          ),
-        /只能引用当前会话工作区目录内/,
-      )
-    } finally {
-      await rm(outsideFile, { force: true })
-    }
-
-    // 4. 选区拆出独立图层：单图无损升维为双层可编辑画板，且 OCC 检测旧 revision 冲突
-    const oldRev = gen1.revision
-    const splitRes = await service.handle(
-      {
-        action: 'pixelEdit',
-        canvasId: gen1.canvasId,
-        operation: 'extractLayer',
-        itemId: gen1.item.id,
-        rect: { x: 8, y: 8, width: 24, height: 24 },
-      },
-      activeSession,
-    )
-    const upgradedBoard = splitRes.canvas.items.find(it => it.id === gen1.item.id)
-    assert.equal(upgradedBoard.kind, 'artboard', '框选拆层后应自动升维为多层可编辑画板')
-    assert.equal(upgradedBoard.layers.length, 2)
-
-    await assert.rejects(
-      () =>
-        service.handle(
-          {
-            action: 'saveCanvas',
-            canvasId: gen1.canvasId,
-            expectedRevision: oldRev,
-            items: [],
-          },
-          activeSession,
-        ),
-      /已被对话中的新生成结果或其他窗口更新/,
-    )
-
-    // 5. 墓碑 revision 验证：删除画布后重新创建同会话画布，revision 必须严格大于删除前版本
-    const preDeleteRev = splitRes.canvas.revision
-    await service.handle({ action: 'deleteCanvas', canvasId: gen1.canvasId }, activeSession)
-    const recreated = await service.handle({ action: 'getCanvas', canvasId: gen1.canvasId }, activeSession)
-    assert.ok(recreated.canvas.revision > preDeleteRev, '重建同 ID 会话画布的 revision 必须严格高于墓碑版本')
-
-    // 6. 保存到工作区 figures/ 自动防重名覆盖
-    const exp1 = await service.handle(
-      { action: 'saveToWorkspace', workspacePath: root, filename: 'mechanism.png', base64Data: mockPng.toString('base64') },
-      activeSession,
-    )
-    const exp2 = await service.handle(
-      { action: 'saveToWorkspace', workspacePath: root, filename: 'mechanism.png', base64Data: mockPng.toString('base64') },
-      activeSession,
-    )
-    assert.equal(exp1.relativePath, 'figures/mechanism.png')
-    assert.equal(exp2.relativePath, 'figures/mechanism-2.png')
-
-    // 7. 绘图库记录聚合（listRecords）、多版本切换重命名（updateRecord）、连线拓扑保真复制（duplicateRecord）与删除清理（deleteRecord）
-    const createdBoard = await service.handle(
-      { action: 'createCanvas', forSession: false, title: '机理模板独立集', templateId: 'pipeline-3stage' },
-      activeSession,
-    )
-    const boardId = createdBoard.canvas.id
-    const tplBoard = createdBoard.canvas.items[0]
-
-    const v1Gen = await service.handle(
-      { action: 'generate', requestId: 'req-v1', prompt: 'Catalyst v1', title: '催化剂机理图' },
-      activeSession,
-    )
-    const v2Gen = await service.handle(
-      { action: 'generate', requestId: 'req-v2', prompt: 'Catalyst v2', title: '催化剂机理图', versionOf: v1Gen.item.id },
-      activeSession,
-    )
-
-    const lib1 = await service.handle({ action: 'listRecords' }, activeSession)
-    assert.equal(lib1.counts.total, 3, '多版本链合并为 1 条可见记录 + 1 个独立画板记录 + 删除画布后保留在绘图库的 1 条未关联资产')
-    assert.equal(lib1.counts.artboardCount, 2)
-    assert.equal(lib1.counts.imageCount, 1)
-    assert.equal(lib1.counts.unattachedCount, 1, '删除会话画布只解除挂载，插图资产保留在绘图库')
-    const orphanRec = lib1.records.find(r => r.figureId === gen1.item.id)
-    assert.ok(orphanRec, '被删除画布中的插图资产仍可在绘图库检索')
-    assert.equal(orphanRec.attachments.length, 0)
-    assert.equal(orphanRec.origin.sessionId, 'sess-1')
-    const imgRec = lib1.records.find(r => r.kind === 'image')
-    assert.equal(imgRec.itemId, v2Gen.item.id)
-    assert.equal(imgRec.versionCount, 2)
-    assert.equal(imgRec.versionIndex, 2)
-
-    const boardRec = lib1.records.find(r => r.kind === 'artboard' && r.canvasId === boardId)
-    assert.ok(boardRec.layerBreakdown.connector >= 2)
-    assert.ok(boardRec.searchableText.includes('分割探测器'))
-
-    // 切换回 v1 版本并重命名
-    await service.handle(
-      {
-        action: 'updateRecord',
-        canvasId: imgRec.canvasId,
-        itemId: imgRec.itemId,
-        activeVersionId: v1Gen.item.id,
-        title: '催化剂机理图（定稿）',
-      },
-      activeSession,
-    )
-    const libAfterVer = await service.handle({ action: 'listRecords' }, activeSession)
-    const switchedImg = libAfterVer.records.find(r => r.kind === 'image')
-    assert.equal(switchedImg.itemId, v1Gen.item.id)
-    assert.equal(switchedImg.title, '催化剂机理图（定稿）')
-
-    // 复制分层画板记录：验证新画板图层 ID 重新生成且连接器 fromLayerId / toLayerId 完整重映射至副本节点
-    const dupRes = await service.handle(
-      { action: 'duplicateRecord', canvasId: boardId, itemId: tplBoard.id },
-      activeSession,
-    )
-    assert.notEqual(dupRes.item.id, tplBoard.id)
-    const clonedIds = new Map(tplBoard.layers.map((l, i) => [l.id, dupRes.item.layers[i].id]))
-    assert.ok(tplBoard.layers.filter(l => l.fromLayerId && l.toLayerId).length >= 2)
-    tplBoard.layers.forEach((layer, i) => {
-      const copy = dupRes.item.layers[i]
-      assert.notEqual(copy.id, layer.id)
-      if (layer.kind !== 'connector') return
-      for (const anchor of ['fromLayerId', 'toLayerId']) {
-        assert.equal(copy[anchor], clonedIds.get(layer[anchor]), '吸附端点映射到副本节点，自由端点保持未绑定')
-      }
-      assert.deepEqual([copy.x1, copy.y1, copy.x2, copy.y2], [layer.x1, layer.y1, layer.x2, layer.y2])
-    })
-
-    // Agent 工具无权删除用户绘图记录
-    await assert.rejects(
-      () => service.handle({ action: 'deleteRecord', canvasId: boardId, itemId: tplBoard.id }, activeSession, undefined, { callId: 'agent-del' }),
-      /由用户在绘图库或画布界面执行删除/,
-    )
-
-    // 用户依次删除独立画板中的两条记录，当最后一条移除且 pruneEmptyBoard=true 时自动清理空独立画布
-    const del1 = await service.handle(
-      { action: 'deleteRecord', canvasId: boardId, itemId: tplBoard.id, pruneEmptyBoard: true },
-      activeSession,
-    )
-    assert.equal(del1.canvasDeleted, false)
-    const del2 = await service.handle(
-      { action: 'deleteRecord', canvasId: boardId, itemId: dupRes.item.id, pruneEmptyBoard: true },
-      activeSession,
-    )
-    assert.equal(del2.canvasDeleted, true)
-  } finally {
-    await rm(root, { recursive: true, force: true })
-  }
-})
-
-test('真矢量分层 SVG 序列化（含绑定连线自动跟随）与无损透明 SMask PDF 构造有效性', () => {
+test('真矢量分层 SVG 序列化（含绑定连线自动跟随）', () => {
   const board = {
     id: 'ab-svg',
     kind: 'artboard',
@@ -623,276 +326,6 @@ test('真矢量分层 SVG 序列化（含绑定连线自动跟随）与无损透
   assert.match(svg, /p &lt; 0\.001/)
   assert.match(svg, /<image href="data:image\/png;base64,AAAA"/)
   assert.doesNotMatch(svg, /id="artboard-background"/, '透明背景画板不应输出实心白底矩形')
-
-  // 验证含半透明像素的 RGBA 生成带 /SMask 软蒙版对象的 PDF 1.7
-  const rgba = new Uint8Array(8 * 6 * 4)
-  rgba[0] = 22
-  rgba[1] = 207
-  rgba[2] = 140
-  rgba[3] = 128 // 半透明像素触发 SMask
-  const pdfBytes = buildLosslessPdfBytes(8, 6, rgba, '科研插图测试')
-  const pdfText = Buffer.from(pdfBytes).toString('latin1')
-  assert.match(pdfText, /^%PDF-1\.7/)
-  assert.match(pdfText, /\/SMask 6 0 R/, '透明插图 PDF 必须包含 /SMask 软透明蒙版对象')
-  assert.match(pdfText, /xref\n0 8/)
-  assert.match(pdfText, /%%EOF\s*$/)
-})
-
-test('多图会话按插图标签隔离图层：list 零图层开销、inspect 仅返回目标第4图图层、AI 操作期间锁定目标图且不阻塞人类编辑第1图', async () => {
-  const root = await mkdtemp(join(tmpdir(), 'jds-plotfig-tabs-lock-'))
-  try {
-    const creds = createMemoryCredentials()
-    const ctx = {
-      credentials: creds,
-      workspaceRegistry: { list: () => [{ path: root, sessionIds: ['sess-multi'] }] },
-      emit() {},
-      effect() {},
-    }
-
-    const mockPng = createSyntheticTestPng(32, 32)
-    let gateSlowFetch = null
-    const service = new PlotfigService({
-      ctx,
-      dshHome: join(root, 'dsh-home'),
-      dataRoot: join(root, 'data-root'),
-      authorizeWorkspacePath: async p => p,
-      fetchFn: async (_url, init) => {
-        const body = init?.body ? JSON.parse(init.body) : {}
-        if (String(body.prompt || '').includes('SLOW_FIG4_EDIT') && gateSlowFetch) {
-          await gateSlowFetch
-        }
-        return Response.json({ data: [{ b64_json: mockPng.toString('base64') }] })
-      },
-    })
-
-    await service.handle({
-      action: 'saveProvider',
-      provider: {
-        id: 'openai-lock',
-        name: 'OpenAI Lock Test',
-        protocol: 'openai-images',
-        baseUrl: 'https://api.openai.com/v1',
-        apiKey: 'sk-lock-test-9999',
-        models: [{ id: 'gpt-image-1', name: 'GPT Image 1' }],
-        setAsDefault: true,
-      },
-    })
-
-    const session = { id: 'sess-multi', cwd: root }
-    await service.handle({ action: 'setSessionState', enabled: true }, session)
-
-    // 1. 在同一对话中依次创建 4 幅独立科研插图（含模板画板、生图位图与自定义分层画板）
-    const fig1 = await service.handle(
-      { action: 'compose_artboard', templateId: 'pipeline-3stage', title: '图1：三阶段流水线' },
-      session,
-      undefined,
-      { callId: 'c-fig1' },
-    )
-    const fig2 = await service.handle(
-      { action: 'generate', requestId: 'c-fig2', prompt: 'Catalyst surface', title: '图2：催化剂形貌' },
-      session,
-      undefined,
-      { callId: 'c-fig2' },
-    )
-    // 验证独立位图插图天生具备自身的单元素 layers 图层栈与 itemRevision
-    const stored = async figureId => (await service.handle({ action: 'getCanvas' }, session)).canvas.items.find(item => item.id === figureId)
-    assert.equal(fig2.item.layers, undefined)
-    assert.equal(fig2.item.layerCount, 1)
-    const generatedLayer = (await stored(fig2.figureId)).layers[0]
-    assert.equal(generatedLayer.assetId, fig2.asset.id)
-    assert.equal(fig2.layerId, generatedLayer.id)
-    assert.equal(fig2.item.itemRevision, 1)
-
-    const fig3 = await service.handle(
-      { action: 'compose_artboard', templateId: 'closed-loop', title: '图3：闭环反馈系统' },
-      session,
-      undefined,
-      { callId: 'c-fig3' },
-    )
-    const fig4 = await service.handle(
-      {
-        action: 'compose_artboard',
-        title: '图4：消融对照模块',
-        width: 1100,
-        height: 620,
-        layers: [
-          { id: 'shp-f4-box', kind: 'shape', name: 'Fig4 容器', x: 60, y: 80, width: 320, height: 180 },
-          { id: 'txt-f4-title', kind: 'text', name: 'Fig4 标题', x: 80, y: 100, text: 'Original Fig4 Label' },
-        ],
-      },
-      session,
-      undefined,
-      { callId: 'c-fig4' },
-    )
-
-    // 2. 验证绘图工具 list 功能：列出 4 幅插图标签索引，且不携带任何 layers 数组
-    const listRes = await service.handle(
-      { action: 'list', unknownExtraField: 'ignored' },
-      session,
-      undefined,
-      { callId: 'c-list' },
-    )
-    assert.equal(listRes.figureCount, 4)
-    assert.equal(listRes.figures.length, 4)
-    assert.deepEqual(
-      listRes.figures.map(f => [f.index, f.figureId, f.title]),
-      [
-        [1, fig1.figureId, '图1：三阶段流水线'],
-        [2, fig2.figureId, '图2：催化剂形貌'],
-        [3, fig3.figureId, '图3：闭环反馈系统'],
-        [4, fig4.figureId, '图4：消融对照模块'],
-      ],
-    )
-    for (const entry of listRes.figures) {
-      assert.equal('layers' in entry, false, 'list 目录禁止混入具体图层明细以节约上下文')
-    }
-
-    // 3. 验证单图隔离 inspect：当 AI 检视第 4 张图时，绝不混入图 1/2/3 的任何图层 ID 或文本
-    const inspectFig4 = await service.handle(
-      { action: 'inspect', figureId: fig4.figureId, extraHint: true },
-      session,
-      undefined,
-      { callId: 'c-inspect-4' },
-    )
-    assert.equal(inspectFig4.isolatedFigure, true)
-    assert.equal(inspectFig4.figure.id, fig4.figureId)
-    assert.equal(inspectFig4.figure.layers.length, 2)
-    const serializedInspect = JSON.stringify(inspectFig4)
-    assert.doesNotMatch(serializedInspect, /Stage I 输入模块|Hypothesis Formulation/, '检视图4时严禁泄漏图1或图3的内部图层')
-
-    // 4. 验证 AI 使用 update_layers (默认 patch) 局部修改第 4 张图某个文本层：保留图 4 其余层且不影响图 1/2/3，同时支持给单层位图图 2 追加矢量标注层
-    const patchedFig4 = await service.handle(
-      {
-        action: 'update_layers',
-        figureId: fig4.figureId,
-        layers: [{ id: 'txt-f4-title', kind: 'text', text: 'Refined Fig4 Mechanism' }],
-      },
-      session,
-      undefined,
-      { callId: 'c-patch-4' },
-    )
-    assert.equal(patchedFig4.artboard.layerCount, 2, 'patch 更新应原位保留未改动的 shp-f4-box 图层')
-    const patchedBoard = await stored(fig4.figureId)
-    assert.equal(patchedBoard.layers.find(l => l.id === 'txt-f4-title').text, 'Refined Fig4 Mechanism')
-
-    const annotatedFig2 = await service.handle(
-      {
-        action: 'update_layers',
-        figureId: fig2.figureId,
-        layers: [{ id: 'txt-f2-tag', kind: 'text', text: '(a) SEM Morphology', x: 24, y: 24 }],
-      },
-      session,
-      undefined,
-      { callId: 'c-annotate-2' },
-    )
-    assert.equal(annotatedFig2.artboard.kind, 'artboard', '位图插图叠加文本标注后应无缝升维为多层画板并保留底图')
-    assert.equal(annotatedFig2.artboard.layerCount, 2)
-    assert.equal((await stored(fig2.figureId)).layers[0].assetId, fig2.asset.id)
-
-    // 5. 验证 AI 操作第 4 张图时的单图交互锁：锁住图 4 人工修改，但允许人类同时无冲突保存图 1！
-    let releaseSlowFetch
-    gateSlowFetch = new Promise(resolve => {
-      releaseSlowFetch = resolve
-    })
-
-    const aiJobOnFig4 = service.handle(
-      {
-        action: 'generate',
-        requestId: 'c-slow-fig4',
-        figureId: fig4.figureId,
-        transparentBg: true,
-        prompt: 'SLOW_FIG4_EDIT inset subfigure',
-        title: 'Fig4 子配图',
-      },
-      session,
-      undefined,
-      { callId: 'c-slow-fig4' },
-    )
-
-    // 等待异步任务进入上游 fetch 阶段并持有图 4 锁
-    for (let i = 0; i < 30; i++) {
-      const st = await service.handle({ action: 'getLocks', canvasId: fig4.canvasId }, session)
-      if (st.activeLocks.length > 0) break
-      await new Promise(r => setTimeout(r, 10))
-    }
-
-    const lockSnap = await service.handle({ action: 'getLocks', canvasId: fig4.canvasId }, session)
-    assert.equal(lockSnap.activeLocks.length, 1)
-    assert.equal(lockSnap.activeLocks[0].figureId, fig4.figureId)
-    assert.equal(lockSnap.activeLocks[0].actor, 'ai')
-
-    // 5a) 人类尝试修改或删除正被 AI 锁定的图 4：必须被 PLOTFIG_FIGURE_LOCKED (423) 拦截
-    await assert.rejects(
-      () =>
-        service.handle(
-          {
-            action: 'saveFigure',
-            canvasId: fig4.canvasId,
-            figureId: fig4.figureId,
-            expectedItemRevision: patchedFig4.artboard.itemRevision,
-            item: { ...patchedBoard, title: '人类并发抢改图4' },
-          },
-          session,
-        ),
-      err => err?.code === 'PLOTFIG_FIGURE_LOCKED' && err?.status === 423,
-    )
-    await assert.rejects(
-      () =>
-        service.handle(
-          { action: 'deleteRecord', canvasId: fig4.canvasId, itemId: fig4.figureId },
-          session,
-        ),
-      err => err?.code === 'PLOTFIG_FIGURE_LOCKED',
-    )
-    await assert.rejects(
-      () => service.handle({ action: 'deleteCanvas', canvasId: fig4.canvasId }, session),
-      err => err?.code === 'PLOTFIG_FIGURE_LOCKED',
-    )
-
-    // 5b) 同一时刻人类切换到图 1 进行编辑并调用 saveFigure：完全不受图 4 AI 锁影响，零冲突保存成功！
-    const savedFig1ByHuman = await service.handle(
-      {
-        action: 'saveFigure',
-        canvasId: fig1.canvasId,
-        figureId: fig1.figureId,
-        expectedItemRevision: fig1.artboard.itemRevision,
-        item: { ...await stored(fig1.figureId), title: '图1：人类已微调定稿' },
-        viewport: { x: 64, y: 52, zoom: 1.1 },
-      },
-      session,
-    )
-    assert.equal(savedFig1ByHuman.item.title, '图1：人类已微调定稿')
-    assert.equal(savedFig1ByHuman.item.itemRevision, 2)
-
-    // 5c) 放行 AI 完成图 4 操作：锁自动解除，且人类对图 1 的修改与 AI 对图 4 追加的子图层同时完好保留
-    releaseSlowFetch()
-    const finishedAiFig4 = await aiJobOnFig4
-    assert.equal(finishedAiFig4.item.layerCount, 3, 'AI 生成的透明子图层应成功追加至图 4')
-
-    const locksAfter = await service.handle({ action: 'getLocks', canvasId: fig4.canvasId }, session)
-    assert.equal(locksAfter.activeLocks.length, 0, 'AI 任务结束后必须立即自动释放图 4 锁')
-
-    const finalCanvas = (await service.handle({ action: 'getCanvas', canvasId: fig4.canvasId }, session)).canvas
-    const finalFig1 = finalCanvas.items.find(it => it.id === fig1.figureId)
-    const finalFig4 = finalCanvas.items.find(it => it.id === fig4.figureId)
-    assert.equal(finalFig1.title, '图1：人类已微调定稿', '人类在图 1 的并发保存结果不得被图 4 的 AI 回写覆盖')
-    assert.equal(finalFig4.layers.length, 3)
-
-    // 解锁后人类可正常继续微调保存图 4
-    const unlockedHumanSave4 = await service.handle(
-      {
-        action: 'saveFigure',
-        canvasId: fig4.canvasId,
-        figureId: fig4.figureId,
-        expectedItemRevision: finalFig4.itemRevision,
-        item: { ...finalFig4, title: '图4：AI生成后人工精修' },
-      },
-      session,
-    )
-    assert.equal(unlockedHumanSave4.item.title, '图4：AI生成后人工精修')
-  } finally {
-    await rm(root, { recursive: true, force: true })
-  }
 })
 
 test('/jds-figure 内置技能注册（userInvocable 零目录污染）、手势边界校验与 agent/pre-step 多轮会话自动激活', async t => {
@@ -1002,7 +435,7 @@ test('/jds-figure 内置技能注册（userInvocable 零目录污染）、手势
   assert.deepEqual(loadedDef.invocation, { modelInvocable: false, userInvocable: true })
   assert.ok(loadedDef.content.includes(PLOTFIG_HARNESS_POLICY), '技能正文应完整包含科研绘图准则')
   assert.match(loadedDef.content, /GPT Image 1/, '技能正文应动态反映当前默认绘图模型')
-  assert.match(loadedDef.content, /Slop|slop/, '技能正文应包含防低质 AI slop 图像指令')
+  assert.match(loadedDef.content, /伪显微证据/, '技能正文应明确禁止生成伪显微证据')
   assert.doesNotMatch(loadedDef.content, /list_models|jadense_plotfig_canvas/)
   assert.deepEqual(loadedDef.resourceBase, candidates[0].resourceBase)
   assert.equal(loadedDef.resourceBase.kind, 'directory')

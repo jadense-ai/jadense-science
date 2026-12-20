@@ -1,8 +1,8 @@
 {
   "name": "@jadense/science",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "icon": "./assets/logo.svg",
-  "description": "Jadense Science（攻玉科研）：面向 DeepSeek Harness 的开源科研工作台，提供双模科研模式、结构化文献库与保活学术阅读器、绘图库与可编辑科研插图、攻玉文本与生图模型算力接入",
+  "description": "Jadense Science（攻玉科研）为 DeepSeek Harness 提供文献库、学术阅读器、jds-figure 科研绘图工作台和攻玉账号模型接入。",
   "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
@@ -23,28 +23,37 @@
   },
   "files": [
     "assets/*.svg",
-    "skills/jds-figure/**/*.md",
+    "skills/jds-figure/SKILL.md",
+    "skills/jds-figure/README.md",
+    "skills/jds-figure/README.zh-CN.md",
+    "skills/jds-figure/package-lock.json",
+    "skills/jds-figure/references",
+    "skills/jds-figure/templates",
+    "skills/jds-figure/journals",
+    "skills/jds-figure/conferences",
+    "skills/jds-figure/engine",
+    "skills/jds-figure/studio",
+    "skills/jds-figure/providers",
+    "skills/jds-figure/scripts",
+    "skills/jds-figure/assets",
+    "skills/jds-figure/dist",
+    "skills/jds-figure/package.json",
+    "skills/jds-figure/LICENSE",
+    "skills/jds-figure/tests",
     "src/*.js",
     "dist/client.js",
     "dist/scholar.js",
     "dist/zip.js",
     "dist/xmldom.js",
     "dist/pdf-node.js",
-    "dist/plotfig-preview-worker.js",
-    "dist/plotfig-svg-runtime.js",
-    "dist/plotfig-delivery.js",
     "dist/LICENSE-marked.txt",
     "dist/LICENSE-svgpath.txt",
-    "dist/resvg.wasm",
-    "dist/webp-dec.wasm",
     "dist/NotoSansHans-Regular.otf",
     "dist/NotoSansHans-Bold.otf",
     "dist/LICENSE-fflate.txt",
     "dist/LICENSE-xmldom.txt",
     "dist/LICENSE-pdfjs-dist.txt",
     "dist/LICENSE-noto.txt",
-    "dist/LICENSE-jsquash-webp.txt",
-    "dist/LICENSE-libwebp.txt",
     "dist/LICENSE-resvg.txt",
     "vendor/scholar/LICENSE",
     "cordis.patch.yml",
@@ -55,7 +64,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.2.2-rc.3"
+    "dsh": "^0.2.2-rc.3 || ^0.3.0-rc.4"
   },
   "dsh": {
     "bundle": {
@@ -85,11 +94,11 @@
     "build": "node build.mjs",
     "prepack": "npm run build",
     "test": "node --test test/*.test.js",
+    "test:figure": "npm run build && node --test skills/jds-figure/tests/*.test.mjs",
     "pretest": "npm run build"
   },
   "devDependencies": {
     "@embedpdf/fonts-sc": "1.0.0",
-    "@jsquash/webp": "1.5.0",
     "@resvg/resvg-wasm": "2.6.2",
     "@xmldom/xmldom": "^0.9.12",
     "esbuild": "0.27.3",
@@ -98,6 +107,10 @@
     "pdfjs-dist": "^4.10.38",
     "playwright-core": "1.62.1",
     "svgpath": "2.6.0",
-    "three": "0.187.0"
+    "three": "0.187.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "pngjs": "7.0.0",
+    "csv-parse": "6.1.0"
   }
 }

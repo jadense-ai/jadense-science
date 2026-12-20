@@ -1,0 +1,204 @@
+{
+  "id": "conf-acl-2026-main",
+  "name": "ACL 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "ACL 2026 · 主会长文、短文 · 正文图",
+  "columnWidthsMm": {
+    "single": 77,
+    "double": 160
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {
+    "preferredVector": [
+      "PDF",
+      "EPS"
+    ]
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "review",
+    "notes": "核对 ARR 清单和 ACL 政策。写作或编码辅助的披露规则不能作为生成图像的许可。"
+  },
+  "notes": [
+    "图表至少占一栏，不绕排。图注放在图下，10 pt。图内字尽量与 11 pt 正文协调，核对灰度打印可读性。"
+  ],
+  "sources": [
+    {
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/",
+      "scope": "Author instructions · 主会长文、短文 / formatting"
+    },
+    {
+      "url": "https://aclrollingreview.org/cfp#paper-submission-and-templates",
+      "scope": "ARR · Paper submission and templates"
+    },
+    {
+      "url": "https://acl-org.github.io/ACLPUB/formatting.html",
+      "scope": "ACLPUB · Layout / Figures and tables"
+    },
+    {
+      "url": "https://aclrollingreview.org/cfp",
+      "scope": "AI Writing/Coding Assistance Policy"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ACL 2026 · 主会长文、短文 · 正文图",
+      "level": "recommended",
+      "condition": "A4，单栏 7.7 cm、栏距 0.6 cm。跨栏 77 × 2 + 6 mm",
+      "details": {
+        "single": 77,
+        "double": 160
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ACL 2026 · 主会长文、短文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 77
+        },
+        "double": {
+          "max": 160
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ACL 2026 · 主会长文、短文 · 正文图",
+      "level": "required",
+      "condition": "单行居中，多行左对齐",
+      "details": {
+        "position": "below",
+        "fontPt": 10
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ACL 2026 · 主会长文、短文 · 正文图",
+      "level": "recommended",
+      "condition": "图件",
+      "details": {
+        "preferredVector": [
+          "PDF",
+          "EPS"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ACL 2026 · 主会长文、短文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "图表至少占一栏，不绕排。图注放在图下，10 pt。图内字尽量与 11 pt 正文协调，核对灰度打印可读性。"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "ACL 2026 · 主会长文、短文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "review",
+        "notes": "核对 ARR 清单和 ACL 政策。写作或编码辅助的披露规则不能作为生成图像的许可。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "series": "acl",
+  "year": 2026,
+  "track": "主会长文、短文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "图表至少占一栏，不绕排。图注放在图下，10 pt。图内字尽量与 11 pt 正文协调，核对灰度打印可读性。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 77
+    },
+    "double": {
+      "max": 160
+    }
+  }
+}

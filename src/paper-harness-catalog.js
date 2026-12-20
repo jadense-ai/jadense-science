@@ -360,11 +360,11 @@ export const PAPER_SKILLS = [
     supportsResultsPending: false,
     description: '离线将学术 Markdown 与 .bib 编译为标准 Word（.docx）文档，支持双击可编辑公式、学术三线表、4 套引文格式与高校模板。',
     skillDescription:
-      '本机离线将学术 Markdown + BibTeX 编译为符合期刊或学位论文规范的可编辑 Word（.docx）：支持原生可编辑公式与编号、学术三线表、plotfig 插图题注、GB/T 7714 / Nature / IEEE / APA 引文格式及高校 .docx 模板正文注入',
+      '本机离线将学术 Markdown + BibTeX 编译为符合期刊或学位论文规范的可编辑 Word（.docx）：支持原生可编辑公式与编号、学术三线表、插图题注、GB/T 7714 / Nature / IEEE / APA 引文格式及高校 .docx 模板正文注入',
     deliverable: '公式可双击编辑的标准排版 .docx 文档 + 导出前格式检查摘要',
     capabilities: [
       { title: '原生可编辑公式与编号', detail: '离线将 LaTeX 与化学式转为 Word 原生公式对象，支持右对齐编号。' },
-      { title: '学术三线表与高清插图', detail: '自动生成标准学术三线表，嵌入工作区与绘图库插图及题注。' },
+      { title: '学术三线表与高清插图', detail: '自动生成标准学术三线表，嵌入工作区插图及题注。' },
       { title: '多套引文格式与高校模板', detail: '内置 GB/T 7714、Nature、IEEE、APA 格式，可保留学校模板封面并写入正文。' },
     ],
     example: '请将当前工作区的 manuscript.md 与 references.bib 按中文学位论文规范（GB/T 7714 引文 + 三线表 + 原生公式）导出为 Word 文档。',

@@ -1,0 +1,321 @@
+{
+  "id": "science-advances",
+  "name": "Science Advances",
+  "stage": "revision_and_publication",
+  "scope": "AAAS Science Advances专刊，2026修回制图指南",
+  "columnWidthsMm": {
+    "single": 90,
+    "double": 184
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": [
+      "Myriad"
+    ],
+    "fontPt": {
+      "min": 6,
+      "max": null,
+      "default": 8
+    },
+    "panelLabelPt": 9
+  },
+  "linePt": {
+    "min": 0.28,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "photo": {
+      "requiredMin": 300
+    },
+    "grayscale": {
+      "requiredMin": 300
+    },
+    "color": {
+      "requiredMin": 300
+    },
+    "blackWhiteLineArt": {
+      "requiredMin": 1200
+    },
+    "combination": {
+      "recommendedMin": 300
+    },
+    "embeddedRaster": {
+      "recommendedMin": 300
+    },
+    "generalRecommendedRange": [
+      300,
+      600
+    ]
+  },
+  "formats": {
+    "preferredVector": [
+      "AI",
+      "PDF"
+    ],
+    "requiredRasterBlackWhiteLineArt": [
+      "TIFF",
+      "PNG"
+    ],
+    "requiredRasterGrayscaleOrColor": [
+      "TIFF",
+      "JPEG"
+    ],
+    "requiredColorMode": "RGB",
+    "rejected": [
+      "Word",
+      "PowerPoint",
+      "由Word或PowerPoint转换的图文件"
+    ]
+  },
+  "panelLabels": {
+    "case": "upper",
+    "example": [
+      "A",
+      "B",
+      "C"
+    ],
+    "fontPt": 9,
+    "bold": true,
+    "italic": null,
+    "position": "upper-left",
+    "level": "required",
+    "positionLevel": "recommended"
+  },
+  "aiImagePolicy": {
+    "ref": "science_journals",
+    "scope": "AAAS Science系列期刊，适用于Science及Science Advances",
+    "generative": "editor_permission_required",
+    "illustrativeImage": "禁止AI生成、润饰、纠正、编辑或排版纯示意用途的图片及图解，例外须与编辑确认并获得明确许可",
+    "researchDataVisualization": "允许有条件地编辑或排版研究数据和结果可视化",
+    "disclosure": "数据可视化编辑须在致谢中声明模型名称和版本，研究过程中的AI数据生成或分析须在方法中披露，并按编辑政策在投稿信说明相关使用情况",
+    "exceptions": "直接研究AI或机器学习的稿件可逐案申请，投稿时披露",
+    "sources": {
+      "editorialPolicy": "https://www.science.org/content/page/science-journals-editorial-policies",
+      "usageGuide2026": "https://www.science.org/cms/asset/90bfdd0e-1aa3-474a-8421-041efd87cb4e/sept26_science_journals_guidelines_ai_use.pdf"
+    }
+  },
+  "notes": [
+    "初投稿格式灵活，图片置于合并PDF及稿件内。修回时逐图上传，并与合并PDF中的图完全一致。",
+    "2026指南明确要求黑白位图线稿至少1200 dpi，同时一般性建议不超过600 dpi以避免降采样，保留图种专用要求。",
+    "指南第6页允许清晰且无像素化的低于300 dpi图片作为例外，不作为通用最低标准。",
+    "图注排版参考Myriad Regular 7.5 pt、行距10 pt，不属于图内文字字号。"
+  ],
+  "sources": [
+    {
+      "scope": "authors",
+      "url": "https://www.science.org/content/page/science-advances-information-authors"
+    },
+    {
+      "scope": "figureGuide2026",
+      "url": "https://www.science.org/cms/asset/a720088d-4243-48fb-92d8-14a24f180a0f/sciadv_guide_to_preparing_figures_2026.pdf"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "recommended",
+      "condition": "需要中间宽度时，非完整双栏图不应超过144 mm",
+      "details": {
+        "recommended": {
+          "single": 90,
+          "double": 184
+        },
+        "conditional": {
+          "intermediate": {
+            "minExclusive": 90,
+            "max": 144
+          }
+        },
+        "condition": "需要中间宽度时，非完整双栏图不应超过144 mm"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "see_details",
+      "condition": "双栏图与图注合计须放入页高范围",
+      "details": {
+        "pageLimit": 227.5,
+        "doubleColumnRecommended": 199,
+        "condition": "双栏图与图注合计须放入页高范围"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "requiredDefault": 8,
+        "conditionalMin": 6,
+        "allowedWhenNeeded": [
+          6,
+          7,
+          8
+        ],
+        "symbolRecommendedRange": [
+          6,
+          8
+        ],
+        "excludes": "panelLabels"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "requiredCategory": "sans-serif",
+        "preferred": [
+          "Myriad"
+        ],
+        "equivalentAllowed": true
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredMin": 0.28,
+        "max": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photo": {
+          "requiredMin": 300
+        },
+        "grayscale": {
+          "requiredMin": 300
+        },
+        "color": {
+          "requiredMin": 300
+        },
+        "blackWhiteLineArt": {
+          "requiredMin": 1200
+        },
+        "combination": {
+          "recommendedMin": 300
+        },
+        "embeddedRaster": {
+          "recommendedMin": 300
+        },
+        "generalRecommendedRange": [
+          300,
+          600
+        ]
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "preferredVector": [
+          "AI",
+          "PDF"
+        ],
+        "requiredRasterBlackWhiteLineArt": [
+          "TIFF",
+          "PNG"
+        ],
+        "requiredRasterGrayscaleOrColor": [
+          "TIFF",
+          "JPEG"
+        ],
+        "requiredColorMode": "RGB",
+        "rejected": [
+          "Word",
+          "PowerPoint",
+          "由Word或PowerPoint转换的图文件"
+        ]
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "case": "upper",
+        "example": [
+          "A",
+          "B",
+          "C"
+        ],
+        "fontPt": 9,
+        "bold": true,
+        "italic": null,
+        "position": "upper-left",
+        "level": "required",
+        "positionLevel": "recommended"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "revision_and_publication",
+      "appliesTo": "AAAS Science Advances专刊，2026修回制图指南",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "ref": "science_journals",
+        "scope": "Science系列期刊通则"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ]
+}

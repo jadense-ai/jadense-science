@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>Effect estimates across eight studies</title>
+  <desc>a, Forest plot. b, Funnel plot. c, Weight (%). d, RR after omission. The diamond is the inverse-variance fixed-effect estimate. Whiskers represent 95% intervals. The funnel limits use ±1.96 standard errors. Each sensitivity point omits one study. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · Forest plot">
+  <g id="forest-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="forest-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Study</text>
+  <text id="forest-text-3" x="318" y="21.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Risk ratio</text>
+  <text id="forest-text-4" x="572" y="21.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">RR (95% CI)</text>
+  <g id="forest-connector-5">
+    <path d="M 30 43 L 664 43" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-6">
+    <path d="M 318 47 L 318 459" fill="none" stroke="#526878" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.199999999999999 3" />
+  </g>
+  <g id="forest-connector-7">
+    <path d="M 293.2146598871366 47 L 293.2146598871366 459" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-8" x="64" y="74.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S1</text>
+  <g id="forest-connector-9">
+    <path d="M 206.91599641383775 70 L 315.42159641383773 70" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-10">
+    <rect x="254.29379641383775" y="63.125" width="13.750000000000002" height="13.750000000000002" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-11" x="575" y="74.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.72 (0.53–0.99)</text>
+  <text id="forest-text-12" x="64" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S2</text>
+  <g id="forest-connector-13">
+    <path d="M 256.7166601165502 112 L 405.9118601165502 112" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-14">
+    <rect x="326.3142601165502" y="107" width="10.000000000000002" height="10.000000000000002" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-15" x="575" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1.08 (0.70–1.66)</text>
+  <text id="forest-text-16" x="64" y="158.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S3</text>
+  <g id="forest-connector-17">
+    <path d="M 250.53806402395344 154 L 325.13566402395344 154" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-18">
+    <rect x="277.83686402395347" y="144" width="20.000000000000004" height="20.000000000000004" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-19" x="575" y="158.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.84 (0.68–1.04)</text>
+  <text id="forest-text-20" x="64" y="200.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S4</text>
+  <g id="forest-connector-21">
+    <path d="M 161.27993632604304 196 L 303.69353632604304 196" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-22">
+    <rect x="227.24864108794782" y="190.76190476190476" width="10.476190476190476" height="10.476190476190476" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-23" x="575" y="200.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.61 (0.40–0.92)</text>
+  <text id="forest-text-24" x="64" y="242.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S5</text>
+  <g id="forest-connector-25">
+    <path d="M 286.5521222122964 238 L 415.4025222122964 238" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-26">
+    <rect x="345.18784852808585" y="232.21052631578948" width="11.578947368421053" height="11.578947368421053" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-27" x="575" y="242.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1.21 (0.83–1.76)</text>
+  <text id="forest-text-28" x="64" y="284.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S6</text>
+  <g id="forest-connector-29">
+    <path d="M 261.9768267287899 280 L 329.7928267287899 280" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-30">
+    <rect x="284.8848267287899" y="269" width="22" height="22" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-31" x="575" y="284.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.88 (0.72–1.07)</text>
+  <text id="forest-text-32" x="64" y="326.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S7</text>
+  <g id="forest-connector-33">
+    <path d="M 265.1619949479959 322 L 356.71359494799583 322" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-34">
+    <rect x="302.78964679984773" y="313.85185185185185" width="16.296296296296298" height="16.296296296296298" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-35" x="575" y="326.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.96 (0.74–1.25)</text>
+  <text id="forest-text-36" x="64" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#2863a2">S8</text>
+  <g id="forest-connector-37">
+    <path d="M 219.57643630085494 364 L 334.8636363008549 364" fill="none" stroke="#192f41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-shape-38">
+    <rect x="270.7494480655608" y="357.52941176470586" width="12.941176470588236" height="12.941176470588236" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <text id="forest-text-39" x="575" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.79 (0.57–1.10)</text>
+  <text id="forest-text-40" x="64" y="442.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="700" font-style="normal" fill="#007e79">Pooled</text>
+  <g id="forest-connector-41">
+    <path d="M 30 398 L 664 398" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="forest-shape-42" d="M275.87 438 L293.21 428 L310.56 438 L293.21 448 Z" fill="#007e79" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="forest-text-43" x="575" y="442.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.87 (0.78–0.96)</text>
+  <g id="forest-connector-44">
+    <path d="M 122 483 L 479 483" fill="none" stroke="#192f41" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-45">
+    <path d="M 159.4817033857712 483 L 159.4817033857712 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-46" x="159.4817033857712" y="509.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.4</text>
+  <g id="forest-connector-47">
+    <path d="M 229.6271670884836 483 L 229.6271670884836 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-48" x="229.6271670884836" y="509.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.6</text>
+  <g id="forest-connector-49">
+    <path d="M 279.3961656226417 483 L 279.3961656226417 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-50" x="279.3961656226417" y="509.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.8</text>
+  <g id="forest-connector-51">
+    <path d="M 318 483 L 318 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-52" x="318" y="509.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1</text>
+  <g id="forest-connector-53">
+    <path d="M 388.14546370271245 483 L 388.14546370271245 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-54" x="388.14546370271245" y="509.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">1.5</text>
+  <g id="forest-connector-55">
+    <path d="M 437.9144622368705 483 L 437.9144622368705 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-56" x="437.9144622368705" y="509.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">2</text>
+  <text id="forest-text-57" x="305" y="546.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Risk ratio (log scale)</text>
+  </g>
+  <g id="import-group-57" aria-label="B · Funnel plot">
+  <g id="forest-text-58">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="695" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="forest-text-59" x="718" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Standard error</text>
+  <g id="forest-connector-60">
+    <path d="M 750 48 L 1086 48" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-61" x="724" y="52.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0</text>
+  <g id="forest-connector-62">
+    <path d="M 750 118 L 1086 118" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-63" x="724" y="122.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.1</text>
+  <g id="forest-connector-64">
+    <path d="M 750 188 L 1086 188" fill="none" stroke="#bbccd1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-65" x="724" y="192.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.2</text>
+  <path id="forest-shape-66" d="M887.77 48 L784.38 223 L991.16 223 Z" fill="#eaeff6" fill-rule="evenodd" stroke="#2863a2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="forest-connector-67">
+    <path d="M 887.770481134022 48 L 887.770481134022 223" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" />
+  </g>
+  <g id="forest-shape-68">
+    <ellipse cx="848.6856418689003" cy="160" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-69">
+    <ellipse cx="934.238779679723" cy="202" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-70">
+    <ellipse cx="881.2114353124518" cy="125" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-71">
+    <ellipse cx="813.7034760970814" cy="195" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-72">
+    <ellipse cx="958.220895877425" cy="181" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-73">
+    <ellipse cx="891.0271586114143" cy="118" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-74">
+    <ellipse cx="909.3865591562262" cy="142.5" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <g id="forest-shape-75">
+    <ellipse cx="868.2625876270542" cy="167" rx="4" ry="4" fill="#2863a2" stroke="#ffffff" stroke-width="1" />
+  </g>
+  <text id="forest-text-76" x="791.4" y="246.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">−0.6</text>
+  <text id="forest-text-77" x="854.7" y="246.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">−0.3</text>
+  <text id="forest-text-78" x="918" y="246.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0</text>
+  <text id="forest-text-79" x="981.3" y="246.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.3</text>
+  <text id="forest-text-80" x="1044.6" y="246.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">0.6</text>
+  <text id="forest-text-81" x="918" y="267.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">log(RR)</text>
+  </g>
+  <g id="import-group-81" aria-label="C · Weight (%)">
+  <g id="forest-text-82">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="697" y="314.2726168791743">c</tspan>
+    </text>
+  </g>
+  <text id="forest-text-83" x="720" y="314.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Weight (%)</text>
+  <g id="forest-connector-84">
+    <path d="M 733 399 L 738 399" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-85" x="729" y="403.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="forest-connector-86">
+    <path d="M 738 366 L 1089 366" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-87">
+    <path d="M 733 366 L 738 366" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-88" x="729" y="370.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">15</text>
+  <g id="forest-connector-89">
+    <path d="M 738 333 L 1089 333" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-90">
+    <path d="M 733 333 L 738 333" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-91" x="729" y="337.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="forest-connector-92">
+    <path d="M 738 333 L 738 399" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-93">
+    <path d="M 738 399 L 1089 399" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-94">
+    <path d="M 777 399 L 777 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-95" x="777" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S1</text>
+  <g id="forest-connector-96">
+    <path d="M 816 399 L 816 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-97" x="816" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S2</text>
+  <g id="forest-connector-98">
+    <path d="M 855 399 L 855 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-99" x="855" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S3</text>
+  <g id="forest-connector-100">
+    <path d="M 894 399 L 894 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-101" x="894" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S4</text>
+  <g id="forest-connector-102">
+    <path d="M 933 399 L 933 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-103" x="933" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S5</text>
+  <g id="forest-connector-104">
+    <path d="M 972 399 L 972 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-105" x="972" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S6</text>
+  <g id="forest-connector-106">
+    <path d="M 1011 399 L 1011 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-107" x="1011" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S7</text>
+  <g id="forest-connector-108">
+    <path d="M 1050 399 L 1050 404" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-109" x="1050" y="420.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S8</text>
+  <g id="forest-shape-110">
+    <rect x="767" y="376.51602182846096" width="20" height="22.483978171539036" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-111">
+    <rect x="806" y="387.1076479092686" width="20" height="11.892352090731379" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-112">
+    <rect x="845" y="351.4305916370745" width="20" height="47.569408362925515" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-113">
+    <rect x="884" y="385.9480761634603" width="20" height="13.051923836539686" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-114">
+    <rect x="923" y="383.0556830694903" width="20" height="15.944316930509672" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-115">
+    <rect x="962" y="341.4410158808601" width="20" height="57.55898411913989" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-116">
+    <rect x="1001" y="367.41756701281764" width="20" height="31.582432987182358" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  <g id="forest-shape-117">
+    <rect x="1040" y="379.08339649856754" width="20" height="19.916603501432462" rx="0" ry="0" fill="#2863a2" stroke="none" stroke-width="0" />
+  </g>
+  </g>
+  <g id="import-group-117" aria-label="D · RR after omission">
+  <g id="forest-text-118">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="697" y="460.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="forest-text-119" x="720" y="460.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">RR after omission</text>
+  <g id="forest-connector-120">
+    <path d="M 733 546 L 738 546" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-121" x="729" y="550.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.8</text>
+  <g id="forest-connector-122">
+    <path d="M 738 523.3333333333334 L 1089 523.3333333333334" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-123">
+    <path d="M 733 523.3333333333334 L 738 523.3333333333334" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-124" x="729" y="527.8833333333333" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.85</text>
+  <g id="forest-connector-125">
+    <path d="M 738 500.66666666666663 L 1089 500.66666666666663" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-126">
+    <path d="M 733 500.66666666666663 L 738 500.66666666666663" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-127" x="729" y="505.21666666666664" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.9</text>
+  <g id="forest-connector-128">
+    <path d="M 738 478 L 1089 478" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-129">
+    <path d="M 733 478 L 738 478" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-130" x="729" y="482.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.95</text>
+  <g id="forest-connector-131">
+    <path d="M 738 478 L 738 546" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-132">
+    <path d="M 738 546 L 1089 546" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="forest-connector-133">
+    <path d="M 777 546 L 777 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-134" x="777" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S1</text>
+  <g id="forest-connector-135">
+    <path d="M 816 546 L 816 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-136" x="816" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S2</text>
+  <g id="forest-connector-137">
+    <path d="M 855 546 L 855 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-138" x="855" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S3</text>
+  <g id="forest-connector-139">
+    <path d="M 894 546 L 894 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-140" x="894" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S4</text>
+  <g id="forest-connector-141">
+    <path d="M 933 546 L 933 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-142" x="933" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S5</text>
+  <g id="forest-connector-143">
+    <path d="M 972 546 L 972 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-144" x="972" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S6</text>
+  <g id="forest-connector-145">
+    <path d="M 1011 546 L 1011 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-146" x="1011" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S7</text>
+  <g id="forest-connector-147">
+    <path d="M 1050 546 L 1050 551" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="forest-text-148" x="1050" y="567.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">S8</text>
+  <path id="forest-shape-149" d="M738 515.84 L1089 515.84" fill="none" fill-rule="evenodd" stroke="#526878" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" />
+  <g id="forest-shape-150">
+    <ellipse cx="777" cy="507.47232622298105" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-151">
+    <ellipse cx="816" cy="520.7561039617226" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-152">
+    <ellipse cx="855" cy="512.4601552333752" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-153">
+    <ellipse cx="894" cy="507.04974667241316" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-154">
+    <ellipse cx="933" cy="525.9592490073823" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-155">
+    <ellipse cx="972" cy="517.9858872793358" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-156">
+    <ellipse cx="1011" cy="522.5313316490549" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="forest-shape-157">
+    <ellipse cx="1050" cy="512.211530160108" rx="4" ry="4" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  </g>
+</svg>

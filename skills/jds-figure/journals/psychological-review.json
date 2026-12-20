@@ -1,0 +1,161 @@
+{
+  "id": "psychological-review",
+  "name": "Psychological Review",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Psychological Review · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "byType": {
+      "color": 300,
+      "grayscale": 600,
+      "lineArt": 600
+    }
+  },
+  "formats": {
+    "preferredRaster": [
+      "TIFF",
+      "JPG"
+    ],
+    "preferredVector": [
+      "EPS"
+    ]
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "按 APA 披露指南在相关位置标明 AI 工具与提示词，留存生成输出。稿件起草用途还需在方法中披露并引用。"
+  },
+  "notes": [
+    "线宽按软件区分。Illustrator 描边为 0.5 pt，Photoshop 彩色图为 2 px、灰度图为 4 px。图注应兼顾彩色在线版和黑白印刷版。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.apa.org/pubs/journals/rev/submit",
+      "scope": "Figures · Resolution / Line weights"
+    },
+    {
+      "url": "https://www.apa.org/pubs/journals/resources/publishing-tips/policy-generative-ai",
+      "scope": "APA Journals · Disclosure guidance"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Review · 正文科研图",
+      "level": "required",
+      "condition": "彩色线稿或半色调图 300，灰度半色调和黑白线稿 600 dpi",
+      "details": {
+        "photographMinDpi": null,
+        "byType": {
+          "color": 300,
+          "grayscale": 600,
+          "lineArt": 600
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Review · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "preferredRaster": [
+          "TIFF",
+          "JPG"
+        ],
+        "preferredVector": [
+          "EPS"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Review · 正文科研图",
+      "level": "see_details",
+      "condition": "仅限对应软件",
+      "details": {
+        "illustrator": 0.5,
+        "photoshopPx": {
+          "color": 2,
+          "grayscale": 4
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Review · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "线宽按软件区分。Illustrator 描边为 0.5 pt，Photoshop 彩色图为 2 px、灰度图为 4 px。图注应兼顾彩色在线版和黑白印刷版。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Psychological Review · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "按 APA 披露指南在相关位置标明 AI 工具与提示词，留存生成输出。稿件起草用途还需在方法中披露并引用。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "diffraction-workflow",
+  "discipline": {
+    "id": "chemistry",
+    "en": "Chemistry",
+    "zh": "化学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "粉末衍射谱的精修与核验",
+  "question": "采集信号如何支持结构判读",
+  "composition": "左侧采集和拟合流程，右侧衍射谱与同轴残差",
+  "slots": "角度、强度、索引和结构模型",
+  "avoid": "峰归属必须有独立证据",
+  "code": "../plotfig-diffraction-workflow.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "粉末衍射谱的精修与核验，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 角度、强度、索引和结构模型 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, A reference calibrant constrains detector geometry before azimuthal integration. Candidate reflections seed a profile model. Residual review either returns the fit for revision or releases the profile. b, Simulated observations, fitted profile, reflection positions and the residuals in c share the 2θ axis. Open points are subsampled in the full pattern. The inset shows every point near (111) against angular offset from its centre. The fit uses the full grid. The detector image and data are synthetic.",
+    "zh": "a 原始衍射环与标准样同定探测几何，得到一维积分谱。候选相给出反射位置；背景与峰形拟合后查看差谱，未通过时重查峰形。b 合成观测、拟合曲线、反射位置与 c 中的同单位残差共用 2θ 坐标。全谱抽稀显示空心观测点，局部插图显示 (111) 峰附近的全部测点，横轴为相对峰心的角差。拟合使用全网格。示意图和模拟数据仅用于说明流程。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 66.28,
+    "textPt": [
+      5.61,
+      7
+    ],
+    "linePt": [
+      0.37,
+      1.87
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.007
+    },
+    {
+      "letter": "b",
+      "x": 0.423,
+      "y": 0.007
+    },
+    {
+      "letter": "c",
+      "x": 0.423,
+      "y": 0.609
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "Powder diffraction profile refinement and diagnostic checks"
+}

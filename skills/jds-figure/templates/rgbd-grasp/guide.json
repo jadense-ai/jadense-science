@@ -1,0 +1,79 @@
+{
+  "id": "rgbd-grasp",
+  "discipline": {
+    "id": "computing",
+    "en": "Computer Science",
+    "zh": "计算机科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "RGB-D 视觉引导的机器人抓取",
+  "question": "如何从彩色图与深度图选择齿轮的抓取位姿和夹爪开度？",
+  "composition": "a 机器人抓取工位。b 配准的 RGB-D 输入。c 抓取位姿与夹爪开度。d 双分支编码与跨模态注意力。e 查询解码与抓取选择。以彩色特征为查询，深度特征为键和值。8 个抓取查询读取融合特征，按最高评分选出位姿 (R, t) 和开度 w。未训练网络或进行实机实验。 教学示意与模拟数据。",
+  "slots": "工位几何、配准的 RGB-D 输入、编码器尺寸、注意力方向和输出定义",
+  "avoid": "示意的候选分数与位姿不能当作训练、推理或实机抓取结果。",
+  "code": "../atlas/grasp.js",
+  "design": "蓝色和青色分别表示彩色与深度分支，紫色表示融合特征，橙色表示抓取查询。矩阵图案示意运算，实际形状见张量标注。",
+  "prompt": "使用 Three.js 建模工位、齿轮和夹爪。由同一相机生成配准的彩色图和相机空间深度图，保留独立矢量标注。",
+  "strategy": "替换工位几何与相机参数时保持两种输入配准。同步调整各阶段大小、序列长度、注意力方向、候选数和预测头。按真实推理或实验记录更新图注。",
+  "provenance": "grasp-cell.mjs 程序化建模。深度由片元的相机空间距离映射到色带。网络架构为教学设计，输入尺寸为网络约定，特征纹理、权重和评分仅示意。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Robot workcell. b, Aligned RGB-D inputs. c, Grasp pose and jaw opening. d, Dual-stream encoder and cross-modal attention. e, Query decoder and grasp selection. RGB queries attend to depth keys and values. Eight grasp queries read the fused memory. The highest score selects one pose (R, t) and jaw width w. No trained model or physical trial is shown. Synthetic data and schematic illustrations.",
+    "zh": "a 机器人抓取工位。b 配准的 RGB-D 输入。c 抓取位姿与夹爪开度。d 双分支编码与跨模态注意力。e 查询解码与抓取选择。以彩色特征为查询，深度特征为键和值。8 个抓取查询读取融合特征，按最高评分选出位姿 (R, t) 和开度 w。未训练网络或进行实机实验。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 115.19,
+    "textPt": [
+      5.56,
+      6.95
+    ],
+    "linePt": [
+      0.46,
+      0.72
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.013,
+      "y": 0.009
+    },
+    {
+      "letter": "b",
+      "x": 0.387,
+      "y": 0.009
+    },
+    {
+      "letter": "c",
+      "x": 0.729,
+      "y": 0.009
+    },
+    {
+      "letter": "d",
+      "x": 0.016,
+      "y": 0.407
+    },
+    {
+      "letter": "e",
+      "x": 0.016,
+      "y": 0.723
+    }
+  ],
+  "media": [
+    "text",
+    "scene",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js",
+    "../atlas/grasp-cell.mjs"
+  ],
+  "title": "RGB-D vision for robotic grasping"
+}

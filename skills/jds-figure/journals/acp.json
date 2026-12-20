@@ -1,0 +1,170 @@
+{
+  "id": "acp",
+  "name": "Atmospheric Chemistry and Physics",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Atmospheric Chemistry and Physics · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "recommended": 300
+  },
+  "formats": {
+    "accepted": [
+      "PDF",
+      "PS",
+      "EPS",
+      "JPEG",
+      "PNG",
+      "TIFF"
+    ],
+    "preferredVector": [
+      "EPS",
+      "PDF"
+    ],
+    "embedFonts": true,
+    "maxFileMB": 5
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "插图或示意图使用生成式 AI 须正确引用，说明工具、用途和范围。不得含虚构或无法核实的数据。"
+  },
+  "notes": [
+    "多面板合为一个文件，图例置于图内。建议宽度至少 80 mm、位图 300 dpi，图形须便于色觉障碍读者辨别。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.atmospheric-chemistry-and-physics.net/submission.html",
+      "scope": "Figures & tables · Figure composition"
+    },
+    {
+      "url": "https://www.atmospheric-chemistry-and-physics.net/policies/ai_policy.html",
+      "scope": "AI policy · Obligations for authors"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Atmospheric Chemistry and Physics · 正文科研图",
+      "level": "recommended",
+      "condition": "整图最小宽度 8 cm",
+      "details": {
+        "any": {
+          "min": 80
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Atmospheric Chemistry and Physics · 正文科研图",
+      "level": "recommended",
+      "condition": "位图",
+      "details": {
+        "photographMinDpi": null,
+        "recommended": 300
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Atmospheric Chemistry and Physics · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "accepted": [
+          "PDF",
+          "PS",
+          "EPS",
+          "JPEG",
+          "PNG",
+          "TIFF"
+        ],
+        "preferredVector": [
+          "EPS",
+          "PDF"
+        ],
+        "embedFonts": true,
+        "maxFileMB": 5
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Atmospheric Chemistry and Physics · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "text": "多面板合为一个文件，图例置于图内。建议宽度至少 80 mm、位图 300 dpi，图形须便于色觉障碍读者辨别。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Atmospheric Chemistry and Physics · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "插图或示意图使用生成式 AI 须正确引用，说明工具、用途和范围。不得含虚构或无法核实的数据。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "widthRangeMm": {
+    "any": {
+      "min": 80
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "survival",
+  "discipline": {
+    "id": "medicine",
+    "en": "Medicine",
+    "zh": "医学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "无事件生存曲线与随访",
+  "question": "删失如何影响风险集与生存估计",
+  "composition": "a 无事件生存概率。b 风险人数表。c 个体随访。d 累计事件数。每组 120 条模拟记录，按 Kaplan–Meier 法计算。短线表示提前删失。c 中实心点和空心点分别为事件与删失，风险人数在各时点前统计。 教学示意与模拟数据。",
+  "slots": "事件时间、删失标志、分组与风险集",
+  "avoid": "风险人数按时点前统计，删失不能计为事件",
+  "code": "../atlas/medicine.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "无事件生存曲线与随访，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 事件时间、删失标志、分组与风险集 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Event-free probability. b, Risk table. c, Individual follow-up. d, Cumulative events (n). Kaplan–Meier steps use 120 simulated records per group. Ticks indicate early censoring. Filled and open dots in c denote events and censoring. Counts are taken immediately before each time point. Synthetic data and schematic illustrations.",
+    "zh": "a 无事件生存概率。b 风险人数表。c 个体随访。d 累计事件数。每组 120 条模拟记录，按 Kaplan–Meier 法计算。短线表示提前删失。c 中实心点和空心点分别为事件与删失，风险人数在各时点前统计。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.006,
+      "y": 0.721
+    },
+    {
+      "letter": "c",
+      "x": 0.611,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.609,
+      "y": 0.522
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Event-free survival and follow-up"
+}

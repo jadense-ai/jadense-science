@@ -1,0 +1,72 @@
+{
+  "id": "mobility",
+  "discipline": {
+    "id": "social",
+    "en": "Social Sciences",
+    "zh": "社会科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "通勤方式的转移",
+  "question": "两次调查间有多少人更换了出行方式",
+  "composition": "a 转移流量。b 转移人数。c 留存率 (%)。d 净变化人数。两轮各追踪同一批 300 名虚拟通勤者。流带按初始方式着色，对角为未转移人数，净变化为流入减流出。 教学示意与模拟数据。",
+  "slots": "两轮配对调查、出行方式和转移人数",
+  "avoid": "流带宽度编码人数，不能用两轮独立横截面推导个体转移",
+  "code": "../atlas/social.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "通勤方式的转移，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 两轮配对调查、出行方式和转移人数 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Transition flows. b, Transition counts. c, Retention (%). d, Net change (n). The same 300 fictional commuters are observed twice. Bands use the initial mode colour. Diagonal counts indicate retention. Net change is inflow minus outflow. Synthetic data and schematic illustrations.",
+    "zh": "a 转移流量。b 转移人数。c 留存率 (%)。d 净变化人数。两轮各追踪同一批 300 名虚拟通勤者。流带按初始方式着色，对角为未转移人数，净变化为流入减流出。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.56
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.581,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.581,
+      "y": 0.452
+    },
+    {
+      "letter": "d",
+      "x": 0.581,
+      "y": 0.729
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Changes in commuting mode"
+}

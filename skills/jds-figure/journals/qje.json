@@ -1,0 +1,150 @@
+{
+  "id": "qje",
+  "name": "The Quarterly Journal of Economics",
+  "stage": "final",
+  "scope": "The Quarterly Journal of Economics · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "byType": {
+      "photo": 300,
+      "color": 300,
+      "lineArt": 600
+    }
+  },
+  "formats": {
+    "requiredOneOf": [
+      "TIFF"
+    ]
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "可披露后制作说明性图像，不得创建或修改原始事实性、科学或技术影像。投稿信和致谢中说明用途，研究相关用途另查方法部分要求。"
+  },
+  "notes": [
+    "出版稿提供高分辨率 TIFF。图号使用罗马数字，图置文末单独页面，正文图逐幅提供替代文本。"
+  ],
+  "sources": [
+    {
+      "url": "https://academic.oup.com/qje/pages/Instructions_To_Authors",
+      "scope": "Figures and Illustrations / Figure accessibility"
+    },
+    {
+      "url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+      "scope": "Oxford Journals · Permitted uses / Where to disclose"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "The Quarterly Journal of Economics · 正文科研图",
+      "level": "required",
+      "condition": "出版稿，彩色或连续色调 300，线图 600 dpi",
+      "details": {
+        "photographMinDpi": 300,
+        "byType": {
+          "photo": 300,
+          "color": 300,
+          "lineArt": 600
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "The Quarterly Journal of Economics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredOneOf": [
+          "TIFF"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "The Quarterly Journal of Economics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "出版稿提供高分辨率 TIFF。图号使用罗马数字，图置文末单独页面，正文图逐幅提供替代文本。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "The Quarterly Journal of Economics · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "审稿图纳入单个 PDF，在图注下提供替代文本。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "final",
+        "review"
+      ],
+      "appliesTo": "The Quarterly Journal of Economics · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "可披露后制作说明性图像，不得创建或修改原始事实性、科学或技术影像。投稿信和致谢中说明用途，研究相关用途另查方法部分要求。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "stages": [
+    "final",
+    "review"
+  ],
+  "stageOverrides": {
+    "review": {
+      "stage": "review",
+      "formats": {},
+      "resolution": {
+        "photographMinDpi": null
+      },
+      "notes": [
+        "审稿图纳入单个 PDF，在图注下提供替代文本。"
+      ]
+    }
+  }
+}

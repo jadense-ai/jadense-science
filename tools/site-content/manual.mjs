@@ -14,6 +14,7 @@ const storagePaths = [
   '.jadense/papers/ & .jadense/collections.json',
   '.jadense/paper-harness/',
   '$DSH_HOME/jadense/paper-harness/exemplars/',
+  '.jds-figure/ & figures/',
   '$DSH_HOME/jadense/plotfig/',
   '.dsh/skills/',
   '$DSH_HOME/skills/',

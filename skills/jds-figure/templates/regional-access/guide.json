@@ -1,0 +1,72 @@
+{
+  "id": "regional-access",
+  "discipline": {
+    "id": "social",
+    "en": "Social Sciences",
+    "zh": "社会科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "公共服务可达性的区域差异",
+  "question": "服务覆盖率的区域差异如何变化",
+  "composition": "a 区域覆盖率。b 区域覆盖率。c 区域排序。d 覆盖率 (%)。地图将十二个虚构区域绘为等面积六边形。连线表示排序变化，各面板共用两年覆盖率。 教学示意与模拟数据。",
+  "slots": "区域编号、分母、覆盖比例与年份",
+  "avoid": "六边形等面积排列，不表示真实地理边界",
+  "code": "../atlas/social.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "公共服务可达性的区域差异，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 区域编号、分母、覆盖比例与年份 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, District coverage. b, District coverage. c, District rank. d, Coverage (%). Twelve fictitious districts have equal map area. Lines in the ranking show change in rank. Points share the same two annual coverage estimates. Synthetic data and schematic illustrations.",
+    "zh": "a 区域覆盖率。b 区域覆盖率。c 区域排序。d 覆盖率 (%)。地图将十二个虚构区域绘为等面积六边形。连线表示排序变化，各面板共用两年覆盖率。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.288,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.603,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.006,
+      "y": 0.524
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Regional gaps in service access"
+}

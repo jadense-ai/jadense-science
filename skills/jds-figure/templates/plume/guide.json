@@ -1,0 +1,72 @@
+{
+  "id": "plume",
+  "discipline": {
+    "id": "environment",
+    "en": "Environmental Science",
+    "zh": "环境科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "风场与扩散羽流",
+  "question": "风向与扩散宽度如何改变下风向分布",
+  "composition": "a 归一化浓度。b C / C₀。c 扩散宽度 σ (km)。d 峰值 C / C₀。横风剖面为高斯分布，实线和虚线分别对应下风向 2 与 6 km。 教学示意与模拟数据。",
+  "slots": "风速、距离、排放位置和浓度",
+  "avoid": "仅演示归一化分布，不能推断暴露风险",
+  "code": "../atlas/environment.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "风场与扩散羽流，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 风速、距离、排放位置和浓度 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Normalized concentration. b, C / C₀. c, Plume width, σ (km). d, Peak C / C₀. Across-wind profiles are Gaussian. Solid and dashed lines correspond to the marked transects 2 and 6 km downwind. Synthetic data and schematic illustrations.",
+    "zh": "a 归一化浓度。b C / C₀。c 扩散宽度 σ (km)。d 峰值 C / C₀。横风剖面为高斯分布，实线和虚线分别对应下风向 2 与 6 km。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.606,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.606,
+      "y": 0.519
+    },
+    {
+      "letter": "d",
+      "x": 0.006,
+      "y": 0.703
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Dispersion along a wind corridor"
+}

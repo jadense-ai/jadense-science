@@ -1,10 +1,8 @@
 // 对话 Markdown、工具回执和完成回合的资产入口共享同一图项标识，打开时可定位历史版本所属的插图。
 const FIGURE_URL_PREFIX = 'dsh-resource://jadense-figure/'
+const STUDIO_URL_PREFIX = 'dsh-resource://jadense-studio/'
+const STUDIO_TARGET = /^([a-f0-9]{64})\/([a-zA-Z0-9][\w-]{0,127})$/
 const FIGURE_ID = /^[A-Za-z0-9_-]{3,110}$/
-
-export function isFigureScriptPath(path) {
-  return typeof path === 'string' && /\.(?:py|r|m?js|cjs|ts|jl|m|ipynb|rmd|qmd|html?)$/i.test(path)
-}
 
 export function figureUrl(figureId) {
   return typeof figureId === 'string' && FIGURE_ID.test(figureId) ? FIGURE_URL_PREFIX + figureId : ''
@@ -12,15 +10,27 @@ export function figureUrl(figureId) {
 
 /** 同一幅图的初稿、重绘和预览共用入口。老回执只带版本图项 ID，也可定位。 */
 export function resultFigureUrl(result) {
+  if (result?.studioBoard) {
+    const target = result.workspaceKey + '/' + result.studioBoard
+    return STUDIO_TARGET.test(target) ? STUDIO_URL_PREFIX + target : ''
+  }
   const item = result?.item || result?.artboard || result?.figure
   return figureUrl(item?.versionOf || result?.versionOf || result?.figureId || item?.id)
 }
 
-export function installFigureLinks(openFigure) {
+export function installFigureLinks(openFigure, openStudio) {
   if (typeof document === 'undefined' || !document.addEventListener) return () => {}
   function onClick(event) {
     const anchor = event.target?.closest?.('a[href]')
     const href = anchor?.getAttribute('href')
+    if (openStudio && href?.startsWith(STUDIO_URL_PREFIX)) {
+      const target = STUDIO_TARGET.exec(href.slice(STUDIO_URL_PREFIX.length))
+      if (!target) return
+      event.preventDefault()
+      event.stopPropagation()
+      openStudio({ workspaceKey: target[1], boardId: target[2] })
+      return
+    }
     if (!href?.startsWith(FIGURE_URL_PREFIX)) return
     const id = href.slice(FIGURE_URL_PREFIX.length)
     if (figureUrl(id) !== href) return

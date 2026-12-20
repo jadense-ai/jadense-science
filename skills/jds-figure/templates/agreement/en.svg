@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>Agreement between two readings</title>
+  <desc>a, B (a.u.). b, B − A (a.u.). c, Reading (a.u.). d, Frequency. The paired plot shows the first 15 of 80 records. Dotted limits are the mean difference ±1.96 sample standard deviations. Fictional study, no patient data or treatment claims. Synthetic data and schematic illustrations.</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · B (a.u.)">
+  <g id="agreement-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <text id="agreement-text-2" x="34" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">B (a.u.)</text>
+  <g id="agreement-connector-3">
+    <path d="M 47 227 L 52 227" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-4" x="43" y="231.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <g id="agreement-connector-5">
+    <path d="M 52 182 L 392 182" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-6">
+    <path d="M 47 182 L 52 182" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-7" x="43" y="186.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="agreement-connector-8">
+    <path d="M 52 137 L 392 137" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-9">
+    <path d="M 47 137 L 52 137" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-10" x="43" y="141.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="agreement-connector-11">
+    <path d="M 52 92 L 392 92" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-12">
+    <path d="M 47 92 L 52 92" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-13" x="43" y="96.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">70</text>
+  <g id="agreement-connector-14">
+    <path d="M 52 47 L 392 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-15">
+    <path d="M 47 47 L 52 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-16" x="43" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <g id="agreement-connector-17">
+    <path d="M 52 47 L 52 227" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-18">
+    <path d="M 52 227 L 392 227" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-19">
+    <path d="M 52 227 L 52 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-20" x="52" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <g id="agreement-connector-21">
+    <path d="M 137 227 L 137 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-22" x="137" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="agreement-connector-23">
+    <path d="M 222 227 L 222 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-24" x="222" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="agreement-connector-25">
+    <path d="M 307 227 L 307 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-26" x="307" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">70</text>
+  <g id="agreement-connector-27">
+    <path d="M 392 227 L 392 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-28" x="392" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <text id="agreement-text-29" x="222" y="270.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">A (a.u.)</text>
+  <path id="agreement-shape-30" d="M52 227 L392 47" fill="none" fill-rule="evenodd" stroke="#526878" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" />
+  <g id="agreement-shape-31">
+    <ellipse cx="231.88033670000732" cy="131.36332213971764" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-32">
+    <ellipse cx="322.5272953072563" cy="75.26311867684126" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-33">
+    <ellipse cx="302.14581145718694" cy="95.80469986703247" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-34">
+    <ellipse cx="232.82619500812143" cy="133.6141354944557" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-35">
+    <ellipse cx="176.39903215505183" cy="165.96867561060935" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-36">
+    <ellipse cx="161.76642322260886" cy="169.5129980929196" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-37">
+    <ellipse cx="273.0095876455307" cy="113.13072964083403" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-38">
+    <ellipse cx="336.31971113663167" cy="86.58061520941556" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-39">
+    <ellipse cx="277.548910042271" cy="101.256710880436" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-40">
+    <ellipse cx="245.92818788532168" cy="114.18197517096996" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-41">
+    <ellipse cx="173.249259095639" cy="149.0946337794885" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-42">
+    <ellipse cx="286.5571149280295" cy="98.23669276945293" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-43">
+    <ellipse cx="331.1502065677196" cy="82.20397519040853" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-44">
+    <ellipse cx="169.4351204233244" cy="154.96705613657832" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-45">
+    <ellipse cx="149.9326206073165" cy="172.92247124295682" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-46">
+    <ellipse cx="214.48193360399455" cy="131.58357361890376" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-47">
+    <ellipse cx="345.4401501249522" cy="56.270414219237864" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-48">
+    <ellipse cx="173.42361915204674" cy="168.9080206528306" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-49">
+    <ellipse cx="219.8882091678679" cy="133.7924494286999" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-50">
+    <ellipse cx="172.59531157370657" cy="169.93398663960397" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-51">
+    <ellipse cx="110.76046129502356" cy="191.33687208313495" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-52">
+    <ellipse cx="205.43144957441837" cy="136.32492182031274" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-53">
+    <ellipse cx="349.3928039520979" cy="72.77242417167872" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-54">
+    <ellipse cx="214.64351043384522" cy="130.84968415088952" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-55">
+    <ellipse cx="299.24485284648836" cy="105.64259133581072" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-56">
+    <ellipse cx="254.08524438086897" cy="117.75558617711067" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-57">
+    <ellipse cx="278.85892632231116" cy="117.75739974435419" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-58">
+    <ellipse cx="220.3054089685902" cy="131.07894190959632" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-59">
+    <ellipse cx="249.50652973540127" cy="104.72271296847612" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-60">
+    <ellipse cx="173.78800344932824" cy="158.89311369881034" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-61">
+    <ellipse cx="112.5223398283124" cy="181.40702885668725" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-62">
+    <ellipse cx="229.8800031496212" cy="121.49405911006033" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-63">
+    <ellipse cx="341.325689105317" cy="78.34577640984207" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-64">
+    <ellipse cx="274.40659384522587" cy="114.52337779849768" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-65">
+    <ellipse cx="143.12955020740628" cy="190.08311265613884" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-66">
+    <ellipse cx="268.9739061361179" cy="116.02885838411748" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-67">
+    <ellipse cx="290.3370202872902" cy="89.45121952611953" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-68">
+    <ellipse cx="125.95924982149154" cy="183.46252532675862" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-69">
+    <ellipse cx="166.6253053843975" cy="168.7871007276699" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-70">
+    <ellipse cx="173.18884827475995" cy="150.6161858011037" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-71">
+    <ellipse cx="247.71720479987562" cy="126.08687862101942" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-72">
+    <ellipse cx="168.30307281855494" cy="156.49447657167912" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-73">
+    <ellipse cx="326.84009547159076" cy="74.09759109374136" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-74">
+    <ellipse cx="177.8091770997271" cy="143.12541086785495" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-75">
+    <ellipse cx="114.87241634912789" cy="204.3464884357527" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-76">
+    <ellipse cx="260.82153146434575" cy="122.30842525884509" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-77">
+    <ellipse cx="175.17765276879072" cy="158.10783021431416" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-78">
+    <ellipse cx="232.489357332699" cy="140.29992652870715" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-79">
+    <ellipse cx="133.12582082860172" cy="174.30718214903027" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-80">
+    <ellipse cx="272.1119615742937" cy="111.43633855134249" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-81">
+    <ellipse cx="280.3024517633021" cy="108.36321298684925" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-82">
+    <ellipse cx="335.94147088285536" cy="78.69464916549623" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-83">
+    <ellipse cx="198.4050763193518" cy="128.9669913770631" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-84">
+    <ellipse cx="159.67306615132838" cy="172.19045704975724" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-85">
+    <ellipse cx="267.82720912992954" cy="113.79878274630755" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-86">
+    <ellipse cx="105.62271684687585" cy="202.61351859755814" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-87">
+    <ellipse cx="195.9298330899328" cy="147.1823461735621" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-88">
+    <ellipse cx="304.5924153858796" cy="77.6007947921753" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-89">
+    <ellipse cx="175.00038373097777" cy="157.67673126515" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-90">
+    <ellipse cx="132.42291150894016" cy="159.04699808172882" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-91">
+    <ellipse cx="334.8992335963994" cy="90.60557502973825" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-92">
+    <ellipse cx="316.23394665587693" cy="94.35263925418258" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-93">
+    <ellipse cx="275.39367661625147" cy="102.52389875333756" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-94">
+    <ellipse cx="275.351988340728" cy="108.6095743123442" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-95">
+    <ellipse cx="208.17941248230636" cy="129.62240487430245" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-96">
+    <ellipse cx="131.92546452675015" cy="176.72405134886503" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-97">
+    <ellipse cx="138.58953102305532" cy="162.06927385833114" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-98">
+    <ellipse cx="251.227498001419" cy="117.47725742124021" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-99">
+    <ellipse cx="146.9909965787083" cy="180.28946107346565" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-100">
+    <ellipse cx="96.6461407514289" cy="204.5233654268086" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-101">
+    <ellipse cx="239.868632376194" cy="131.1814936650917" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-102">
+    <ellipse cx="224.36210833769292" cy="143.3250809777528" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-103">
+    <ellipse cx="280.5966049041599" cy="88.27176743093878" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-104">
+    <ellipse cx="277.7140142703429" cy="104.0266892760992" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-105">
+    <ellipse cx="254.8974082879722" cy="118.80634369608015" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-106">
+    <ellipse cx="121.2511043837294" cy="192.2646019887179" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-107">
+    <ellipse cx="105.98834866471589" cy="190.7802461879328" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-108">
+    <ellipse cx="289.4734912114218" cy="112.9154041223228" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-109">
+    <ellipse cx="159.41552855819464" cy="155.90425791125745" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-110">
+    <ellipse cx="220.25988836120814" cy="142.78140089847147" rx="3" ry="3" fill="#ffffff" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  </g>
+  <g id="import-group-110" aria-label="B · B − A (a.u.)">
+  <g id="agreement-text-111">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="448" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="agreement-text-112" x="471" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">B − A (a.u.)</text>
+  <g id="agreement-connector-113">
+    <path d="M 484 227 L 489 227" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-114" x="480" y="231.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−15</text>
+  <g id="agreement-connector-115">
+    <path d="M 489 197 L 1095 197" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-116">
+    <path d="M 484 197 L 489 197" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-117" x="480" y="201.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−10</text>
+  <g id="agreement-connector-118">
+    <path d="M 489 167 L 1095 167" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-119">
+    <path d="M 484 167 L 489 167" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-120" x="480" y="171.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−5</text>
+  <g id="agreement-connector-121">
+    <path d="M 489 137 L 1095 137" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-122">
+    <path d="M 484 137 L 489 137" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-123" x="480" y="141.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="agreement-connector-124">
+    <path d="M 489 107 L 1095 107" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-125">
+    <path d="M 484 107 L 489 107" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-126" x="480" y="111.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5</text>
+  <g id="agreement-connector-127">
+    <path d="M 489 77 L 1095 77" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-128">
+    <path d="M 484 77 L 489 77" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-129" x="480" y="81.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <g id="agreement-connector-130">
+    <path d="M 489 47 L 1095 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-131">
+    <path d="M 484 47 L 489 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-132" x="480" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">15</text>
+  <g id="agreement-connector-133">
+    <path d="M 489 47 L 489 227" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-134">
+    <path d="M 489 227 L 1095 227" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-135">
+    <path d="M 489 227 L 489 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-136" x="489" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <g id="agreement-connector-137">
+    <path d="M 640.5 227 L 640.5 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-138" x="640.5" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="agreement-connector-139">
+    <path d="M 792 227 L 792 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-140" x="792" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="agreement-connector-141">
+    <path d="M 943.5 227 L 943.5 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-142" x="943.5" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">70</text>
+  <g id="agreement-connector-143">
+    <path d="M 1095 227 L 1095 232" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-144" x="1095" y="248.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <text id="agreement-text-145" x="792" y="270.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">Mean of A and B (a.u.)</text>
+  <path id="agreement-shape-146" d="M489 175.34 L1095 175.34" fill="none" fill-rule="evenodd" stroke="#526878" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4.5 3" />
+  <path id="agreement-shape-147" d="M489 129.67 L1095 129.67" fill="none" fill-rule="evenodd" stroke="#c34d32" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="agreement-shape-148" d="M489 84 L1095 84" fill="none" fill-rule="evenodd" stroke="#526878" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4.5 3" />
+  <g id="agreement-shape-149">
+    <ellipse cx="810.2935313200112" cy="135.9175696745515" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-150">
+    <ellipse cx="985.5113104570191" cy="114.2892039641738" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-151">
+    <ellipse cx="932.7694832773414" cy="140.2928942516446" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-152">
+    <ellipse cx="807.3475888415705" cy="143.25506799668074" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-153">
+    <ellipse cx="702.5975531426724" cy="149.87196467071772" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-154">
+    <ellipse cx="683.5910401802045" cy="138.66569044440985" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-155">
+    <ellipse cx="877.6384827220347" cy="145.36214787513018" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-156">
+    <ellipse cx="978.7516677535605" cy="163.9408405944705" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-157">
+    <ellipse cx="901.6717516144272" cy="120.10655299574137" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-158">
+    <ellipse cx="851.734579822747" cy="109.93290492147207" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-159">
+    <ellipse cx="728.1951865868177" cy="100.42778135091066" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-160">
+    <ellipse cx="914.7833490043413" cy="124.77063708752394" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-161">
+    <ellipse cx="981.5120709491428" cy="144.97167644649744" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-162">
+    <ellipse cx="714.9108716453891" cy="110.70290794223547" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-163">
+    <ellipse cx="667.3057539293077" cy="131.05107397586107" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-164">
+    <ellipse cx="794.4177271984051" cy="111.94245552271605" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-165">
+    <ellipse cx="1037.9017600481864" cy="95.98955181986094" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-166">
+    <ellipse cx="694.9980375963729" cy="153.50963505357504" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-167">
+    <ellipse cx="795.5173984946217" cy="125.4651800468564" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-168">
+    <ellipse cx="692.5328266277444" cy="155.07616894692183" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-169">
+    <ellipse cx="601.3988725004252" cy="124.85427091270685" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-170">
+    <ellipse cx="778.3708793114405" cy="111.80889680236578" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-171">
+    <ellipse cx="1013.645888715377" cy="145.57512886077166" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-172">
+    <ellipse cx="795.797101271851" cy="110.21352540701628" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-173">
+    <ellipse cx="913.6237665822264" cy="162.4318005219102" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-174">
+    <ellipse cx="852.9883781138342" cy="130.9783787354827" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-175">
+    <ellipse cx="875.0630477116908" cy="165.95782471448183" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-176">
+    <ellipse cx="800.4569347977173" cy="118.8181479498744" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-177">
+    <ellipse cx="870.8466052574571" cy="89.75998244434595" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-178">
+    <ellipse cx="712.1811950142961" cy="127.31764139980078" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-179">
+    <ellipse cx="619.6842532911803" cy="100.86204690486193" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-180">
+    <ellipse cx="825.1241405598354" cy="106.7755346223712" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-181">
+    <ellipse cx="997.0748561774847" cy="149.04853347688913" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-182">
+    <ellipse cx="876.5391707110684" cy="151.04812034219503" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-183">
+    <ellipse cx="632.3559379489627" cy="167.20844972878695" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-184">
+    <ellipse cx="869.1634616001975" cy="147.39305847138166" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-185">
+    <ellipse cx="932.940791681176" cy="106.67904541641474" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-186">
+    <ellipse cx="628.1988255898934" cy="125.31312610954046" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-187">
+    <ellipse cx="689.143088867655" cy="143.58956248313189" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-188">
+    <ellipse cx="725.5800706482958" cy="104.3999675437808" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-189">
+    <ellipse cx="833.2889887948986" cy="144.20498505979776" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-190">
+    <ellipse cx="711.3308597240132" cy="113.17784424871206" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-191">
+    <ellipse cx="991.3167479173746" cy="117.26978946477175" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-192">
+    <ellipse cx="742.3070701211225" cy="90.94738488644361" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-193">
+    <ellipse cx="583.1638292325194" cy="165.3516942039132" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-194">
+    <ellipse cx="851.3276528741699" cy="152.62933530658484" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-195">
+    <ellipse cx="714.7415116557386" cy="127.18540997058153" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-196">
+    <ellipse cx="795.7929921231698" cy="160.6083085462451" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-197">
+    <ellipse cx="649.9969993954059" cy="111.01638964563608" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-198">
+    <ellipse cx="879.6907644886057" cy="139.57653483003378" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-199">
+    <ellipse cx="892.1630313278641" cy="142.94457829743624" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-200">
+    <ellipse cx="991.6892984464299" cy="142.37761157006025" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-201">
+    <ellipse cx="784.4949903724249" cy="82.26816318184137" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-202">
+    <ellipse cx="677.218433703063" cy="142.8502533659339" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-203">
+    <ellipse cx="871.8955128663686" cy="139.82732374221087" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-204">
+    <ellipse cx="577.8378805703949" cy="147.67204200476408" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-205">
+    <ellipse cx="751.6265979399438" cy="127.34798160940409" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-206">
+    <ellipse cx="965.5930793407839" cy="95.20317646116018" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-207">
+    <ellipse cx="715.3092168913688" cy="125.78555060178041" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-208">
+    <ellipse cx="675.0585596620571" cy="69.33022289723158" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-209">
+    <ellipse cx="970.7104225618299" cy="172.66868672519922" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-210">
+    <ellipse cx="947.7687999125104" cy="156.30986466258764" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-211">
+    <ellipse cx="897.6179587104823" cy="120.44303817301989" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-212">
+    <ellipse cx="887.3365865759085" cy="136.61265229433775" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-213">
+    <ellipse cx="792.1023693894501" cy="97.81499532610178" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-214">
+    <ellipse cx="644.858873616485" cy="115.76675351709127" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-215">
+    <ellipse cx="675.4666083188262" cy="86.09544075280428" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-216">
+    <ellipse cx="850.9101418539416" cy="126.20170324295759" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-217">
+    <ellipse cx="652.2831482616718" cy="146.54349920898676" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-218">
+    <ellipse cx="566.6232583384495" cy="140.09215357154608" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-219">
+    <ellipse cx="817.7185903990176" cy="146.7102876380086" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-220">
+    <ellipse cx="783.4578357256484" cy="157.2016237899661" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-221">
+    <ellipse cx="926.2457737048622" cy="89.78266517072916" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-222">
+    <ellipse cx="897.1560916516464" cy="127.72625037282705" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-223">
+    <ellipse cx="851.9433843211737" cy="134.92698312550783" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-224">
+    <ellipse cx="609.186208108021" cy="142.1385369822383" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-225">
+    <ellipse cx="598.0830649328884" cy="116.63283500820398" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-226">
+    <ellipse cx="892.6731908168179" cy="168.0311044678092" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-227">
+    <ellipse cx="704.4040241429117" cy="99.05680651217699" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-228">
+    <ellipse cx="780.7172286055517" cy="149.96044086664915" rx="3" ry="3" fill="#ffffff" stroke="#007e79" stroke-width="1.2" />
+  </g>
+  </g>
+  <g id="import-group-228" aria-label="C · Reading (a.u.)">
+  <g id="agreement-text-229">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="321.2726168791743">c</tspan>
+    </text>
+  </g>
+  <text id="agreement-text-230" x="34" y="321.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Reading (a.u.)</text>
+  <g id="agreement-connector-231">
+    <path d="M 47 536 L 52 536" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-232" x="43" y="540.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <g id="agreement-connector-233">
+    <path d="M 52 489 L 392 489" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-234">
+    <path d="M 47 489 L 52 489" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-235" x="43" y="493.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">30</text>
+  <g id="agreement-connector-236">
+    <path d="M 52 442 L 392 442" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-237">
+    <path d="M 47 442 L 52 442" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-238" x="43" y="446.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">50</text>
+  <g id="agreement-connector-239">
+    <path d="M 52 395 L 392 395" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-240">
+    <path d="M 47 395 L 52 395" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-241" x="43" y="399.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">70</text>
+  <g id="agreement-connector-242">
+    <path d="M 52 348 L 392 348" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-243">
+    <path d="M 47 348 L 52 348" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-244" x="43" y="352.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <g id="agreement-connector-245">
+    <path d="M 52 348 L 52 536" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-246">
+    <path d="M 52 536 L 392 536" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-247">
+    <path d="M 127.55555555555556 536 L 127.55555555555556 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-248" x="127.55555555555556" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">A</text>
+  <g id="agreement-connector-249">
+    <path d="M 316.44444444444446 536 L 316.44444444444446 541" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-250" x="316.44444444444446" y="557.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">B</text>
+  <path id="agreement-shape-251" d="M127.56 436.54 L316.44 436.11" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-252">
+    <ellipse cx="127.55555555555556" cy="436.5367550011724" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-253">
+    <ellipse cx="316.44444444444446" cy="436.1128031237051" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-254" d="M127.56 386.41 L316.44 377.52" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-255">
+    <ellipse cx="127.55555555555556" cy="386.41431906539947" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-256">
+    <ellipse cx="316.44444444444446" cy="377.51925728470087" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-257" d="M127.56 397.68 L316.44 398.97" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-258">
+    <ellipse cx="127.55555555555556" cy="397.6840807236731" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-259">
+    <ellipse cx="316.44444444444446" cy="398.9737976389006" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-260" d="M127.56 436.01 L316.44 438.46" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-261">
+    <ellipse cx="127.55555555555556" cy="436.0137509955093" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-262">
+    <ellipse cx="316.44444444444446" cy="438.4636526275426" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-263" d="M127.56 467.21 L316.44 472.26" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-264">
+    <ellipse cx="127.55555555555556" cy="467.2146528083831" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-265">
+    <ellipse cx="316.44444444444446" cy="472.25617230441424" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-266" d="M127.56 475.31 L316.44 475.96" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-267">
+    <ellipse cx="127.55555555555556" cy="475.30562480632216" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-268">
+    <ellipse cx="316.44444444444446" cy="475.95802023038266" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-269" d="M127.56 413.79 L316.44 417.07" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-270">
+    <ellipse cx="127.55555555555556" cy="413.79469859600067" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-271">
+    <ellipse cx="316.44444444444446" cy="417.06987318042667" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-272" d="M127.56 378.79 L316.44 389.34" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-273">
+    <ellipse cx="127.55555555555556" cy="378.7879244303331" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-274">
+    <ellipse cx="316.44444444444446" cy="389.33975366316736" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-275" d="M127.56 411.28 L316.44 404.67" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-276">
+    <ellipse cx="127.55555555555556" cy="411.2847203295678" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-277">
+    <ellipse cx="316.44444444444446" cy="404.6681202528998" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-278" d="M127.56 428.77 L316.44 418.17" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-279">
+    <ellipse cx="127.55555555555556" cy="428.76911963988096" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-280">
+    <ellipse cx="316.44444444444446" cy="418.1678407341242" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-281" d="M127.56 468.96 L316.44 454.63" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-282">
+    <ellipse cx="127.55555555555556" cy="468.9562920294702" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-283">
+    <ellipse cx="316.44444444444446" cy="454.6321730585769" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-284" d="M127.56 406.3 L316.44 401.51" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-285">
+    <ellipse cx="127.55555555555556" cy="406.3037129221484" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-286">
+    <ellipse cx="316.44444444444446" cy="401.51387911476195" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-287" d="M127.56 381.65 L316.44 384.77" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-288">
+    <ellipse cx="127.55555555555556" cy="381.6463563684374" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-289">
+    <ellipse cx="316.44444444444446" cy="384.76859630998223" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-290" d="M127.56 471.07 L316.44 460.77" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-291">
+    <ellipse cx="127.55555555555556" cy="471.0652863541618" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-292">
+    <ellipse cx="316.44444444444446" cy="460.7655919648707" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <path id="agreement-shape-293" d="M127.56 481.85 L316.44 479.52" fill="none" fill-rule="evenodd" stroke="#bbccd1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="agreement-shape-294">
+    <ellipse cx="127.55555555555556" cy="481.84902154654264" rx="3" ry="3" fill="#2863a2" stroke="#2863a2" stroke-width="1.2" />
+  </g>
+  <g id="agreement-shape-295">
+    <ellipse cx="316.44444444444446" cy="479.51902552042156" rx="3" ry="3" fill="#c34d32" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  </g>
+  <g id="import-group-295" aria-label="D · Frequency">
+  <g id="agreement-text-296">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="448" y="321.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="agreement-text-297" x="471" y="321.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">Frequency</text>
+  <g id="agreement-connector-298">
+    <path d="M 484 524 L 489 524" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-299" x="480" y="528.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="agreement-connector-300">
+    <path d="M 489 488.8 L 1095 488.8" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-301">
+    <path d="M 484 488.8 L 489 488.8" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-302" x="480" y="493.35" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">5</text>
+  <g id="agreement-connector-303">
+    <path d="M 489 453.6 L 1095 453.6" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-304">
+    <path d="M 484 453.6 L 489 453.6" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-305" x="480" y="458.15000000000003" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">10</text>
+  <g id="agreement-connector-306">
+    <path d="M 489 418.4 L 1095 418.4" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-307">
+    <path d="M 484 418.4 L 489 418.4" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-308" x="480" y="422.95" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">15</text>
+  <g id="agreement-connector-309">
+    <path d="M 489 383.2 L 1095 383.2" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-310">
+    <path d="M 484 383.2 L 489 383.2" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-311" x="480" y="387.75" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">20</text>
+  <g id="agreement-connector-312">
+    <path d="M 489 348 L 1095 348" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-313">
+    <path d="M 484 348 L 489 348" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-314" x="480" y="352.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">25</text>
+  <g id="agreement-connector-315">
+    <path d="M 489 348 L 489 524" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-316">
+    <path d="M 489 524 L 1095 524" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="agreement-connector-317">
+    <path d="M 489 524 L 489 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-318" x="489" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−12</text>
+  <g id="agreement-connector-319">
+    <path d="M 575.5714285714286 524 L 575.5714285714286 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-320" x="575.5714285714286" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−8</text>
+  <g id="agreement-connector-321">
+    <path d="M 662.1428571428571 524 L 662.1428571428571 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-322" x="662.1428571428571" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−4</text>
+  <g id="agreement-connector-323">
+    <path d="M 748.7142857142858 524 L 748.7142857142858 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-324" x="748.7142857142858" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="agreement-connector-325">
+    <path d="M 835.2857142857142 524 L 835.2857142857142 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-326" x="835.2857142857142" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="agreement-connector-327">
+    <path d="M 921.8571428571429 524 L 921.8571428571429 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-328" x="921.8571428571429" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">8</text>
+  <g id="agreement-connector-329">
+    <path d="M 1008.4285714285714 524 L 1008.4285714285714 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-330" x="1008.4285714285714" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">12</text>
+  <g id="agreement-connector-331">
+    <path d="M 1095 524 L 1095 529" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="agreement-text-332" x="1095" y="545.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">16</text>
+  <text id="agreement-text-333" x="792" y="567.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">B − A (a.u.)</text>
+  <g id="agreement-shape-334">
+    <rect x="619.8571428571429" y="474.72" width="41.28571428571422" height="49.27999999999997" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-335">
+    <rect x="663.1428571428571" y="453.6" width="41.285714285714334" height="70.39999999999998" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-336">
+    <rect x="706.4285714285714" y="390.24" width="41.285714285714334" height="133.76" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-337">
+    <rect x="749.7142857142858" y="432.48" width="41.28571428571422" height="91.51999999999998" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-338">
+    <rect x="793" y="453.6" width="41.28571428571422" height="70.39999999999998" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-339">
+    <rect x="836.2857142857142" y="460.64" width="41.285714285714334" height="63.360000000000014" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-340">
+    <rect x="879.5714285714286" y="460.64" width="41.285714285714334" height="63.360000000000014" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-341">
+    <rect x="922.8571428571429" y="509.92" width="41.28571428571422" height="14.079999999999984" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-shape-342">
+    <rect x="966.1428571428571" y="516.96" width="41.285714285714334" height="7.039999999999964" rx="0" ry="0" fill="#5caca9" stroke="none" stroke-width="0" />
+  </g>
+  <g id="agreement-connector-343">
+    <path d="M 775.1426558825586 524 L 775.1426558825586 348" fill="none" stroke="#c34d32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  </g>
+</svg>

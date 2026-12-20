@@ -1,0 +1,115 @@
+{
+  "id": "acta-ecologica-sinica",
+  "name": "生态学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "生态学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {
+    "vectorOnly": true,
+    "except": "照片"
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "图题、坐标名须中英文对照。图题用六号或 8 pt 黑体，图内文字不据此改字号。半栏图宽小于 75 mm，通栏图宽在 120 与 150 mm 之间，不含端点。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.ecologica.cn/stxb/site/menu/20080722101552001",
+      "scope": "投稿须知 · 第 13 条"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "生态学报 · 正文科研图",
+      "level": "required",
+      "condition": "半栏小于 75 mm，通栏大于 120 且小于 150 mm",
+      "details": {
+        "single": {
+          "lt": 75
+        },
+        "double": {
+          "gt": 120,
+          "lt": 150
+        }
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "生态学报 · 正文科研图",
+      "level": "required",
+      "condition": "照片除外",
+      "details": {
+        "vectorOnly": true,
+        "except": "照片"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "生态学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "图题、坐标名须中英文对照。图题用六号或 8 pt 黑体，图内文字不据此改字号。半栏图宽小于 75 mm，通栏图宽在 120 与 150 mm 之间，不含端点。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "widthRangeMm": {
+    "single": {
+      "lt": 75
+    },
+    "double": {
+      "gt": 120,
+      "lt": 150
+    }
+  }
+}

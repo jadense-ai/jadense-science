@@ -1,0 +1,87 @@
+{
+  "id": "jmlr",
+  "name": "Journal of Machine Learning Research",
+  "stage": "final",
+  "scope": "Journal of Machine Learning Research · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": 9,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "单栏排版。图与图注周围留四分之一英寸空白，图注置于图下。图按文中顺序编号并穿插在正文中。"
+  ],
+  "sources": [
+    {
+      "url": "https://jmlr.org/format/format.html",
+      "scope": "Figures and Tables"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "fontPt",
+      "stage": "final",
+      "appliesTo": "Journal of Machine Learning Research · 正文科研图",
+      "level": "required",
+      "condition": "图内文字、标签和图注",
+      "details": {
+        "min": 9,
+        "max": null,
+        "default": null
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": "final",
+      "appliesTo": "Journal of Machine Learning Research · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "position": "below",
+        "marginInches": 0.25
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "Journal of Machine Learning Research · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "单栏排版。图与图注周围留四分之一英寸空白，图注置于图下。图按文中顺序编号并穿插在正文中。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

@@ -6,68 +6,80 @@ const protocols = [
   ['messages', 'anthropic-messages', 'jadense-messages', '攻玉 · Messages'],
 ]
 
+const positive = n => Number.isSafeInteger(n) && n > 0
+
+// Keep the established provider IDs and protocol priority, including for
+// multi-protocol models. A malformed catalog entry must not disable its peers.
+function providerOps(models, origin) {
+  const used = new Set()
+  return protocols.map(([protocol, api, id, displayName]) => {
+    const path = ['providers', id]
+    const compatible = []
+    for (const row of models) {
+      if (!Array.isArray(row?.supportedProtocols) || !row.supportedProtocols.includes(protocol)) continue
+      if (row.status === 'unavailable' || row.enabled === false || (row.modality && row.modality !== 'text')) continue
+      const modelId = typeof row.id === 'string' && row.id.trim()
+      if (!modelId || used.has(modelId)) continue
+      used.add(modelId)
+      compatible.push({
+        id: modelId,
+        name: (typeof row.name === 'string' && row.name.trim()) || modelId,
+        input: row.vision === true ? ['text', 'image'] : ['text'],
+        ...(positive(row.contextWindow) && { contextWindow: row.contextWindow }),
+        ...(positive(row.maxOutputTokens) && (!positive(row.contextWindow) || row.maxOutputTokens <= row.contextWindow)
+          && { maxTokens: row.maxOutputTokens }),
+      })
+    }
+    if (!compatible.length) return { op: 'unset', path }
+    return { op: 'set', path, value: {
+      displayName, api, apiKeyEnv: REF, models: compatible,
+      // pi-ai 的 Anthropic SDK 自行追加 /v1/messages。
+      baseURL: protocol === 'messages' ? origin : origin + '/v1',
+    } }
+  })
+}
+
 export class NativeModels {
   constructor(ctx, account) {
     this.ctx = ctx
     this.account = account
     this.pending = Promise.resolve()
   }
-  sync() {
-    const next = this.pending.then(() => this.update())
+  sync({ force = false } = {}) {
+    const next = this.pending.then(() => this.update(force))
     this.pending = next.catch(() => {})
     return next
   }
-  async update() {
+  async update(force) {
     const { credentials, settings } = this.ctx
-    const session = this.account.session
-    const connection = this.account.connectionVersion
-    if (session === this.synced && this.origin === this.account.origin) return
-    if (this.synced !== session) await credentials.unset(REF)
-    const ops = protocols.map(([, , id]) => ({ op: 'unset', path: ['providers', id] }))
+    const { session, origin, connectionVersion } = this.account
+    const current = () => session === this.account.session && origin === this.account.origin &&
+      connectionVersion === this.account.connectionVersion
+    const same = session === this.synced && origin === this.origin && connectionVersion === this.connectionVersion
+    if (same && (!force || !session)) return
+    if (!same) {
+      await credentials.unset(REF)
+      await settings.mutate('llm-pi-ai', providerOps([], origin))
+      this.synced = undefined
+      if (!current()) return
+    }
     if (session) {
-      const origin = this.account.origin
       const response = await this.account.authorizedFetch(
         '/api/extension/dsh/service/model-connection',
         { method: 'POST' },
         'models:execute',
       )
-      const { key, models } = await response.json()
-      if (
-        connection !== this.account.connectionVersion ||
-        session.user.id !== this.account.session?.user.id ||
-        origin !== this.account.origin ||
-        this.account.session?.kind !== session.kind
-      )
-        return
+      const { key, models } = await response.json() || {}
+      if (!current()) return
       if (typeof key !== 'string' || !key.startsWith('jdx_api_') || !Array.isArray(models))
         throw new Error('攻玉模型连接暂不可用。')
-      const used = new Set()
-      protocols.forEach(([protocol, api, id, displayName], index) => {
-        const compatible = models.filter(
-          (row) => row.supportedProtocols?.includes(protocol) && !used.has(row.id),
-        )
-        if (!compatible.length) return
-        for (const row of compatible) used.add(row.id)
-        const value = {
-          displayName,
-          api,
-          apiKeyEnv: REF,
-          baseURL: origin + '/v1',
-          models: compatible.map((row) => ({
-            id: row.id,
-            name: row.name,
-            input: row.vision ? ['text', 'image'] : ['text'],
-            ...(row.contextWindow > 0 ? { contextWindow: row.contextWindow } : {}),
-          })),
-        }
-        // pi-ai 的 Anthropic SDK 追加 /v1/messages。
-        if (protocol === 'messages') value.baseURL = origin
-        ops[index] = { op: 'set', path: ['providers', id], value }
-      })
+      const ops = providerOps(models, origin)
       await credentials.set(REF, key)
+      if (!current()) return credentials.unset(REF)
+      await settings.mutate('llm-pi-ai', ops)
     }
-    await settings.mutate('llm-pi-ai', ops)
     this.synced = session
-    this.origin = this.account.origin
+    this.origin = origin
+    this.connectionVersion = connectionVersion
   }
 }

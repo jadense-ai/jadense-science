@@ -104,7 +104,6 @@ export class Services {
       account,
       dshHome: resolvedHome,
       dataRoot: resolvedDataRoot,
-      authorizeWorkspacePath: (rawPath, session) => this.authorizeWorkspacePath(rawPath, session),
       fetchFn: (url, init) => (this.account?.request ? this.account.request(url, init) : fetch(url, init)),
     })
     this.projectMigration = new ProjectMigrationService({
@@ -1244,7 +1243,7 @@ export function registerTools(ctx, services) {
     ],
     [
       'jadense_plotfig_generate',
-      '通过已配置的图像模型生成一份工作区配图素材，返回 file_path 供读取和嵌入 SVG。省略 modelKey 使用默认模型。付费请求失败时告知用户，由用户决定是否重试。',
+      '通过已配置的图像模型生成一份工作区配图素材，返回 file_path 供读取和嵌入 SVG，归档成功后还会返回 jds-figure 图层可用的 assetId。省略 modelKey 使用默认模型。付费请求失败时告知用户，由用户决定是否重试。',
       {
         prompt: s, title: s,
         modelKey: { type: 'string', description: '用户指定模型时使用科研绘图上下文中对应的 modelKey。' },

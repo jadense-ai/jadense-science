@@ -1,0 +1,77 @@
+{
+  "id": "attention",
+  "discipline": {
+    "id": "computing",
+    "en": "Computer Science",
+    "zh": "计算机科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "图像分块与注意力路由",
+  "question": "区域信息怎样进入多头注意力",
+  "composition": "a 图块嵌入。b 双头注意力。c 注意力权重。d 注意力权重。e 查询 7 的权重。每行对 16 个键归一化，选中图块为查询 7。两组权重分别强调局部邻域和远处上下文。 教学示意与模拟数据。",
+  "slots": "图像块、特征维数、注意力矩阵与查询行",
+  "avoid": "注意力权重不能单独证明因果关系",
+  "code": "../atlas/computing.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "图像分块与注意力路由，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 图像块、特征维数、注意力矩阵与查询行 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Patch embedding. b, Two-head attention. c, Attention weights. d, Attention weights. e, Query 7 weight. Each attention row is normalized over 16 keys. The highlighted patch is query 7. The two heads weight local neighbours and distant context differently. Synthetic data and schematic illustrations.",
+    "zh": "a 图块嵌入。b 双头注意力。c 注意力权重。d 注意力权重。e 查询 7 的权重。每行对 16 个键归一化，选中图块为查询 7。两组权重分别强调局部邻域和远处上下文。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.429,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.552
+    },
+    {
+      "letter": "d",
+      "x": 0.288,
+      "y": 0.552
+    },
+    {
+      "letter": "e",
+      "x": 0.571,
+      "y": 0.552
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Routing information across image patches"
+}

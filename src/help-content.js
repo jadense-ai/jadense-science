@@ -59,7 +59,7 @@ export const HELP_ROLES = [
   {
     id: 'jadense-plugin',
     name: 'Jadense Science · 攻玉科研（@jadense/science）',
-    summary: '面向 DSH 的开源科研工作台（AGPL-3.0-only）：本地原生提供结构化文献库与保活学术阅读器、可编辑科研插图无限画布、开源科研技能库与本机多源学术检索，并可按需连接攻玉文本模型、云存储或技能镜像，也可在「图像模型」中接入攻玉或第三方生图 API。',
+    summary: '面向 DSH 的开源科研工作台（AGPL-3.0-only）：本地原生提供结构化文献库与保活学术阅读器、jds-figure 科研绘图工作台、开源科研技能库与本机多源学术检索，并可按需连接攻玉文本模型、云存储或技能镜像，也可在「图像模型」中接入攻玉或第三方生图 API。',
   },
 ]
 
@@ -121,7 +121,7 @@ export const HELP_PLUGIN_CAPABILITIES = [
   {
     id: 'research-mode',
     title: '双模兼容「科研模式」与原生工作区零污染',
-    body: '输入框左下角的三鲸图标支持在「自动感知 / 开启 / 关闭」间随时切换科研模式：自动感知在项目具有文献库与绘图库时自动启用科研 Harness，普通项目保持休眠与零提示词注入；也可在当前会话手动开启或关闭科研 Harness。',
+    body: '输入框左下角的三鲸图标支持在「自动感知 / 开启 / 关闭」间随时切换科研模式：自动感知在项目包含已入库文献时自动启用科研 Harness，普通项目保持休眠与零提示词注入；也可在当前会话手动开启或关闭科研 Harness。',
     action: { label: '打开本地文献库', target: { mainPanel: 'jadense-library' } },
   },
   {
@@ -133,7 +133,7 @@ export const HELP_PLUGIN_CAPABILITIES = [
   {
     id: 'editable-plotfig',
     title: '用 /jds-figure 画图，从对话进入可编辑插图',
-    body: '在工作区放入数据、旧 SVG 或绘图脚本，在对话中输入 /jds-figure 并说明需求。AI 会按图类规划面板、字体和字号，在工作区编写或运行 Python、R、JavaScript 等代码，交付分层 SVG。从最终回复的插图入口可以打开对应图页，单独修改文字、曲线或部件。要让 AI 继续改图，在同一对话说明改动即可，AI 会修改 SVG 或生成它的脚本。手动改图后，可点「引用当前插图」或从绘图库点「继续编辑」，把包含手动修改的 SVG 交给 AI。绘图库汇总已有插图，支持按名称检索或选择「继续编辑」。写实局部素材可按需使用「设置 → 工具管理 → 科研绘图」的默认图像模型。',
+    body: '在本机工作区放入数据、SVG 或绘图脚本，输入 /jds-figure 并说明需求。从「绘图库 → 打开绘图工作台」或会话的「科研绘图」侧栏进入工作台，整理资料、比较草稿、修改图层并检查期刊规格。选中图层后，可在对话里说明改动。最终回复中的「打开插图」可回到最新画板。工程和历史保存在工作区 .jds-figure/，导出文件在 figures/。工作台一次显示一幅图，可从顶部切换图件。「绘图库 → 旧版插图」仅支持查看历史版本和下载 PNG、SVG、PDF。生成位图素材使用「设置 → 工具管理 → 科研绘图」的图像模型。渲染需要本机 Edge、Chrome 或 Chromium。',
     example: '/jds-figure 请用当前工作区的 measurements.csv 画出带误差带的均值曲线放到 B 面板，按 183 mm 双栏、7 pt 字号排版。',
     exampleButtonLabel: '复制 /jds-figure 示例',
     action: { label: '打开绘图库', target: { mainPanel: 'jadense-plotfig' } },

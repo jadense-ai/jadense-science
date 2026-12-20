@@ -1,0 +1,308 @@
+{
+  "id": "plos-one",
+  "name": "PLOS ONE",
+  "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+  "scope": "综合科学期刊，正文主图，支持信息图另有要求",
+  "columnWidthsMm": {
+    "single": 132,
+    "double": 190.5
+  },
+  "maxHeightMm": 222.3,
+  "typography": {
+    "fontFamilies": [
+      "Arial",
+      "Times",
+      "Symbol"
+    ],
+    "fontPt": {
+      "min": 8,
+      "max": 12,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "halftone": {
+      "requiredRange": [
+        300,
+        600
+      ]
+    },
+    "combination": {
+      "requiredRange": [
+        300,
+        600
+      ]
+    },
+    "lineArt": {
+      "requiredRange": [
+        300,
+        600
+      ]
+    },
+    "complexFigure": {
+      "recommended": 600,
+      "condition": "含大量图片、图表或小字号文字"
+    }
+  },
+  "formats": {
+    "requiredOneOf": [
+      "TIFF",
+      "EPS"
+    ],
+    "preferred": [
+      "TIFF"
+    ],
+    "tiffRequired": [
+      "扁平化",
+      "无Alpha通道",
+      "LZW压缩"
+    ],
+    "epsRequired": [
+      "字体嵌入或转曲"
+    ]
+  },
+  "panelLabels": {
+    "recommended": [
+      "(A)",
+      "(a)"
+    ],
+    "condition": "图注逐分面描述",
+    "inTextExample": "Fig 1A",
+    "required": "多分面合并为单页单文件"
+  },
+  "aiImagePolicy": {
+    "scope": "PLOS通则，PLOS ONE政策页明确适用",
+    "allowed": "可用于解释性插图或研究结果摘要",
+    "prohibited": "伪造或歪曲原始科研结果，引入无效内容或危及敏感数据",
+    "disclosureRequired": "公开披露工具名称、用途、影响范围及验证方式，制图使用应在图注说明",
+    "authorResponsibility": "核验准确性及许可和版权合规性"
+  },
+  "notes": [
+    "300 dpi时宽789–2250 px，最大高2625 px。",
+    "仅允许RGB每通道8位或灰度，建议保留2 pt白边。",
+    "文件大小摘要写小于10 MB，正文写不超过10 MB。",
+    "0.2 mm线宽仅见SigmaPlot操作说明，不能推广为全刊强制线宽。",
+    "图号、标题、图注及作者姓名不得置于图文件内。"
+  ],
+  "sources": [
+    {
+      "scope": "PLOS ONE制图规范",
+      "url": "https://journals.plos.org/plosone/s/figures"
+    },
+    {
+      "scope": "PLOS ONE投稿指南",
+      "url": "https://journals.plos.org/plosone/s/submission-guidelines"
+    },
+    {
+      "scope": "PLOS ONE出版伦理及AI政策",
+      "url": "https://journals.plos.org/plosone/s/ethical-publishing-practice"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "required",
+      "condition": "整图宽度，不含多余白边",
+      "details": {
+        "requiredRange": [
+          66.8,
+          190.5
+        ],
+        "textColumnRecommendedMax": 132,
+        "fullPage": 190.5,
+        "condition": "整图宽度，不含多余白边"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "required",
+      "condition": "整页图高度，不含图注",
+      "details": {
+        "required": 222.3,
+        "condition": "整页图高度，不含图注"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredRange": [
+          8,
+          12
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredOneOf": [
+          "Arial",
+          "Times",
+          "Symbol"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "general": null,
+        "sigmaPlot": {
+          "recommended": 0.567,
+          "originalMm": 0.2
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "halftone": {
+          "requiredRange": [
+            300,
+            600
+          ]
+        },
+        "combination": {
+          "requiredRange": [
+            300,
+            600
+          ]
+        },
+        "lineArt": {
+          "requiredRange": [
+            300,
+            600
+          ]
+        },
+        "complexFigure": {
+          "recommended": 600,
+          "condition": "含大量图片、图表或小字号文字"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "requiredOneOf": [
+          "TIFF",
+          "EPS"
+        ],
+        "preferred": [
+          "TIFF"
+        ],
+        "tiffRequired": [
+          "扁平化",
+          "无Alpha通道",
+          "LZW压缩"
+        ],
+        "epsRequired": [
+          "字体嵌入或转曲"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "required",
+      "condition": "图注逐分面描述",
+      "details": {
+        "recommended": [
+          "(A)",
+          "(a)"
+        ],
+        "condition": "图注逐分面描述",
+        "inTextExample": "Fig 1A",
+        "required": "多分面合并为单页单文件"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "暂定编辑接收前豁免格式要求，正式出版前必须满足",
+      "appliesTo": "综合科学期刊，正文主图，支持信息图另有要求",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "scope": "PLOS通则，PLOS ONE政策页明确适用",
+        "allowed": "可用于解释性插图或研究结果摘要",
+        "prohibited": "伪造或歪曲原始科研结果，引入无效内容或危及敏感数据",
+        "disclosureRequired": "公开披露工具名称、用途、影响范围及验证方式，制图使用应在图注说明",
+        "authorResponsibility": "核验准确性及许可和版权合规性"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

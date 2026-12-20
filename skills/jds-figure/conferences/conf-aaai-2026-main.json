@@ -1,0 +1,246 @@
+{
+  "id": "conf-aaai-2026-main",
+  "name": "AAAI 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "AAAI 2026 · Main Technical Track · 正文图",
+  "columnWidthsMm": {
+    "single": 84.14,
+    "double": 177.8
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": 9,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": 0.5,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "byType": {
+      "photo": 300
+    }
+  },
+  "formats": {
+    "requiredOneOf": [
+      "JPEG",
+      "PNG",
+      "PDF"
+    ],
+    "embedFonts": true,
+    "excludeFontType": "Type 3"
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "匿名稿双栏。图内字体须嵌入，不使用 Type 3。图件在无彩色条件下也应可读。"
+  ],
+  "sources": [
+    {
+      "url": "https://aaai.org/conference/aaai/aaai-26/submission-instructions/",
+      "scope": "Author instructions · Main Technical Track / formatting"
+    },
+    {
+      "url": "https://aaai.org/authorkit26-1/",
+      "scope": "aaai2026.sty / Illustrations and Figures / Using Color"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "recommended",
+      "condition": "版心 7 in，栏距 0.375 in，单栏 (7 − 0.375) × 25.4 / 2 mm",
+      "details": {
+        "single": 84.14,
+        "double": 177.8
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 84.14
+        },
+        "double": {
+          "max": 177.8
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "required",
+      "condition": "图内文字和标注",
+      "details": {
+        "min": 9,
+        "max": null,
+        "default": null
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "required",
+      "condition": "避免发丝线",
+      "details": {
+        "min": 0.5,
+        "max": null
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "required",
+      "condition": "照片",
+      "details": {
+        "photographMinDpi": 300,
+        "byType": {
+          "photo": 300
+        }
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "required",
+      "condition": "图形文件",
+      "details": {
+        "requiredOneOf": [
+          "JPEG",
+          "PNG",
+          "PDF"
+        ],
+        "embedFonts": true,
+        "excludeFontType": "Type 3"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "caption",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "required",
+      "condition": "图注用正体",
+      "details": {
+        "fontPt": 10,
+        "position": "below"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "匿名稿双栏。图内字体须嵌入，不使用 Type 3。图件在无彩色条件下也应可读。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "AAAI 2026 · Main Technical Track · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "使用出版套件，图注在图下。复核字体嵌入、颜色模式和对比度。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "series": "aaai",
+  "year": 2026,
+  "track": "Main Technical Track",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "使用出版套件，图注在图下。复核字体嵌入、颜色模式和对比度。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 84.14
+    },
+    "double": {
+      "max": 177.8
+    }
+  }
+}

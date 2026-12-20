@@ -1,0 +1,72 @@
+{
+  "id": "optics-wheel",
+  "discipline": {
+    "id": "physics",
+    "en": "Physics & Optics",
+    "zh": "物理与光学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "光场调控原理综述",
+  "question": "不同光学元件如何调控光场",
+  "composition": "a 光学原理。b 光束半径 w / w₀。c 相对强度。d 透射率。依次绘制高斯光束包络、单缝远场强度和理想检偏器透射率。等角扇区表示分类。 教学示意与模拟数据。",
+  "slots": "光学元件、角度、波长和孔径",
+  "avoid": "圆盘扇区等宽，仅表示分类",
+  "code": "../atlas/physics.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "光场调控原理综述，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 光学元件、角度、波长和孔径 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Optical principles. b, Beam radius, w / w₀. c, Relative intensity. d, Transmission. The traces show a Gaussian beam envelope, a single-slit far-field profile and transmission through an ideal analyser, respectively. Synthetic data and schematic illustrations.",
+    "zh": "a 光学原理。b 光束半径 w / w₀。c 相对强度。d 透射率。依次绘制高斯光束包络、单缝远场强度和理想检偏器透射率。等角扇区表示分类。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.535,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.535,
+      "y": 0.338
+    },
+    {
+      "letter": "d",
+      "x": 0.535,
+      "y": 0.671
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Four ways to control light"
+}

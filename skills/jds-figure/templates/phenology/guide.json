@@ -1,0 +1,72 @@
+{
+  "id": "phenology",
+  "discipline": {
+    "id": "life",
+    "en": "Life Sciences",
+    "zh": "生命科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "植物开花物候与季节窗口",
+  "question": "不同物种的花期如何重叠",
+  "composition": "a 季节循环。b 开花强度。c 重叠度。d 开花类群数。圆环与山脊图共用逐月开花强度模型。矩阵为余弦相似度，丰富度按相对强度大于 0.3 统计。 教学示意与模拟数据。",
+  "slots": "花期记录、样地和物种编号",
+  "avoid": "圆周均分为十二个月，角度不代表物种丰度",
+  "code": "../atlas/life.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "植物开花物候与季节窗口，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 花期记录、样地和物种编号 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Seasonal cycle. b, Flowering intensity. c, Overlap. d, Flowering taxa. The radial bands and ridgelines use the same monthly flowering envelopes. The overlap matrix reports cosine similarity. Richness uses a relative intensity threshold of 0.3. Synthetic data and schematic illustrations.",
+    "zh": "a 季节循环。b 开花强度。c 重叠度。d 开花类群数。圆环与山脊图共用逐月开花强度模型。矩阵为余弦相似度，丰富度按相对强度大于 0.3 统计。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.471,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.471,
+      "y": 0.541
+    },
+    {
+      "letter": "d",
+      "x": 0.69,
+      "y": 0.541
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Seasonal flowering windows"
+}

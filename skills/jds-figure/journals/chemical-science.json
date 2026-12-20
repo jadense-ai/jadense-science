@@ -1,0 +1,144 @@
+{
+  "id": "chemical-science",
+  "name": "Chemical Science",
+  "stage": "final",
+  "scope": "Chemical Science · 正文科研图",
+  "columnWidthsMm": {
+    "single": 83,
+    "double": 171
+  },
+  "maxHeightMm": 233,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "tiffMinDpi": 600
+  },
+  "formats": {
+    "preferred": [
+      "TIFF"
+    ],
+    "alternatives": [
+      "EPS",
+      "PDF"
+    ]
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "须核对训练数据授权与输出商用许可，不得改动或掩盖研究图像特征。按指南在投稿信、方法、致谢及相关图注披露工具、版本、用途和提示词。"
+  },
+  "notes": [
+    "文字、数值和比例尺在最终尺寸下须清晰。目录图的尺寸限制单独适用。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/chemical-science",
+      "scope": "Figures, graphics and images / AI tools"
+    },
+    {
+      "url": "https://www.rsc.org/publishing/journals/processes-and-policies/author-responsibilities",
+      "scope": "RSC · Image creation and editing"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "final",
+      "appliesTo": "Chemical Science · 正文科研图",
+      "level": "recommended",
+      "condition": "对应单栏 8.3 cm 和双栏 17.1 cm",
+      "details": {
+        "single": 83,
+        "double": 171
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "maxHeightMm",
+      "stage": "final",
+      "appliesTo": "Chemical Science · 正文科研图",
+      "level": "required",
+      "condition": "最长 23.3 cm",
+      "details": 233,
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "Chemical Science · 正文科研图",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "preferred": [
+          "TIFF"
+        ],
+        "alternatives": [
+          "EPS",
+          "PDF"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "final",
+      "appliesTo": "Chemical Science · 正文科研图",
+      "level": "recommended",
+      "condition": "正文图、示意图和图表的 TIFF 文件",
+      "details": {
+        "photographMinDpi": null,
+        "tiffMinDpi": 600
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "Chemical Science · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "文字、数值和比例尺在最终尺寸下须清晰。目录图的尺寸限制单独适用。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "final",
+      "appliesTo": "Chemical Science · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "须核对训练数据授权与输出商用许可，不得改动或掩盖研究图像特征。按指南在投稿信、方法、致谢及相关图注披露工具、版本、用途和提示词。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ]
+}

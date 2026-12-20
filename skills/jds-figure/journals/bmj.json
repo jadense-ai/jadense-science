@@ -1,0 +1,270 @@
+{
+  "id": "bmj",
+  "name": "The BMJ",
+  "stage": [
+    "submission",
+    "production"
+  ],
+  "scope": "The BMJ主刊，BMJ Group通则单独标注",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "journalImage": {
+      "min": 300,
+      "level": "recommended",
+      "condition": "至少按预期印刷尺寸100%供图"
+    },
+    "photograph": {
+      "min": 300,
+      "level": "required",
+      "scope": "BMJ Group非矢量图通则"
+    },
+    "lineArt": {
+      "value": 1200,
+      "level": "recommended",
+      "scope": "BMJ Group现行网页，非矢量线稿"
+    },
+    "combination": {
+      "min": 300,
+      "level": "required",
+      "scope": "BMJ Group非矢量图通则及制图附件"
+    }
+  },
+  "formats": {
+    "journal": {
+      "preferred": [
+        "PDF",
+        "JPEG"
+      ],
+      "accepted": [
+        "TIFF",
+        "GIF",
+        "EPS"
+      ],
+      "prohibitedForMainFigures": [
+        "PowerPoint",
+        "Excel"
+      ]
+    },
+    "publisher": {
+      "accepted": [
+        "TIFF",
+        "EPS",
+        "JPEG",
+        "PDF"
+      ],
+      "conditions": [
+        "TIFF单层扁平化且非多页",
+        "EPS文字应转轮廓"
+      ]
+    }
+  },
+  "panelLabels": {
+    "style": null,
+    "required": "BMJ Group要求同一多分图合成为一个文件，每幅完整图与正文分开上传"
+  },
+  "aiImagePolicy": {
+    "publisher": "BMJ Group允许编辑评估使用AI的稿件，覆盖图表、照片及插图。须在贡献者声明说明工具、原因和用途，研究用途另在Methods详述，作者负责准确性和归属。",
+    "journal": "主刊临床图片原则上仅裁去无关干扰部分。临床图像颜色增强或改变须在图注说明。",
+    "explicitGenerativeImageBan": null
+  },
+  "notes": [
+    "BMJ Group制图附件中PowerPoint转TIFF流程给出宽83–173.5 mm、高不超过233.5 mm，属于图像尺寸范围，未确认是固定单栏或双栏宽。",
+    "集团旧附件线稿最低300 ppi与现行网页1200 dpi表述不同，优先采用现行网页。",
+    "主刊要求图表、散点图和直方图提供底层数值数据。部分技术图由编辑部重绘。",
+    "集团要求图像处理或增强在投稿材料和图注中说明。"
+  ],
+  "sources": [
+    {
+      "scope": "journal_submission",
+      "url": "https://www.bmj.com/about-bmj/resources-authors/article-submission"
+    },
+    {
+      "scope": "journal_images",
+      "url": "https://www.bmj.com/about-bmj/resources-authors/use-images?change_country=1"
+    },
+    {
+      "scope": "publisher",
+      "url": "https://authors.bmj.com/writing-and-formatting/formatting-your-paper/"
+    },
+    {
+      "scope": "publisher_technical",
+      "url": "https://authors.bmj.com/wp-content/uploads/2017/01/Further-information-on-figure-preparation.pdf"
+    },
+    {
+      "scope": "publisher_ai",
+      "url": "https://authors.bmj.com/policies/ai-use/"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "maxHeightMm",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "The BMJ主刊，BMJ Group通则单独标注",
+      "level": "required",
+      "condition": "未确认属于主刊专用版面限制",
+      "details": {
+        "value": 233.5,
+        "level": "required",
+        "scope": "BMJ Group制图附件，PowerPoint转TIFF流程",
+        "condition": "未确认属于主刊专用版面限制"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "The BMJ主刊，BMJ Group通则单独标注",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journalImage": {
+          "min": 300,
+          "level": "recommended",
+          "condition": "至少按预期印刷尺寸100%供图"
+        },
+        "photograph": {
+          "min": 300,
+          "level": "required",
+          "scope": "BMJ Group非矢量图通则"
+        },
+        "lineArt": {
+          "value": 1200,
+          "level": "recommended",
+          "scope": "BMJ Group现行网页，非矢量线稿"
+        },
+        "combination": {
+          "min": 300,
+          "level": "required",
+          "scope": "BMJ Group非矢量图通则及制图附件"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "The BMJ主刊，BMJ Group通则单独标注",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": {
+          "preferred": [
+            "PDF",
+            "JPEG"
+          ],
+          "accepted": [
+            "TIFF",
+            "GIF",
+            "EPS"
+          ],
+          "prohibitedForMainFigures": [
+            "PowerPoint",
+            "Excel"
+          ]
+        },
+        "publisher": {
+          "accepted": [
+            "TIFF",
+            "EPS",
+            "JPEG",
+            "PDF"
+          ],
+          "conditions": [
+            "TIFF单层扁平化且非多页",
+            "EPS文字应转轮廓"
+          ]
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "The BMJ主刊，BMJ Group通则单独标注",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "style": null,
+        "required": "BMJ Group要求同一多分图合成为一个文件，每幅完整图与正文分开上传"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "submission",
+        "production"
+      ],
+      "appliesTo": "The BMJ主刊，BMJ Group通则单独标注",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "publisher": "BMJ Group允许编辑评估使用AI的稿件，覆盖图表、照片及插图。须在贡献者声明说明工具、原因和用途，研究用途另在Methods详述，作者负责准确性和归属。",
+        "journal": "主刊临床图片原则上仅裁去无关干扰部分。临床图像颜色增强或改变须在图注说明。",
+        "explicitGenerativeImageBan": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

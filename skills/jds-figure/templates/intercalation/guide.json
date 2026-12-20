@@ -1,0 +1,77 @@
+{
+  "id": "intercalation",
+  "discipline": {
+    "id": "materials",
+    "en": "Materials Science",
+    "zh": "材料科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "层状电极中的离子传输",
+  "question": "层间嵌入怎样对应充放电与循环表现",
+  "composition": "a 层状主体。b 充放电路径。c 电压 (V)。d 比容量 (mAh g⁻¹)。e 容量保持率 (%)。金色球体代表可移动离子。充放电曲线共用荷电状态横轴，倍率与长循环是两项独立模拟测试。 教学示意与模拟数据。",
+  "slots": "层间结构、电极电势、倍率和循环记录",
+  "avoid": "结构示意不能作为晶体学精修结果",
+  "code": "../atlas/materials.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "层状电极中的离子传输，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 层间结构、电极电势、倍率和循环记录 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Layered host. b, Charge and discharge. c, Voltage (V). d, Capacity (mAh g⁻¹). e, Capacity retention (%). Gold spheres denote mobile ions. The two profiles share a state-of-charge axis. Rate steps and long-term cycling are separate simulated tests. Synthetic data and schematic illustrations.",
+    "zh": "a 层状主体。b 充放电路径。c 电压 (V)。d 比容量 (mAh g⁻¹)。e 容量保持率 (%)。金色球体代表可移动离子。充放电曲线共用荷电状态横轴，倍率与长循环是两项独立模拟测试。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      5.56,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.463,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.54
+    },
+    {
+      "letter": "d",
+      "x": 0.361,
+      "y": 0.54
+    },
+    {
+      "letter": "e",
+      "x": 0.671,
+      "y": 0.54
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Ion transport in a layered electrode"
+}

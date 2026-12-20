@@ -1,0 +1,73 @@
+{
+  "id": "thermal-storage-wheel",
+  "discipline": {
+    "id": "materials",
+    "en": "Materials Science",
+    "zh": "材料科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "储热机制与代表性介质",
+  "question": "不同储能方法如何分类",
+  "composition": "左侧按储热机制和介质分区，右侧三行依次给出同类归一化曲线",
+  "slots": "分类树、实例与来源",
+  "avoid": "非计量扇区不表示占比",
+  "code": "../plotfig-thermal-wheel.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "储热机制与代表性介质，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 分类树、实例与来源 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Read outwards from thermal charge and discharge to energy relations, storage media and mechanism families. The paired symbols beside each equation represent temperature, solid–liquid ordering or binding and separation, respectively. Sensible stores use stratified water, packed rock or ceramic bricks. Latent stores use ice–water, encapsulated paraffin or a metallic eutectic. Thermochemical stores use zeolite adsorption, salt hydration or a carbonate reaction. Equal angles denote categories. Relations give ideal capacities, with |ΔH| the magnitude of the reaction or adsorption enthalpy. b–d, Idealized heating, phase change and reaction progress. Both axes are normalized independently.",
+    "zh": "a 由中心向外依次为热储放、能量关系、储热介质及机制类别。关系式两侧用不同温度、固液粒子排列、结合与分离状态表示三个机制的能量变化。显热组包括分层水箱、岩石填充床和陶瓷蓄热砖。潜热组包括冰水、包封石蜡和金属共晶。热化学组包括沸石吸附、盐水合和碳酸盐反应。等角扇区表示分类，同组的容量关系为理想化表达；ΔH 取反应或吸附焓的绝对值。b–d 显热升温、相变平台与反应进度，横纵轴各自归一化。曲线为理想化示意。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 123.65,
+    "textPt": [
+      5,
+      7
+    ],
+    "linePt": [
+      0.28,
+      1.62
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.006
+    },
+    {
+      "letter": "b",
+      "x": 0.685,
+      "y": 0.016
+    },
+    {
+      "letter": "c",
+      "x": 0.685,
+      "y": 0.342
+    },
+    {
+      "letter": "d",
+      "x": 0.685,
+      "y": 0.668
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "Thermal energy storage mechanisms and representative media"
+}

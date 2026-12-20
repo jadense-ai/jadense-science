@@ -1,0 +1,170 @@
+{
+  "id": "conf-sigcomm-2026-main",
+  "name": "SIGCOMM 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "SIGCOMM 2026 · 主会论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 84.58,
+    "double": 177.55
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "ACM 通则要求对研究中使用 AI 生成图表等用途在方法中详述。作者核实准确性和权利，另查本届规定。"
+  },
+  "notes": [
+    "正文页数包含图表。请同时用符号和颜色区分曲线，检查黑白打印。"
+  ],
+  "sources": [
+    {
+      "url": "https://conferences.sigcomm.org/sigcomm/2026/cfp/",
+      "scope": "Author instructions · 主会论文 / formatting"
+    },
+    {
+      "url": "https://conferences.sigcomm.org/sigcomm/2026/submission/",
+      "scope": "Paper Formatting"
+    },
+    {
+      "url": "https://conferences.sigcomm.org/sigcomm/2026/cameraready/",
+      "scope": "Camera-ready · Paper Formatting"
+    },
+    {
+      "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+      "scope": "ACM Policy on Authorship"
+    },
+    {
+      "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+      "scope": "ACM FAQ · Generative AI"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "SIGCOMM 2026 · 主会论文 · 正文图",
+      "level": "recommended",
+      "condition": "每栏 3.33 in，栏距 0.33 in，跨栏 6.99 in。按 25.4 mm/in 换算",
+      "details": {
+        "single": 84.58,
+        "double": 177.55
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "SIGCOMM 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 84.58
+        },
+        "double": {
+          "max": 177.55
+        }
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "SIGCOMM 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "正文页数包含图表。请同时用符号和颜色区分曲线，检查黑白打印。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "SIGCOMM 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "终稿的正文字号和行数另有要求，图表仍按 3.33 in 的单栏宽度和 0.33 in 栏距排版。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "SIGCOMM 2026 · 主会论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "ACM 通则要求对研究中使用 AI 生成图表等用途在方法中详述。作者核实准确性和权利，另查本届规定。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    }
+  ],
+  "series": "sigcomm",
+  "year": 2026,
+  "track": "主会论文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "终稿的正文字号和行数另有要求，图表仍按 3.33 in 的单栏宽度和 0.33 in 栏距排版。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 84.58
+    },
+    "double": {
+      "max": 177.55
+    }
+  }
+}

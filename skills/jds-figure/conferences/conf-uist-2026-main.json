@@ -1,0 +1,180 @@
+{
+  "id": "conf-uist-2026-main",
+  "name": "UIST 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "UIST 2026 · Papers · 正文图",
+  "columnWidthsMm": {
+    "single": 84.75,
+    "double": 177.94
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "ACM 通则要求对研究中使用 AI 生成图表等用途在方法中详述。作者核实准确性和权利，另查本届规定。"
+  },
+  "notes": [
+    "初投只收双栏版本，图表须提供替代文本。使用 sigconf 审稿模板。",
+    "宽度按 sigconf 版心估算，终排时请检查实际模板。图像说明应补充图注内容。"
+  ],
+  "sources": [
+    {
+      "url": "https://uist.acm.org/2026/cfp",
+      "scope": "Author instructions · Papers / formatting"
+    },
+    {
+      "url": "https://github.com/borisveytsman/acmart/blob/master/acmart.dtx",
+      "scope": "acmart 2.22 · Paper size and paragraphing · sigconf"
+    },
+    {
+      "url": "https://authors.acm.org/proceedings/production-information/describing-figures",
+      "scope": "ACM · Describing Figures"
+    },
+    {
+      "url": "https://www.acm.org/publications/taps/latex-best-practices",
+      "scope": "ACM · Figures and tables"
+    },
+    {
+      "url": "https://authors.acm.org/proceedings/production-information/taps-image-specifications",
+      "scope": "ACM TAPS · Embedding Fonts / General recommendations"
+    },
+    {
+      "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+      "scope": "ACM Policy on Authorship"
+    },
+    {
+      "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+      "scope": "ACM FAQ · Generative AI"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "UIST 2026 · Papers · 正文图",
+      "level": "recommended",
+      "condition": "按 acmart 2.22 的 sigconf 排版，Letter 纸宽 8.5 in，每侧边距 54 TeX pt，栏距 24 TeX pt，72.27 pt/in。以实际模板宽度为准。",
+      "details": {
+        "single": 84.75,
+        "double": 177.94
+      },
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "field": "accessibility",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "UIST 2026 · Papers · 正文图",
+      "level": "recommended",
+      "condition": "提供与图注互补的文字描述，避免只用颜色传达信息",
+      "details": {
+        "description": true
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "UIST 2026 · Papers · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "初投只收双栏版本，图表须提供替代文本。使用 sigconf 审稿模板。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "UIST 2026 · Papers · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "出版版 PDF 为双栏。使用 Word 时按要求提交单栏源文件，复核 TAPS 输出和替代文本。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "final",
+      "appliesTo": "UIST 2026 · Papers · 正文图",
+      "level": "see_details",
+      "condition": "EPS、PS、PDF 保留字体信息。分辨率建议仅适用于位图。",
+      "details": {
+        "embedOrOutline": true,
+        "recommendedDpiAbove": 300
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "UIST 2026 · Papers · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "ACM 通则要求对研究中使用 AI 生成图表等用途在方法中详述。作者核实准确性和权利，另查本届规定。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    }
+  ],
+  "series": "uist",
+  "year": 2026,
+  "track": "Papers",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "出版版 PDF 为双栏。使用 Word 时按要求提交单栏源文件，复核 TAPS 输出和替代文本。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "id": "nejm",
+  "name": "The New England Journal of Medicine",
+  "stage": [
+    "initial_submission",
+    "accepted"
+  ],
+  "scope": "NEJM主刊，Images in Clinical Medicine专栏另列",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null,
+    "photograph": null,
+    "lineArt": {
+      "value": 1200,
+      "level": "required",
+      "condition": "仅官方旧技术指南中的黑白BMP线稿"
+    },
+    "combination": null
+  },
+  "formats": {
+    "initial": {
+      "preferred": "嵌入稿件文档",
+      "accepted": "独立图文件，允许适合在线审稿的较低分辨率"
+    },
+    "acceptedDataVisualization": {
+      "requested": "可编辑矢量文件",
+      "examples": [
+        "AI",
+        "EPS",
+        "SVG"
+      ]
+    },
+    "medicalIllustration": {
+      "preferred": [
+        "sketch",
+        "diagram",
+        "PowerPoint"
+      ],
+      "condition": "附清晰图注或教学目的说明，由期刊插画师完成终稿"
+    },
+    "legacyTechnicalGuide": {
+      "vectorPreferred": [
+        "AI",
+        "unlocked vector PDF"
+      ],
+      "vectorAccepted": [
+        "PowerPoint",
+        "Excel",
+        "Word"
+      ],
+      "condition": "Office中的图形必须保持矢量"
+    }
+  },
+  "panelLabels": {
+    "general": null,
+    "imagesInClinicalMedicine": {
+      "style": "Panel A, B, ...",
+      "level": "required",
+      "condition": "该专栏要求各图独立提交，并提供带箭头和标签、无箭头和标签两个版本"
+    }
+  },
+  "aiImagePolicy": {
+    "journal": "禁止用生成式AI创建、修改、增删或伪造科学及医学图像中的视觉内容。必须披露图像处理各阶段的AI辅助及所有数字调整，使用AI时在投稿信和稿件中说明技术及产出。",
+    "integrity": "不得选择性增强、遮蔽或移动特征。亮度、颜色和对比度调整须作用于整图且不得失真，保留原始图像及元数据。"
+  },
+  "notes": [
+    "录用后期刊制作团队参与全部终稿制图。",
+    "初投稿低分辨率许可不适用于要求高分辨率的Images in Clinical Medicine专栏。",
+    "公开旧技术PDF未能确认通用照片分辨率，不将1200 dpi扩展到其他图种。"
+  ],
+  "sources": [
+    {
+      "scope": "journal",
+      "url": "https://www.nejm.org/author-center/new-manuscripts"
+    },
+    {
+      "scope": "journal_technical_legacy",
+      "url": "https://www.nejm.org/pb-assets/pdfs/Technical-Guidelines-for-Figures-1511366945697.pdf"
+    },
+    {
+      "scope": "journal_editorial",
+      "url": "https://www.nejm.org/about-nejm/editorial-policies"
+    },
+    {
+      "scope": "article_type",
+      "url": "https://www.nejm.org/page/author-center/images-in-clinical-medicine"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": [
+        "initial_submission",
+        "accepted"
+      ],
+      "appliesTo": "NEJM主刊，Images in Clinical Medicine专栏另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photograph": null,
+        "lineArt": {
+          "value": 1200,
+          "level": "required",
+          "condition": "仅官方旧技术指南中的黑白BMP线稿"
+        },
+        "combination": null
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "initial_submission",
+        "accepted"
+      ],
+      "appliesTo": "NEJM主刊，Images in Clinical Medicine专栏另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "initial": {
+          "preferred": "嵌入稿件文档",
+          "accepted": "独立图文件，允许适合在线审稿的较低分辨率"
+        },
+        "acceptedDataVisualization": {
+          "requested": "可编辑矢量文件",
+          "examples": [
+            "AI",
+            "EPS",
+            "SVG"
+          ]
+        },
+        "medicalIllustration": {
+          "preferred": [
+            "sketch",
+            "diagram",
+            "PowerPoint"
+          ],
+          "condition": "附清晰图注或教学目的说明，由期刊插画师完成终稿"
+        },
+        "legacyTechnicalGuide": {
+          "vectorPreferred": [
+            "AI",
+            "unlocked vector PDF"
+          ],
+          "vectorAccepted": [
+            "PowerPoint",
+            "Excel",
+            "Word"
+          ],
+          "condition": "Office中的图形必须保持矢量"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "initial_submission",
+        "accepted"
+      ],
+      "appliesTo": "NEJM主刊，Images in Clinical Medicine专栏另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "general": null,
+        "imagesInClinicalMedicine": {
+          "style": "Panel A, B, ...",
+          "level": "required",
+          "condition": "该专栏要求各图独立提交，并提供带箭头和标签、无箭头和标签两个版本"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "initial_submission",
+        "accepted"
+      ],
+      "appliesTo": "NEJM主刊，Images in Clinical Medicine专栏另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": "禁止用生成式AI创建、修改、增删或伪造科学及医学图像中的视觉内容。必须披露图像处理各阶段的AI辅助及所有数字调整，使用AI时在投稿信和稿件中说明技术及产出。",
+        "integrity": "不得选择性增强、遮蔽或移动特征。亮度、颜色和对比度调整须作用于整图且不得失真，保留原始图像及元数据。"
+      },
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

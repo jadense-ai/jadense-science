@@ -1,0 +1,82 @@
+{
+  "id": "cjig",
+  "name": "中国图象图形学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "中国图象图形学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "outputMinDpi": 300
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "中英文图题对照并居中置于图下，子图题在对应面板下方，英文子图题排在英文总图题后。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cjig.cn/zh/info/13448/",
+      "scope": "撰稿要求 · 图、表、公式"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "中国图象图形学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "photographMinDpi": 300,
+        "outputMinDpi": 300
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "中国图象图形学报 · 正文科研图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "中英文图题对照并居中置于图下，子图题在对应面板下方，英文子图题排在英文总图题后。"
+      },
+      "sources": [
+        0
+      ]
+    }
+  ]
+}

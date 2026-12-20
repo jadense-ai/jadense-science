@@ -1,0 +1,83 @@
+{
+  "id": "closed-loop",
+  "discipline": {
+    "id": "physics",
+    "en": "Physics & Optics",
+    "zh": "物理与光学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "双轴反射镜的闭环对准",
+  "question": "测量怎样更新下一次设置",
+  "composition": "光路与反馈占上半，预测和路径共用下半",
+  "slots": "传感器、目标函数、迭代轨迹",
+  "avoid": "时间顺序不得因排序改变",
+  "code": "../plotfig-optimization-figure.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "双轴反射镜的闭环对准，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 传感器、目标函数、迭代轨迹 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Tip–tilt mirror and detector array. Solid paths indicate the beam and dashed paths the control signal. b, Best spot through measurement k. Crosshairs mark the readout. c–e, Posterior mean, standard deviation and acquisition score UCB = μ + 1.15σ after eight observations. Angles are in mrad. Filled markers are sampled settings and the open ring marks the next candidate. f, Both searches share three initial observations and a budget of 14. The optical fields and searches are simulated.",
+    "zh": "a 双轴反射镜与探测阵列。实线表示光束，虚线表示控制信号。b 截至第 k 次测量的最佳光斑，十字为读出位置。c–e 第八次观测后的预测均值、标准差和采集函数 UCB = μ + 1.15σ。角度单位为 mrad。实点为已有观测，空心圈为下一候选。f 两种策略共用前三个观测，预算均为 14 次。光场与优化过程为数值模拟。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 90.19,
+    "textPt": [
+      6.02,
+      7
+    ],
+    "linePt": [
+      0.37,
+      1.95
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.495,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.013,
+      "y": 0.469
+    },
+    {
+      "letter": "d",
+      "x": 0.232,
+      "y": 0.469
+    },
+    {
+      "letter": "e",
+      "x": 0.451,
+      "y": 0.469
+    },
+    {
+      "letter": "f",
+      "x": 0.677,
+      "y": 0.469
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "Sequential alignment of a tip–tilt mirror"
+}

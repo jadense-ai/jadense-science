@@ -1,0 +1,70 @@
+{
+  "id": "apparatus-section",
+  "discipline": {
+    "id": "materials",
+    "en": "Materials Science",
+    "zh": "材料科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "毛细浸润装置的三维剖面",
+  "question": "样品池内界面如何移动",
+  "composition": "左侧三维样品池定位湿润前沿，右上为高度随时间变化，右下检验平方关系",
+  "slots": "section.mjs 的 front、相机及实测 CSV",
+  "avoid": "截面示意不能推算液体体积",
+  "code": "../hybrid.mjs",
+  "design": "液相与动力学曲线用 #246598，固相用 #d6c5a5，ROI 框和界面用 #b33536。比较曲线同时区分虚实线。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "毛细浸润装置的三维剖面，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 section.mjs 的 front、相机及实测 CSV 提取新对象，保留标注和轴为 SVG。使用 section.mjs 或 GLB 生成空间层，局部位图单独归档。",
+  "provenance": "示例数据由 h = 2√t 计算后取至两位小数，非实测。压力计算假定表面张力 72 mN/m。剖面时间序列为固定 Voronoi 颗粒场叠加带微扰的模型前沿，显示高度 6 mm。若使用 porous.png，须说明其为生成式 AI 概念图，禁止用作显微证据。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Section of a porous specimen and its liquid reservoir. b, c, Model front heights and their squares against time. The slope of the linearized curve gives K.",
+    "zh": "a 多孔试样及储液池的剖面。b、c 模型前沿高度及其平方与时间的关系，线性化曲线的斜率为 K。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 93.13,
+    "textPt": [
+      6.25,
+      6.95
+    ],
+    "linePt": [
+      0.46,
+      0.93
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.014
+    },
+    {
+      "letter": "b",
+      "x": 0.535,
+      "y": 0.014
+    },
+    {
+      "letter": "c",
+      "x": 0.535,
+      "y": 0.507
+    }
+  ],
+  "media": [
+    "text",
+    "scene",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../../assets/illustration.csv",
+    "../charts.mjs",
+    "../section.mjs"
+  ],
+  "title": "Inside an imbibition chamber"
+}

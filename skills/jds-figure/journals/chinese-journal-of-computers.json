@@ -1,0 +1,85 @@
+{
+  "id": "chinese-journal-of-computers",
+  "name": "计算机学报",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "计算机学报 · 正文科研图",
+  "columnWidthsMm": {
+    "single": 82,
+    "double": 172
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "unverified",
+    "notes": "尚未核实适用的 AI 图像条款。投稿前向编辑部或会议核对生成、编辑和披露要求。"
+  },
+  "notes": [
+    "使用本刊官网提供的 Word 或 LaTeX 稿件模板，核对图件在模板内的实际宽度。"
+  ],
+  "sources": [
+    {
+      "url": "http://cjc.ict.ac.cn/",
+      "scope": "征稿指南 · 稿件模板"
+    },
+    {
+      "url": "http://cjc.ict.ac.cn/wltg/new/submit/LatexTemplet.zip",
+      "scope": "CjC.cls · A4 页宽、textwidth、columnsep"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "计算机学报 · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "使用本刊官网提供的 Word 或 LaTeX 稿件模板，核对图件在模板内的实际宽度。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "计算机学报 · 正文科研图",
+      "level": "recommended",
+      "condition": "官网 LaTeX 参考模板。A4 纸宽 210 mm 减 38 mm 得版心 172 mm，栏距 8 mm。",
+      "details": {
+        "single": 82,
+        "double": 172
+      },
+      "sources": [
+        1
+      ]
+    }
+  ]
+}

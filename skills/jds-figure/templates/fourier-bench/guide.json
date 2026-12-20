@@ -1,0 +1,74 @@
+{
+  "id": "fourier-bench",
+  "discipline": {
+    "id": "physics",
+    "en": "Physics & Optics",
+    "zh": "物理与光学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "4f 系统中的空间滤波",
+  "question": "如何在傅里叶面抑制高频条纹",
+  "composition": "a 三维光学平台。b 共轭平面。c 入射与透射强度。d 强度 (a.u.)。光阑保留 3 周期分量，阻挡 18 周期分量。两透镜焦距均为 f，三维装置为示意。 教学示意与模拟数据。",
+  "slots": "焦距、光阑、空间频率和物面信号",
+  "avoid": "光束包络不表示实际辐照度",
+  "code": "../atlas/physics.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "4f 系统中的空间滤波，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 焦距、光阑、空间频率和物面信号 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。三维场景源码见 bench.mjs。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Optical bench. b, Conjugate planes. c, Input and transmitted intensity. d, Intensity (a.u.). The iris transmits the 3-cycle component and blocks the 18-cycle component. Matched lenses have focal length f. The 3D assembly is schematic. Synthetic data and schematic illustrations.",
+    "zh": "a 三维光学平台。b 共轭平面。c 入射与透射强度。d 强度 (a.u.)。光阑保留 3 周期分量，阻挡 18 周期分量。两透镜焦距均为 f，三维装置为示意。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.25,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.006,
+      "y": 0.617
+    },
+    {
+      "letter": "c",
+      "x": 0.627,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.627,
+      "y": 0.397
+    }
+  ],
+  "media": [
+    "text",
+    "scene",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js",
+    "../atlas/bench.mjs"
+  ],
+  "title": "Spatial filtering in a 4f system"
+}

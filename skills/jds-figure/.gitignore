@@ -1,0 +1,47 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+dist-release/
+.cache/
+/site/index.html
+/site/templates/
+/site/offline/
+/site/assets/
+/site/engine/
+/site/LICENSE
+
+# Local development tools and hooks
+/.agents/
+/.codex/
+/.impeccable/
+/.ruff_cache/
+
+# Local publicity materials and homepage review files
+/docs/promo/
+/docs/github-pages/IMPLEMENTATION.md
+/docs/github-pages/MOTION.md
+/docs/github-pages/OPTICS.md
+/docs/github-pages/README.md
+/docs/github-pages/prototype/record.mjs
+/docs/github-pages/visuals/*
+!/docs/github-pages/visuals/chip.png
+!/docs/github-pages/visuals/mode.png
+!/docs/github-pages/visuals/sweep.png
+
+# Local Agent projects and generated figures
+/test-project/
+.jds-figure/
+/figures/
+/capillary-transport/
+/rgbd-grasp-demo/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Runtime logs and operating system metadata
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

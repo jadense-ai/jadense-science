@@ -1,0 +1,117 @@
+{
+  "id": "social-forces",
+  "name": "Social Forces",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "Social Forces · 正文科研图",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {
+    "editable": [
+      "EPS",
+      "AI",
+      "TIFF"
+    ],
+    "uncertain": [
+      "PDF"
+    ]
+  },
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "conditional",
+    "notes": "可披露后制作说明性图像，不得创建或修改原始事实性、科学或技术影像。投稿信和致谢中说明用途，研究相关用途另查方法部分要求。"
+  },
+  "notes": [
+    "指南对 PDF 图件的接受性表述不一致，先向编辑部核实。屏幕显示的 72 dpi 不能作为印刷阈值。图件需考虑替代文本。"
+  ],
+  "sources": [
+    {
+      "url": "https://academic.oup.com/sf/pages/author-guidelines",
+      "scope": "Figures / Figure accessibility"
+    },
+    {
+      "url": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+      "scope": "Oxford Journals · Permitted uses / Where to disclose"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "formats",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Social Forces · 正文科研图",
+      "level": "see_details",
+      "condition": "同页对 PDF 的可接受性有冲突",
+      "details": {
+        "editable": [
+          "EPS",
+          "AI",
+          "TIFF"
+        ],
+        "uncertain": [
+          "PDF"
+        ]
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Social Forces · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "指南对 PDF 图件的接受性表述不一致，先向编辑部核实。屏幕显示的 72 dpi 不能作为印刷阈值。图件需考虑替代文本。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "Social Forces · 正文科研图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "conditional",
+        "notes": "可披露后制作说明性图像，不得创建或修改原始事实性、科学或技术影像。投稿信和致谢中说明用途，研究相关用途另查方法部分要求。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ]
+}

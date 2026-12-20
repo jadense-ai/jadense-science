@@ -1,0 +1,165 @@
+{
+  "id": "conf-ieee-sp-2026-main",
+  "name": "IEEE S&P 2026",
+  "stage": [
+    "review",
+    "final"
+  ],
+  "scope": "IEEE S&P 2026 · 研究论文 · 正文图",
+  "columnWidthsMm": {
+    "single": 85.73,
+    "double": 177.8
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": null
+  },
+  "formats": {},
+  "panelLabels": {},
+  "aiImagePolicy": {
+    "status": "disclosure_required",
+    "notes": "在致谢中说明生成图形或图像所用的系统、涉及部分和使用程度。对结果负责并另查刊会限制。"
+  },
+  "notes": [
+    "使用 US Letter 和 IEEEtran 的 conference、compsoc 选项。正文第 13 页之后的图须明确标为附录。"
+  ],
+  "sources": [
+    {
+      "url": "https://sp2026.ieee-security.org/cfpapers.html",
+      "scope": "Author instructions · 研究论文 / formatting"
+    },
+    {
+      "url": "https://sp2026.ieee-security.org/camera-ready-instructions.html",
+      "scope": "Camera-ready · Formatting"
+    },
+    {
+      "url": "https://www.overleaf.com/latex/templates/ieee-demo-template-for-computer-society-conferences/hzzszpqfkqky",
+      "scope": "IEEEtran 1.8b · conference,compsoc"
+    },
+    {
+      "url": "https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf",
+      "scope": "IEEE PSPB · AI-generated content"
+    }
+  ],
+  "checkedAt": "2026-12-18",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE S&P 2026 · 研究论文 · 正文图",
+      "level": "recommended",
+      "condition": "compsoc 会议模板版心 7 in、栏距 0.25 in，单栏 (7 − 0.25) × 25.4 / 2 mm",
+      "details": {
+        "single": 85.73,
+        "double": 177.8
+      },
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "field": "widthRangeMm",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE S&P 2026 · 研究论文 · 正文图",
+      "level": "see_details",
+      "condition": "模板可用宽度，单栏文档没有跨栏模式时留空",
+      "details": {
+        "single": {
+          "max": 85.73
+        },
+        "double": {
+          "max": 177.8
+        }
+      },
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "review",
+      "appliesTo": "IEEE S&P 2026 · 研究论文 · 正文图",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "text": "使用 US Letter 和 IEEEtran 的 conference、compsoc 选项。正文第 13 页之后的图须明确标为附录。"
+      },
+      "sources": [
+        0
+      ]
+    },
+    {
+      "field": "preparation",
+      "stage": "final",
+      "appliesTo": "IEEE S&P 2026 · 研究论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "text": "终稿继续使用 IEEE Computer Society 会议样式，不得自行调整页边距、字号或行距。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "review",
+        "final"
+      ],
+      "appliesTo": "IEEE S&P 2026 · 研究论文 · 正文图",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "status": "disclosure_required",
+        "notes": "在致谢中说明生成图形或图像所用的系统、涉及部分和使用程度。对结果负责并另查刊会限制。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "series": "ieee-sp",
+  "year": 2026,
+  "track": "研究论文",
+  "stages": [
+    "review",
+    "final"
+  ],
+  "stageOverrides": {
+    "final": {
+      "notes": [
+        "终稿继续使用 IEEE Computer Society 会议样式，不得自行调整页边距、字号或行距。"
+      ]
+    }
+  },
+  "widthRangeMm": {
+    "single": {
+      "max": 85.73
+    },
+    "double": {
+      "max": 177.8
+    }
+  }
+}

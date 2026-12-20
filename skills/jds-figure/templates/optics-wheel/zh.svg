@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 580" width="183mm" height="94.767857mm">
+  <title>光场调控原理综述</title>
+  <desc>a 光学原理。b 光束半径 w / w₀。c 相对强度。d 透射率。依次绘制高斯光束包络、单缝远场强度和理想检偏器透射率。等角扇区表示分类。 教学示意与模拟数据。</desc>
+  <rect id="artboard-background" x="0" y="0" width="1120" height="580" fill="#ffffff" />
+  <g id="import-group-0" aria-label="A · 光学原理">
+  <g id="optics-wheel-text-1">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="11" y="20.272616879174254">a</tspan>
+    </text>
+  </g>
+  <path id="optics-wheel-shape-2" d="M302 23 L315.97 23.37 L329.91 24.46 L343.77 26.29 L357.51 28.83 L371.1 32.1 L384.51 36.07 L397.68 40.73 L410.6 46.08 L423.22 52.1 L435.5 58.77 L447.42 66.08 L458.94 73.99 L470.03 82.5 L480.66 91.58 L490.8 101.2 L500.42 111.34 L509.5 121.97 L518.01 133.06 L525.92 144.58 L533.23 156.5 L539.9 168.78 L545.92 181.4 L551.27 194.32 L555.93 207.49 L559.9 220.9 L563.17 234.49 L565.71 248.23 L567.54 262.09 L568.63 276.03 L569 290 L370 290 L369.91 286.44 L369.63 282.89 L369.16 279.36 L368.52 275.86 L367.68 272.4 L366.67 268.99 L365.48 265.63 L364.12 262.34 L362.59 259.13 L360.89 256 L359.03 252.96 L357.01 250.03 L354.84 247.21 L352.54 244.5 L350.08 241.92 L347.5 239.46 L344.79 237.16 L341.97 234.99 L339.04 232.97 L336 231.11 L332.87 229.41 L329.66 227.88 L326.37 226.52 L323.01 225.33 L319.6 224.32 L316.14 223.48 L312.64 222.84 L309.11 222.37 L305.56 222.09 L302 222 Z" fill="#e3f1f0" fill-rule="evenodd" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-3" d="M302 23 L315.97 23.37 L329.91 24.46 L343.77 26.29 L357.51 28.83 L371.1 32.1 L384.51 36.07 L397.68 40.73 L410.6 46.08 L423.22 52.1 L435.5 58.77 L447.42 66.08 L458.94 73.99 L470.03 82.5 L480.66 91.58 L490.8 101.2 L500.42 111.34 L509.5 121.97 L518.01 133.06 L525.92 144.58 L533.23 156.5 L539.9 168.78 L545.92 181.4 L551.27 194.32 L555.93 207.49 L559.9 220.9 L563.17 234.49 L565.71 248.23 L567.54 262.09 L568.63 276.03 L569 290 L537 290 L536.68 277.7 L535.71 265.44 L534.11 253.24 L531.87 241.14 L528.99 229.18 L525.5 217.38 L521.39 205.78 L516.68 194.42 L511.39 183.31 L505.52 172.5 L499.09 162.01 L492.12 151.87 L484.63 142.11 L476.64 132.75 L468.17 123.83 L459.25 115.36 L449.89 107.37 L440.13 99.88 L429.99 92.91 L419.5 86.48 L408.69 80.61 L397.58 75.32 L386.22 70.61 L374.62 66.5 L362.82 63.01 L350.86 60.13 L338.76 57.89 L326.56 56.29 L314.3 55.32 L302 55 Z" fill="#a3d1cf" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="optics-wheel-text-4" x="413.7228714274745" y="133.5271285725255" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#007e79">成像</text>
+  <text id="optics-wheel-text-5" x="413.7228714274745" y="236.8271285725255" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">薄透镜</text>
+  <path id="optics-wheel-shape-6" d="M356.72 152.28 L413.72 152.28 L466.72 178.28" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-7" d="M356.72 165.28 L413.72 165.28 L466.72 178.28" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-8" d="M356.72 178.28 L413.72 178.28 L466.72 178.28" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-9" d="M356.72 191.28 L413.72 191.28 L466.72 178.28" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-10" d="M356.72 204.28 L413.72 204.28 L466.72 178.28" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-shape-11">
+    <ellipse cx="413.7228714274745" cy="178.2771285725255" rx="9" ry="37" fill="#9ececc" stroke="#007e79" stroke-width="1.5" />
+  </g>
+  <g id="optics-wheel-connector-12">
+    <path d="M 343.84921081773024 52.66133152405786 L 345.06474806139875 45.76767725297242" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-13">
+    <path d="M 384.4268545414862 63.53407839059611 L 386.8209955447659 56.95623004509474" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-14">
+    <path d="M 422.5 81.28787768795027 L 431 66.56544582361482" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-15">
+    <path d="M 456.91181393445595 105.38328920832629 L 461.41132720226176 100.02097810649346" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-16">
+    <path d="M 486.6167107916737 135.08818606554405 L 491.97902189350657 130.58867279773827" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-17">
+    <path d="M 510.7121223120497 169.5 L 525.4345541763852 161" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-18">
+    <path d="M 528.465921609404 207.5731454585138 L 535.0437699549052 205.17900445523415" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-19">
+    <path d="M 539.3386684759421 248.1507891822698 L 546.2323227470276 246.93525193860125" fill="none" stroke="#007e79" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-20" d="M569 290 L568.63 303.97 L567.54 317.91 L565.71 331.77 L563.17 345.51 L559.9 359.1 L555.93 372.51 L551.27 385.68 L545.92 398.6 L539.9 411.22 L533.23 423.5 L525.92 435.42 L518.01 446.94 L509.5 458.03 L500.42 468.66 L490.8 478.8 L480.66 488.42 L470.03 497.5 L458.94 506.01 L447.42 513.92 L435.5 521.23 L423.22 527.9 L410.6 533.92 L397.68 539.27 L384.51 543.93 L371.1 547.9 L357.51 551.17 L343.77 553.71 L329.91 555.54 L315.97 556.63 L302 557 L302 358 L305.56 357.91 L309.11 357.63 L312.64 357.16 L316.14 356.52 L319.6 355.68 L323.01 354.67 L326.37 353.48 L329.66 352.12 L332.87 350.59 L336 348.89 L339.04 347.03 L341.97 345.01 L344.79 342.84 L347.5 340.54 L350.08 338.08 L352.54 335.5 L354.84 332.79 L357.01 329.97 L359.03 327.04 L360.89 324 L362.59 320.87 L364.12 317.66 L365.48 314.37 L366.67 311.01 L367.68 307.6 L368.52 304.14 L369.16 300.64 L369.63 297.11 L369.91 293.56 L370 290 Z" fill="#e7eef5" fill-rule="evenodd" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-21" d="M569 290 L568.63 303.97 L567.54 317.91 L565.71 331.77 L563.17 345.51 L559.9 359.1 L555.93 372.51 L551.27 385.68 L545.92 398.6 L539.9 411.22 L533.23 423.5 L525.92 435.42 L518.01 446.94 L509.5 458.03 L500.42 468.66 L490.8 478.8 L480.66 488.42 L470.03 497.5 L458.94 506.01 L447.42 513.92 L435.5 521.23 L423.22 527.9 L410.6 533.92 L397.68 539.27 L384.51 543.93 L371.1 547.9 L357.51 551.17 L343.77 553.71 L329.91 555.54 L315.97 556.63 L302 557 L302 525 L314.3 524.68 L326.56 523.71 L338.76 522.11 L350.86 519.87 L362.82 516.99 L374.62 513.5 L386.22 509.39 L397.58 504.68 L408.69 499.39 L419.5 493.52 L429.99 487.09 L440.13 480.12 L449.89 472.63 L459.25 464.64 L468.17 456.17 L476.64 447.25 L484.63 437.89 L492.12 428.13 L499.09 417.99 L505.52 407.5 L511.39 396.69 L516.68 385.58 L521.39 374.22 L525.5 362.62 L528.99 350.82 L531.87 338.86 L534.11 326.76 L535.71 314.56 L536.68 302.3 L537 290 Z" fill="#b2c7de" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="optics-wheel-text-22" x="413.7228714274745" y="356.9728714274745" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#2863a2">干涉</text>
+  <text id="optics-wheel-text-23" x="413.7228714274745" y="460.2728714274745" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">双光束</text>
+  <path id="optics-wheel-shape-24" d="M355.72 371.9 L357.19 372.37 L358.66 373.13 L360.13 374.16 L361.6 375.42 L363.06 376.9 L364.53 378.55 L366 380.33 L367.47 382.2 L368.94 384.1 L370.41 386 L371.87 387.83 L373.34 389.57 L374.81 391.15 L376.28 392.55 L377.75 393.73 L379.22 394.65 L380.68 395.3 L382.15 395.65 L383.62 395.71 L385.09 395.46 L386.56 394.91 L388.03 394.08 L389.5 392.99 L390.96 391.67 L392.43 390.15 L393.9 388.46 L395.37 386.65 L396.84 384.77 L398.31 382.87 L399.77 380.98 L401.24 379.17 L402.71 377.47 L404.18 375.92 L405.65 374.58 L407.12 373.46 L408.58 372.61 L410.05 372.03 L411.52 371.75 L412.99 371.77 L414.46 372.1 L415.93 372.71 L417.39 373.61 L418.86 374.76 L420.33 376.14 L421.8 377.71 L423.27 379.43 L424.74 381.26 L426.2 383.15 L427.67 385.05 L429.14 386.93 L430.61 388.72 L432.08 390.38 L433.55 391.88 L435.01 393.17 L436.48 394.22 L437.95 395.01 L439.42 395.51 L440.89 395.72 L442.36 395.62 L443.82 395.22 L445.29 394.53 L446.76 393.57 L448.23 392.36 L449.7 390.93 L451.17 389.32 L452.63 387.57 L454.1 385.72 L455.57 383.82 L457.04 381.92 L458.51 380.06 L459.98 378.3 L461.44 376.67 L462.91 375.22 L464.38 373.99 L465.85 373 L467.32 372.28 L468.79 371.85 L470.25 371.72 L471.72 371.9" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-25" d="M355.72 384.99 L357.19 386.54 L358.66 388.25 L360.13 390.07 L361.6 391.96 L363.06 393.87 L364.53 395.74 L366 397.54 L367.47 399.22 L368.94 400.74 L370.41 402.05 L371.87 403.13 L373.34 403.95 L374.81 404.48 L376.28 404.71 L377.75 404.64 L379.22 404.27 L380.68 403.61 L382.15 402.68 L383.62 401.49 L385.09 400.08 L386.56 398.49 L388.03 396.75 L389.5 394.91 L390.96 393.01 L392.43 391.11 L393.9 389.24 L395.37 387.47 L396.84 385.83 L398.31 384.36 L399.77 383.1 L401.24 382.09 L402.71 381.34 L404.18 380.88 L405.65 380.72 L407.12 380.87 L408.58 381.31 L410.05 382.04 L411.52 383.04 L412.99 384.29 L414.46 385.75 L415.93 387.38 L417.39 389.15 L418.86 391.01 L420.33 392.91 L421.8 394.81 L423.27 396.66 L424.74 398.4 L426.2 400 L427.67 401.42 L429.14 402.62 L430.61 403.57 L432.08 404.25 L433.55 404.63 L435.01 404.72 L436.48 404.5 L437.95 403.98 L439.42 403.18 L440.89 402.11 L442.36 400.81 L443.82 399.31 L445.29 397.63 L446.76 395.84 L448.23 393.96 L449.7 392.06 L451.17 390.17 L452.63 388.34 L454.1 386.63 L455.57 385.07 L457.04 383.7 L458.51 382.56 L459.98 381.68 L461.44 381.07 L462.91 380.76 L464.38 380.76 L465.85 381.05 L467.32 381.64 L468.79 382.51 L470.25 383.64 L471.72 384.99" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-26" d="M355.72 401.72 L357.19 403.62 L358.66 405.48 L360.13 407.23 L361.6 408.85 L363.06 410.29 L364.53 411.51 L366 412.49 L367.47 413.19 L368.94 413.61 L370.41 413.72 L371.87 413.53 L373.34 413.04 L374.81 412.27 L376.28 411.23 L377.75 409.95 L379.22 408.46 L380.68 406.81 L382.15 405.02 L383.62 403.15 L385.09 401.25 L386.56 399.35 L388.03 397.52 L389.5 395.79 L390.96 394.21 L392.43 392.83 L393.9 391.66 L395.37 390.75 L396.84 390.12 L398.31 389.78 L399.77 389.74 L401.24 390.01 L402.71 390.57 L404.18 391.41 L405.65 392.51 L407.12 393.85 L408.58 395.38 L410.05 397.08 L411.52 398.89 L412.99 400.77 L414.46 402.68 L415.93 404.56 L417.39 406.37 L418.86 408.06 L420.33 409.6 L421.8 410.93 L423.27 412.03 L424.74 412.88 L426.2 413.44 L427.67 413.7 L429.14 413.66 L430.61 413.32 L432.08 412.69 L433.55 411.78 L435.01 410.62 L436.48 409.23 L437.95 407.65 L439.42 405.93 L440.89 404.09 L442.36 402.2 L443.82 400.29 L445.29 398.43 L446.76 396.64 L448.23 394.98 L449.7 393.49 L451.17 392.21 L452.63 391.18 L454.1 390.4 L455.57 389.91 L457.04 389.73 L458.51 389.84 L459.98 390.25 L461.44 390.96 L462.91 391.93 L464.38 393.15 L465.85 394.59 L467.32 396.21 L468.79 397.97 L470.25 399.82 L471.72 401.72" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-27" d="M355.72 418.45 L357.19 419.81 L358.66 420.94 L360.13 421.81 L361.6 422.39 L363.06 422.69 L364.53 422.68 L366 422.37 L367.47 421.77 L368.94 420.88 L370.41 419.75 L371.87 418.38 L373.34 416.82 L374.81 415.1 L376.28 413.28 L377.75 411.39 L379.22 409.48 L380.68 407.61 L382.15 405.81 L383.62 404.14 L385.09 402.63 L386.56 401.33 L388.03 400.27 L389.5 399.47 L390.96 398.95 L392.43 398.73 L393.9 398.81 L395.37 399.2 L396.84 399.87 L398.31 400.82 L399.77 402.02 L401.24 403.44 L402.71 405.04 L404.18 406.79 L405.65 408.63 L407.12 410.53 L408.58 412.44 L410.05 414.3 L411.52 416.07 L412.99 417.7 L414.46 419.16 L415.93 420.4 L417.39 421.4 L418.86 422.14 L420.33 422.58 L421.8 422.72 L423.27 422.56 L424.74 422.11 L426.2 421.36 L427.67 420.35 L429.14 419.09 L430.61 417.62 L432.08 415.98 L433.55 414.2 L435.01 412.34 L436.48 410.44 L437.95 408.54 L439.42 406.7 L440.89 404.96 L442.36 403.36 L443.82 401.95 L445.29 400.77 L446.76 399.83 L448.23 399.17 L449.7 398.8 L451.17 398.73 L452.63 398.97 L454.1 399.5 L455.57 400.32 L457.04 401.39 L458.51 402.71 L459.98 404.22 L461.44 405.9 L462.91 407.7 L464.38 409.58 L465.85 411.49 L467.32 413.37 L468.79 415.19 L470.25 416.9 L471.72 418.45" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-28" d="M355.72 431.55 L357.19 431.72 L358.66 431.59 L360.13 431.16 L361.6 430.45 L363.06 429.46 L364.53 428.22 L366 426.77 L367.47 425.15 L368.94 423.38 L370.41 421.53 L371.87 419.63 L373.34 417.73 L374.81 415.88 L376.28 414.12 L377.75 412.51 L379.22 411.09 L380.68 409.87 L382.15 408.91 L383.62 408.22 L385.09 407.83 L386.56 407.73 L388.03 407.93 L389.5 408.43 L390.96 409.22 L392.43 410.27 L393.9 411.57 L395.37 413.06 L396.84 414.73 L398.31 416.52 L399.77 418.39 L401.24 420.3 L402.71 422.19 L404.18 424.02 L405.65 425.74 L407.12 427.31 L408.58 428.68 L410.05 429.84 L411.52 430.73 L412.99 431.35 L414.46 431.67 L415.93 431.7 L417.39 431.42 L418.86 430.84 L420.33 429.98 L421.8 428.87 L423.27 427.52 L424.74 425.98 L426.2 424.28 L427.67 422.46 L429.14 420.58 L430.61 418.67 L432.08 416.79 L433.55 414.99 L435.01 413.3 L436.48 411.77 L437.95 410.45 L439.42 409.36 L440.89 408.53 L442.36 407.99 L443.82 407.74 L445.29 407.79 L446.76 408.15 L448.23 408.79 L449.7 409.72 L451.17 410.89 L452.63 412.29 L454.1 413.88 L455.57 415.61 L457.04 417.45 L458.51 419.34 L459.98 421.25 L461.44 423.11 L462.91 424.89 L464.38 426.54 L465.85 428.02 L467.32 429.29 L468.79 430.32 L470.25 431.08 L471.72 431.55" fill="none" fill-rule="evenodd" stroke="#2863a2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-29">
+    <path d="M 539.3386684759421 331.8492108177302 L 546.2323227470276 333.06474806139875" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-30">
+    <path d="M 528.465921609404 372.42685454148614 L 535.0437699549053 374.8209955447658" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-31">
+    <path d="M 510.7121223120497 410.5 L 525.4345541763852 419" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-32">
+    <path d="M 486.6167107916737 444.91181393445595 L 491.97902189350657 449.41132720226176" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-33">
+    <path d="M 456.91181393445595 474.6167107916737 L 461.41132720226176 479.97902189350657" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-34">
+    <path d="M 422.5 498.7121223120497 L 431 513.4345541763852" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-35">
+    <path d="M 384.4268545414862 516.465921609404 L 386.8209955447659 523.0437699549052" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-36">
+    <path d="M 343.84921081773024 527.3386684759421 L 345.06474806139875 534.2323227470276" fill="none" stroke="#2863a2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-37" d="M302 557 L288.03 556.63 L274.09 555.54 L260.23 553.71 L246.49 551.17 L232.9 547.9 L219.49 543.93 L206.32 539.27 L193.4 533.92 L180.78 527.9 L168.5 521.23 L156.58 513.92 L145.06 506.01 L133.97 497.5 L123.34 488.42 L113.2 478.8 L103.58 468.66 L94.5 458.03 L85.99 446.94 L78.08 435.42 L70.77 423.5 L64.1 411.22 L58.08 398.6 L52.73 385.68 L48.07 372.51 L44.1 359.1 L40.83 345.51 L38.29 331.77 L36.46 317.91 L35.37 303.97 L35 290 L234 290 L234.09 293.56 L234.37 297.11 L234.84 300.64 L235.48 304.14 L236.32 307.6 L237.33 311.01 L238.52 314.37 L239.88 317.66 L241.41 320.87 L243.11 324 L244.97 327.04 L246.99 329.97 L249.16 332.79 L251.46 335.5 L253.92 338.08 L256.5 340.54 L259.21 342.84 L262.03 345.01 L264.96 347.03 L268 348.89 L271.13 350.59 L274.34 352.12 L277.63 353.48 L280.99 354.67 L284.4 355.68 L287.86 356.52 L291.36 357.16 L294.89 357.63 L298.44 357.91 L302 358 Z" fill="#f0ecf4" fill-rule="evenodd" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-38" d="M302 557 L288.03 556.63 L274.09 555.54 L260.23 553.71 L246.49 551.17 L232.9 547.9 L219.49 543.93 L206.32 539.27 L193.4 533.92 L180.78 527.9 L168.5 521.23 L156.58 513.92 L145.06 506.01 L133.97 497.5 L123.34 488.42 L113.2 478.8 L103.58 468.66 L94.5 458.03 L85.99 446.94 L78.08 435.42 L70.77 423.5 L64.1 411.22 L58.08 398.6 L52.73 385.68 L48.07 372.51 L44.1 359.1 L40.83 345.51 L38.29 331.77 L36.46 317.91 L35.37 303.97 L35 290 L67 290 L67.32 302.3 L68.29 314.56 L69.89 326.76 L72.13 338.86 L75.01 350.82 L78.5 362.62 L82.61 374.22 L87.32 385.58 L92.61 396.69 L98.48 407.5 L104.91 417.99 L111.88 428.13 L119.37 437.89 L127.36 447.25 L135.83 456.17 L144.75 464.64 L154.11 472.63 L163.87 480.12 L174.01 487.09 L184.5 493.52 L195.31 499.39 L206.42 504.68 L217.78 509.39 L229.38 513.5 L241.18 516.99 L253.14 519.87 L265.24 522.11 L277.44 523.71 L289.7 524.68 L302 525 Z" fill="#cec2db" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="optics-wheel-text-39" x="190.2771285725255" y="356.9728714274745" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#76559b">衍射</text>
+  <text id="optics-wheel-text-40" x="190.2771285725255" y="460.2728714274745" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">狭缝</text>
+  <g id="optics-wheel-connector-41">
+    <path d="M 117.2771285725255 371.7228714274745 L 117.2771285725255 431.7228714274745" fill="none" stroke="#76559b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-42" d="M182.85 392.24 L183.34 392.55 L183.82 392.88 L184.29 393.24 L184.73 393.63 L185.15 394.04 L185.55 394.47 L185.92 394.92 L186.27 395.39 L186.6 395.88 L186.9 396.39 L187.17 396.91 L187.41 397.44 L187.62 397.99 L187.81 398.54 L187.96 399.11 L188.09 399.68 L188.18 400.26 L188.24 400.84 L188.27 401.43 L188.27 402.02 L188.24 402.6 L188.18 403.19 L188.09 403.76 L187.96 404.34 L187.81 404.9 L187.62 405.46 L187.41 406.01 L187.17 406.54 L186.9 407.06 L186.6 407.57 L186.27 408.05 L185.92 408.53 L185.55 408.98 L185.15 409.41 L184.73 409.82 L184.29 410.2 L183.82 410.56 L183.34 410.9 L182.85 411.21" fill="none" fill-rule="evenodd" stroke="#76559b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-43">
+    <path d="M 126.2771285725255 371.7228714274745 L 126.2771285725255 431.7228714274745" fill="none" stroke="#76559b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-44" d="M186.9 385.34 L187.76 385.87 L188.59 386.45 L189.38 387.08 L190.15 387.74 L190.87 388.45 L191.56 389.19 L192.21 389.97 L192.81 390.79 L193.37 391.63 L193.89 392.5 L194.36 393.4 L194.78 394.32 L195.15 395.27 L195.47 396.23 L195.73 397.21 L195.95 398.2 L196.11 399.2 L196.22 400.2 L196.27 401.22 L196.27 402.23 L196.22 403.24 L196.11 404.25 L195.95 405.25 L195.73 406.24 L195.47 407.22 L195.15 408.18 L194.78 409.12 L194.36 410.04 L193.89 410.94 L193.37 411.82 L192.81 412.66 L192.21 413.47 L191.56 414.25 L190.87 414.99 L190.15 415.7 L189.38 416.37 L188.59 416.99 L187.76 417.57 L186.9 418.11" fill="none" fill-rule="evenodd" stroke="#76559b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-45">
+    <path d="M 135.2771285725255 371.7228714274745 L 135.2771285725255 431.7228714274745" fill="none" stroke="#76559b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-46" d="M190.95 378.44 L192.17 379.2 L193.35 380.03 L194.48 380.91 L195.57 381.86 L196.6 382.86 L197.58 383.92 L198.5 385.03 L199.36 386.18 L200.15 387.38 L200.89 388.62 L201.55 389.9 L202.15 391.21 L202.67 392.55 L203.12 393.92 L203.5 395.31 L203.81 396.71 L204.04 398.13 L204.19 399.57 L204.27 401 L204.27 402.44 L204.19 403.88 L204.04 405.31 L203.81 406.73 L203.5 408.14 L203.12 409.53 L202.67 410.9 L202.15 412.24 L201.55 413.55 L200.89 414.82 L200.15 416.06 L199.36 417.26 L198.5 418.42 L197.58 419.53 L196.6 420.58 L195.57 421.59 L194.48 422.53 L193.35 423.42 L192.17 424.25 L190.95 425.01" fill="none" fill-rule="evenodd" stroke="#76559b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-47">
+    <path d="M 144.2771285725255 371.7228714274745 L 144.2771285725255 431.7228714274745" fill="none" stroke="#76559b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-48" d="M194.99 371.54 L196.58 372.53 L198.11 373.6 L199.58 374.75 L200.98 375.97 L202.32 377.27 L203.59 378.64 L204.78 380.08 L205.9 381.58 L206.93 383.13 L207.88 384.74 L208.74 386.39 L209.51 388.09 L210.2 389.83 L210.78 391.6 L211.27 393.4 L211.67 395.23 L211.97 397.07 L212.17 398.93 L212.26 400.79 L212.26 402.66 L212.17 404.52 L211.97 406.38 L211.67 408.22 L211.27 410.04 L210.78 411.84 L210.2 413.61 L209.51 415.35 L208.74 417.05 L207.88 418.71 L206.93 420.31 L205.9 421.87 L204.78 423.37 L203.59 424.8 L202.32 426.17 L200.98 427.47 L199.58 428.7 L198.11 429.85 L196.58 430.92 L194.99 431.91" fill="none" fill-rule="evenodd" stroke="#76559b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-49">
+    <path d="M 153.2771285725255 371.7228714274745 L 153.2771285725255 431.7228714274745" fill="none" stroke="#76559b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-50" d="M199.04 364.64 L200.99 365.85 L202.87 367.17 L204.67 368.58 L206.4 370.09 L208.05 371.69 L209.6 373.37 L211.07 375.13 L212.44 376.97 L213.71 378.88 L214.87 380.86 L215.93 382.89 L216.88 384.98 L217.72 387.11 L218.44 389.29 L219.04 391.5 L219.53 393.74 L219.9 396.01 L220.14 398.29 L220.26 400.58 L220.26 402.87 L220.14 405.16 L219.9 407.44 L219.53 409.7 L219.04 411.94 L218.44 414.16 L217.72 416.33 L216.88 418.47 L215.93 420.56 L214.87 422.59 L213.71 424.56 L212.44 426.47 L211.07 428.31 L209.6 430.08 L208.05 431.76 L206.4 433.36 L204.67 434.86 L202.87 436.28 L200.99 437.59 L199.04 438.81" fill="none" fill-rule="evenodd" stroke="#76559b" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-51">
+    <path d="M 168.2771285725255 394.7228714274745 L 168.2771285725255 367.7228714274745" fill="none" stroke="#192f41" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-52">
+    <path d="M 168.2771285725255 408.7228714274745 L 168.2771285725255 435.7228714274745" fill="none" stroke="#192f41" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-53">
+    <path d="M 260.1507891822698 527.3386684759421 L 258.93525193860125 534.2323227470276" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-54">
+    <path d="M 219.57314545851384 516.465921609404 L 217.17900445523418 523.0437699549053" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-55">
+    <path d="M 181.50000000000006 498.7121223120497 L 173.00000000000006 513.4345541763852" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-56">
+    <path d="M 147.08818606554402 474.6167107916737 L 142.58867279773824 479.97902189350657" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-57">
+    <path d="M 117.38328920832632 444.911813934456 L 112.02097810649349 449.41132720226176" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-58">
+    <path d="M 93.28787768795033 410.5000000000001 L 78.56544582361488 419.0000000000001" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-59">
+    <path d="M 75.53407839059611 372.4268545414862 L 68.95623004509474 374.8209955447659" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-60">
+    <path d="M 64.66133152405786 331.8492108177302 L 57.76767725297242 333.0647480613987" fill="none" stroke="#76559b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-61" d="M35 290 L35.37 276.03 L36.46 262.09 L38.29 248.23 L40.83 234.49 L44.1 220.9 L48.07 207.49 L52.73 194.32 L58.08 181.4 L64.1 168.78 L70.77 156.5 L78.08 144.58 L85.99 133.06 L94.5 121.97 L103.58 111.34 L113.2 101.2 L123.34 91.58 L133.97 82.5 L145.06 73.99 L156.58 66.08 L168.5 58.77 L180.78 52.1 L193.4 46.08 L206.32 40.73 L219.49 36.07 L232.9 32.1 L246.49 28.83 L260.23 26.29 L274.09 24.46 L288.03 23.37 L302 23 L302 222 L298.44 222.09 L294.89 222.37 L291.36 222.84 L287.86 223.48 L284.4 224.32 L280.99 225.33 L277.63 226.52 L274.34 227.88 L271.13 229.41 L268 231.11 L264.96 232.97 L262.03 234.99 L259.21 237.16 L256.5 239.46 L253.92 241.92 L251.46 244.5 L249.16 247.21 L246.99 250.03 L244.97 252.96 L243.11 256 L241.41 259.13 L239.88 262.34 L238.52 265.63 L237.33 268.99 L236.32 272.4 L235.48 275.86 L234.84 279.36 L234.37 282.89 L234.09 286.44 L234 290 Z" fill="#f8ebe8" fill-rule="evenodd" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-62" d="M35 290 L35.37 276.03 L36.46 262.09 L38.29 248.23 L40.83 234.49 L44.1 220.9 L48.07 207.49 L52.73 194.32 L58.08 181.4 L64.1 168.78 L70.77 156.5 L78.08 144.58 L85.99 133.06 L94.5 121.97 L103.58 111.34 L113.2 101.2 L123.34 91.58 L133.97 82.5 L145.06 73.99 L156.58 66.08 L168.5 58.77 L180.78 52.1 L193.4 46.08 L206.32 40.73 L219.49 36.07 L232.9 32.1 L246.49 28.83 L260.23 26.29 L274.09 24.46 L288.03 23.37 L302 23 L302 55 L289.7 55.32 L277.44 56.29 L265.24 57.89 L253.14 60.13 L241.18 63.01 L229.38 66.5 L217.78 70.61 L206.42 75.32 L195.31 80.61 L184.5 86.48 L174.01 92.91 L163.87 99.88 L154.11 107.37 L144.75 115.36 L135.83 123.83 L127.36 132.75 L119.37 142.11 L111.88 151.87 L104.91 162.01 L98.48 172.5 L92.61 183.31 L87.32 194.42 L82.61 205.78 L78.5 217.38 L75.01 229.18 L72.13 241.14 L69.89 253.24 L68.29 265.44 L67.32 277.7 L67 290 Z" fill="#e9bfb5" fill-rule="evenodd" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <text id="optics-wheel-text-63" x="190.27712857252547" y="133.5271285725255" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#c34d32">偏振</text>
+  <text id="optics-wheel-text-64" x="190.27712857252547" y="236.8271285725255" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#192f41">检偏器</text>
+  <g id="optics-wheel-connector-65">
+    <path d="M 154.27712857252547 206.2771285725255 L 178.27712857252547 150.2771285725255" fill="none" stroke="#d27a65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-66">
+    <path d="M 166.27712857252547 206.2771285725255 L 190.27712857252547 150.2771285725255" fill="none" stroke="#d27a65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-67">
+    <path d="M 178.27712857252547 206.2771285725255 L 202.27712857252547 150.2771285725255" fill="none" stroke="#d27a65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-68">
+    <path d="M 190.27712857252547 206.2771285725255 L 214.27712857252547 150.2771285725255" fill="none" stroke="#d27a65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-69">
+    <path d="M 202.27712857252547 206.2771285725255 L 226.27712857252547 150.2771285725255" fill="none" stroke="#d27a65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-shape-70">
+    <ellipse cx="190.27712857252547" cy="178.2771285725255" rx="36" ry="36" fill="none" stroke="#c34d32" stroke-width="1.5" />
+  </g>
+  <g id="optics-wheel-connector-71">
+    <path d="M 190.27712857252547 208.2771285725255 L 190.27712857252547 153.0771285725255" fill="none" stroke="#2863a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-72" d="M190.28 148.28 L193.39 155.65 L187.16 155.65 Z" fill="#2863a2" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-73">
+    <path d="M 178.27712857252547 206.2771285725255 L 200.38631593934545 154.68902471661218" fill="none" stroke="#c34d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path id="optics-wheel-shape-74" d="M202.28 150.28 L202.24 158.28 L196.51 155.82 Z" fill="#c34d32" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-connector-75">
+    <path d="M 64.66133152405783 248.15078918226988 L 57.76767725297239 246.93525193860137" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-76">
+    <path d="M 75.53407839059608 207.57314545851386 L 68.95623004509471 205.17900445523418" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-77">
+    <path d="M 93.28787768795024 169.50000000000006 L 78.5654458236148 161.00000000000009" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-78">
+    <path d="M 117.38328920832626 135.08818606554405 L 112.02097810649343 130.58867279773827" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-79">
+    <path d="M 147.088186065544 105.38328920832632 L 142.5886727977382 100.02097810649349" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-80">
+    <path d="M 181.4999999999999 81.28787768795033 L 172.9999999999999 66.56544582361488" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-81">
+    <path d="M 219.57314545851386 63.53407839059608 L 217.1790044552342 56.95623004509471" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-82">
+    <path d="M 260.1507891822698 52.66133152405786 L 258.93525193860125 45.76767725297242" fill="none" stroke="#c34d32" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-shape-83">
+    <ellipse cx="302" cy="290" rx="63" ry="63" fill="none" stroke="#bbccd1" stroke-width="1.2" />
+  </g>
+  <text id="optics-wheel-text-84" x="302" y="280.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">光场</text>
+  <text id="optics-wheel-text-85" x="302" y="308.25" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="400" font-style="normal" fill="#007e79">E(r, t)</text>
+  </g>
+  <g id="import-group-85" aria-label="B · 光束半径 w / w₀">
+  <g id="optics-wheel-text-86">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="603" y="20.272616879174254">b</tspan>
+    </text>
+  </g>
+  <text id="optics-wheel-text-87" x="626" y="20.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">光束半径 w / w₀</text>
+  <g id="optics-wheel-connector-88">
+    <path d="M 639 141 L 644 141" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-89" x="635" y="145.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="optics-wheel-connector-90">
+    <path d="M 644 94 L 1097 94" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-91">
+    <path d="M 639 94 L 644 94" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-92" x="635" y="98.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="optics-wheel-connector-93">
+    <path d="M 644 47 L 1097 47" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-94">
+    <path d="M 639 47 L 644 47" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-95" x="635" y="51.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">4</text>
+  <g id="optics-wheel-connector-96">
+    <path d="M 644 47 L 644 141" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-97">
+    <path d="M 644 141 L 1097 141" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-98">
+    <path d="M 644 141 L 644 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-99" x="644" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−3</text>
+  <g id="optics-wheel-connector-100">
+    <path d="M 719.5 141 L 719.5 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-101" x="719.5" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−2</text>
+  <g id="optics-wheel-connector-102">
+    <path d="M 795 141 L 795 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-103" x="795" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−1</text>
+  <g id="optics-wheel-connector-104">
+    <path d="M 870.5 141 L 870.5 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-105" x="870.5" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="optics-wheel-connector-106">
+    <path d="M 946 141 L 946 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-107" x="946" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="optics-wheel-connector-108">
+    <path d="M 1021.5 141 L 1021.5 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-109" x="1021.5" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">2</text>
+  <g id="optics-wheel-connector-110">
+    <path d="M 1097 141 L 1097 146" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-111" x="1097" y="162.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <text id="optics-wheel-text-112" x="870.5" y="184.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">轴向位置 z / zᵣ</text>
+  <path id="optics-wheel-shape-113" d="M644 141 L647.77 141 L651.55 141 L655.33 141 L659.1 141 L662.88 141 L666.65 141 L670.42 141 L674.2 141 L677.98 141 L681.75 141 L685.53 141 L689.3 141 L693.07 141 L696.85 141 L700.63 141 L704.4 141 L708.18 141 L711.95 141 L715.72 141 L719.5 141 L723.27 141 L727.05 141 L730.83 141 L734.6 141 L738.37 141 L742.15 141 L745.92 141 L749.7 141 L753.48 141 L757.25 141 L761.02 141 L764.8 141 L768.58 141 L772.35 141 L776.13 141 L779.9 141 L783.67 141 L787.45 141 L791.23 141 L795 141 L798.78 141 L802.55 141 L806.32 141 L810.1 141 L813.88 141 L817.65 141 L821.43 141 L825.2 141 L828.97 141 L832.75 141 L836.52 141 L840.3 141 L844.08 141 L847.85 141 L851.62 141 L855.4 141 L859.17 141 L862.95 141 L866.73 141 L870.5 141 L874.27 141 L878.05 141 L881.83 141 L885.6 141 L889.38 141 L893.15 141 L896.92 141 L900.7 141 L904.47 141 L908.25 141 L912.03 141 L915.8 141 L919.57 141 L923.35 141 L927.13 141 L930.9 141 L934.68 141 L938.45 141 L942.22 141 L946 141 L949.78 141 L953.55 141 L957.33 141 L961.1 141 L964.87 141 L968.65 141 L972.42 141 L976.2 141 L979.98 141 L983.75 141 L987.52 141 L991.3 141 L995.08 141 L998.85 141 L1002.63 141 L1006.4 141 L1010.17 141 L1013.95 141 L1017.72 141 L1021.5 141 L1025.28 141 L1029.05 141 L1032.82 141 L1036.6 141 L1040.38 141 L1044.15 141 L1047.93 141 L1051.7 141 L1055.47 141 L1059.25 141 L1063.03 141 L1066.8 141 L1070.58 141 L1074.35 141 L1078.12 141 L1081.9 141 L1085.67 141 L1089.45 141 L1093.23 141 L1097 141 L1097 66.69 L1093.23 67.8 L1089.45 68.91 L1085.67 70.02 L1081.9 71.13 L1078.12 72.23 L1074.35 73.34 L1070.58 74.44 L1066.8 75.54 L1063.03 76.63 L1059.25 77.72 L1055.47 78.81 L1051.7 79.9 L1047.93 80.98 L1044.15 82.06 L1040.38 83.14 L1036.6 84.21 L1032.82 85.28 L1029.05 86.34 L1025.28 87.4 L1021.5 88.45 L1017.72 89.5 L1013.95 90.54 L1010.17 91.58 L1006.4 92.61 L1002.63 93.63 L998.85 94.65 L995.08 95.66 L991.3 96.66 L987.52 97.65 L983.75 98.63 L979.98 99.61 L976.2 100.57 L972.42 101.52 L968.65 102.46 L964.87 103.38 L961.1 104.29 L957.33 105.19 L953.55 106.06 L949.78 106.93 L946 107.77 L942.22 108.59 L938.45 109.38 L934.68 110.16 L930.9 110.91 L927.13 111.63 L923.35 112.31 L919.57 112.97 L915.8 113.59 L912.03 114.18 L908.25 114.73 L904.47 115.23 L900.7 115.69 L896.92 116.1 L893.15 116.47 L889.38 116.78 L885.6 117.03 L881.83 117.24 L878.05 117.38 L874.27 117.47 L870.5 117.5 L866.73 117.47 L862.95 117.38 L859.17 117.24 L855.4 117.03 L851.62 116.78 L847.85 116.47 L844.08 116.1 L840.3 115.69 L836.52 115.23 L832.75 114.73 L828.97 114.18 L825.2 113.59 L821.43 112.97 L817.65 112.31 L813.88 111.63 L810.1 110.91 L806.32 110.16 L802.55 109.38 L798.78 108.59 L795 107.77 L791.23 106.93 L787.45 106.06 L783.67 105.19 L779.9 104.29 L776.13 103.38 L772.35 102.46 L768.58 101.52 L764.8 100.57 L761.02 99.61 L757.25 98.63 L753.48 97.65 L749.7 96.66 L745.92 95.66 L742.15 94.65 L738.37 93.63 L734.6 92.61 L730.83 91.58 L727.05 90.54 L723.27 89.5 L719.5 88.45 L715.72 87.4 L711.95 86.34 L708.18 85.28 L704.4 84.21 L700.63 83.14 L696.85 82.06 L693.07 80.98 L689.3 79.9 L685.53 78.81 L681.75 77.72 L677.98 76.63 L674.2 75.54 L670.42 74.44 L666.65 73.34 L662.88 72.23 L659.1 71.13 L655.33 70.02 L651.55 68.91 L647.77 67.8 L644 66.69 Z" fill="#c2e0df" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+  <path id="optics-wheel-shape-114" d="M644 66.69 L647.77 67.8 L651.55 68.91 L655.33 70.02 L659.1 71.13 L662.88 72.23 L666.65 73.34 L670.42 74.44 L674.2 75.54 L677.98 76.63 L681.75 77.72 L685.53 78.81 L689.3 79.9 L693.07 80.98 L696.85 82.06 L700.63 83.14 L704.4 84.21 L708.18 85.28 L711.95 86.34 L715.72 87.4 L719.5 88.45 L723.27 89.5 L727.05 90.54 L730.83 91.58 L734.6 92.61 L738.37 93.63 L742.15 94.65 L745.92 95.66 L749.7 96.66 L753.48 97.65 L757.25 98.63 L761.02 99.61 L764.8 100.57 L768.58 101.52 L772.35 102.46 L776.13 103.38 L779.9 104.29 L783.67 105.19 L787.45 106.06 L791.23 106.93 L795 107.77 L798.78 108.59 L802.55 109.38 L806.32 110.16 L810.1 110.91 L813.88 111.62 L817.65 112.31 L821.43 112.97 L825.2 113.59 L828.97 114.18 L832.75 114.73 L836.52 115.23 L840.3 115.69 L844.08 116.1 L847.85 116.47 L851.62 116.78 L855.4 117.03 L859.17 117.24 L862.95 117.38 L866.73 117.47 L870.5 117.5 L874.27 117.47 L878.05 117.38 L881.83 117.24 L885.6 117.03 L889.38 116.78 L893.15 116.47 L896.92 116.1 L900.7 115.69 L904.47 115.23 L908.25 114.73 L912.03 114.18 L915.8 113.59 L919.57 112.97 L923.35 112.31 L927.13 111.62 L930.9 110.91 L934.68 110.16 L938.45 109.38 L942.22 108.59 L946 107.77 L949.78 106.93 L953.55 106.06 L957.33 105.19 L961.1 104.29 L964.87 103.38 L968.65 102.46 L972.42 101.52 L976.2 100.57 L979.98 99.61 L983.75 98.63 L987.52 97.65 L991.3 96.66 L995.08 95.66 L998.85 94.65 L1002.63 93.63 L1006.4 92.61 L1010.17 91.58 L1013.95 90.54 L1017.72 89.5 L1021.5 88.45 L1025.28 87.4 L1029.05 86.34 L1032.82 85.28 L1036.6 84.21 L1040.38 83.14 L1044.15 82.06 L1047.93 80.98 L1051.7 79.9 L1055.47 78.81 L1059.25 77.72 L1063.03 76.63 L1066.8 75.54 L1070.58 74.44 L1074.35 73.34 L1078.12 72.23 L1081.9 71.13 L1085.67 70.02 L1089.45 68.91 L1093.23 67.8 L1097 66.69" fill="none" fill-rule="evenodd" stroke="#007e79" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="import-group-114" aria-label="C · 相对强度">
+  <g id="optics-wheel-text-115">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="603" y="213.27261687917425">c</tspan>
+    </text>
+  </g>
+  <text id="optics-wheel-text-116" x="626" y="213.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">相对强度</text>
+  <g id="optics-wheel-connector-117">
+    <path d="M 639 334 L 644 334" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-118" x="635" y="338.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="optics-wheel-connector-119">
+    <path d="M 644 287 L 1097 287" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-120">
+    <path d="M 639 287 L 644 287" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-121" x="635" y="291.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.5</text>
+  <g id="optics-wheel-connector-122">
+    <path d="M 644 240 L 1097 240" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-123">
+    <path d="M 639 240 L 644 240" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-124" x="635" y="244.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="optics-wheel-connector-125">
+    <path d="M 644 240 L 644 334" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-126">
+    <path d="M 644 334 L 1097 334" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-127">
+    <path d="M 644 334 L 644 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-128" x="644" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−9</text>
+  <g id="optics-wheel-connector-129">
+    <path d="M 719.5 334 L 719.5 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-130" x="719.5" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−6</text>
+  <g id="optics-wheel-connector-131">
+    <path d="M 795 334 L 795 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-132" x="795" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">−3</text>
+  <g id="optics-wheel-connector-133">
+    <path d="M 870.5 334 L 870.5 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-134" x="870.5" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="optics-wheel-connector-135">
+    <path d="M 946 334 L 946 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-136" x="946" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">3</text>
+  <g id="optics-wheel-connector-137">
+    <path d="M 1021.5 334 L 1021.5 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-138" x="1021.5" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">6</text>
+  <g id="optics-wheel-connector-139">
+    <path d="M 1097 334 L 1097 339" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-140" x="1097" y="355.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">9</text>
+  <text id="optics-wheel-text-141" x="870.5" y="377.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">相位 (rad)</text>
+  <path id="optics-wheel-shape-142" d="M644 333.8 L645.13 333.76 L646.26 333.71 L647.4 333.66 L648.53 333.61 L649.66 333.55 L650.79 333.49 L651.93 333.43 L653.06 333.37 L654.19 333.31 L655.33 333.24 L656.46 333.18 L657.59 333.11 L658.72 333.05 L659.86 332.99 L660.99 332.92 L662.12 332.86 L663.25 332.81 L664.38 332.75 L665.52 332.7 L666.65 332.65 L667.78 332.61 L668.91 332.57 L670.05 332.54 L671.18 332.51 L672.31 332.49 L673.45 332.47 L674.58 332.46 L675.71 332.45 L676.84 332.45 L677.98 332.46 L679.11 332.47 L680.24 332.49 L681.37 332.52 L682.5 332.55 L683.64 332.59 L684.77 332.63 L685.9 332.68 L687.03 332.74 L688.17 332.8 L689.3 332.86 L690.43 332.92 L691.57 332.99 L692.7 333.06 L693.83 333.14 L694.96 333.21 L696.1 333.29 L697.23 333.36 L698.36 333.44 L699.49 333.51 L700.63 333.58 L701.76 333.65 L702.89 333.71 L704.02 333.77 L705.15 333.83 L706.29 333.87 L707.42 333.91 L708.55 333.95 L709.68 333.97 L710.82 333.99 L711.95 334 L713.08 334 L714.22 333.99 L715.35 333.97 L716.48 333.93 L717.61 333.89 L718.75 333.84 L719.88 333.77 L721.01 333.7 L722.14 333.61 L723.27 333.52 L724.41 333.41 L725.54 333.29 L726.67 333.17 L727.8 333.03 L728.94 332.89 L730.07 332.74 L731.2 332.58 L732.34 332.42 L733.47 332.25 L734.6 332.08 L735.73 331.9 L736.87 331.72 L738 331.54 L739.13 331.37 L740.26 331.19 L741.39 331.02 L742.53 330.85 L743.66 330.68 L744.79 330.53 L745.92 330.38 L747.06 330.24 L748.19 330.11 L749.32 329.99 L750.46 329.88 L751.59 329.79 L752.72 329.71 L753.85 329.65 L754.99 329.6 L756.12 329.58 L757.25 329.56 L758.38 329.57 L759.51 329.6 L760.65 329.64 L761.78 329.7 L762.91 329.78 L764.04 329.88 L765.18 329.99 L766.31 330.12 L767.44 330.27 L768.58 330.44 L769.71 330.61 L770.84 330.81 L771.97 331.01 L773.11 331.22 L774.24 331.44 L775.37 331.66 L776.5 331.89 L777.63 332.12 L778.77 332.35 L779.9 332.58 L781.03 332.8 L782.16 333.01 L783.3 333.21 L784.43 333.39 L785.56 333.56 L786.69 333.7 L787.83 333.82 L788.96 333.91 L790.09 333.97 L791.23 334 L792.36 333.99 L793.49 333.93 L794.62 333.83 L795.75 333.69 L796.89 333.49 L798.02 333.24 L799.15 332.93 L800.28 332.57 L801.42 332.14 L802.55 331.64 L803.68 331.08 L804.82 330.45 L805.95 329.75 L807.08 328.98 L808.21 328.13 L809.35 327.21 L810.48 326.21 L811.61 325.14 L812.74 323.99 L813.88 322.76 L815.01 321.45 L816.14 320.07 L817.27 318.62 L818.4 317.09 L819.54 315.49 L820.67 313.82 L821.8 312.08 L822.93 310.28 L824.07 308.41 L825.2 306.49 L826.33 304.5 L827.47 302.47 L828.6 300.39 L829.73 298.27 L830.86 296.11 L832 293.91 L833.13 291.69 L834.26 289.44 L835.39 287.17 L836.52 284.9 L837.66 282.61 L838.79 280.33 L839.92 278.05 L841.06 275.78 L842.19 273.54 L843.32 271.31 L844.45 269.12 L845.59 266.97 L846.72 264.85 L847.85 262.79 L848.98 260.79 L850.12 258.84 L851.25 256.96 L852.38 255.16 L853.51 253.44 L854.64 251.8 L855.78 250.25 L856.91 248.79 L858.04 247.43 L859.17 246.18 L860.31 245.03 L861.44 243.99 L862.57 243.07 L863.7 242.26 L864.84 241.58 L865.97 241.01 L867.1 240.57 L868.24 240.25 L869.37 240.06 L870.5 240 L871.63 240.06 L872.76 240.25 L873.9 240.57 L875.03 241.01 L876.16 241.58 L877.3 242.26 L878.43 243.07 L879.56 243.99 L880.69 245.03 L881.83 246.18 L882.96 247.43 L884.09 248.79 L885.22 250.25 L886.36 251.8 L887.49 253.44 L888.62 255.16 L889.75 256.96 L890.88 258.84 L892.02 260.79 L893.15 262.79 L894.28 264.85 L895.41 266.97 L896.55 269.12 L897.68 271.31 L898.81 273.54 L899.94 275.78 L901.08 278.05 L902.21 280.33 L903.34 282.61 L904.47 284.9 L905.61 287.17 L906.74 289.44 L907.87 291.69 L909 293.91 L910.14 296.11 L911.27 298.27 L912.4 300.39 L913.53 302.47 L914.67 304.5 L915.8 306.49 L916.93 308.41 L918.07 310.28 L919.2 312.08 L920.33 313.82 L921.46 315.49 L922.6 317.09 L923.73 318.62 L924.86 320.07 L925.99 321.45 L927.13 322.76 L928.26 323.99 L929.39 325.14 L930.52 326.21 L931.65 327.21 L932.79 328.13 L933.92 328.98 L935.05 329.75 L936.18 330.45 L937.32 331.08 L938.45 331.64 L939.58 332.14 L940.72 332.57 L941.85 332.93 L942.98 333.24 L944.11 333.49 L945.25 333.69 L946.38 333.83 L947.51 333.93 L948.64 333.99 L949.78 334 L950.91 333.97 L952.04 333.91 L953.17 333.82 L954.31 333.7 L955.44 333.56 L956.57 333.39 L957.7 333.21 L958.84 333.01 L959.97 332.8 L961.1 332.58 L962.23 332.35 L963.37 332.12 L964.5 331.89 L965.63 331.66 L966.76 331.44 L967.89 331.22 L969.03 331.01 L970.16 330.81 L971.29 330.61 L972.42 330.44 L973.56 330.27 L974.69 330.12 L975.82 329.99 L976.95 329.88 L978.09 329.78 L979.22 329.7 L980.35 329.64 L981.49 329.6 L982.62 329.57 L983.75 329.56 L984.88 329.58 L986.01 329.6 L987.15 329.65 L988.28 329.71 L989.41 329.79 L990.55 329.88 L991.68 329.99 L992.81 330.11 L993.94 330.24 L995.08 330.38 L996.21 330.53 L997.34 330.68 L998.47 330.85 L999.61 331.02 L1000.74 331.19 L1001.87 331.37 L1003 331.54 L1004.13 331.72 L1005.27 331.9 L1006.4 332.08 L1007.53 332.25 L1008.66 332.42 L1009.8 332.58 L1010.93 332.74 L1012.06 332.89 L1013.19 333.03 L1014.33 333.17 L1015.46 333.29 L1016.59 333.41 L1017.72 333.52 L1018.86 333.61 L1019.99 333.7 L1021.12 333.77 L1022.25 333.84 L1023.39 333.89 L1024.52 333.93 L1025.65 333.97 L1026.78 333.99 L1027.92 334 L1029.05 334 L1030.18 333.99 L1031.32 333.97 L1032.45 333.95 L1033.58 333.91 L1034.71 333.87 L1035.85 333.83 L1036.98 333.77 L1038.11 333.71 L1039.24 333.65 L1040.38 333.58 L1041.51 333.51 L1042.64 333.44 L1043.77 333.36 L1044.9 333.29 L1046.04 333.21 L1047.17 333.14 L1048.3 333.06 L1049.43 332.99 L1050.57 332.92 L1051.7 332.86 L1052.83 332.8 L1053.97 332.74 L1055.1 332.68 L1056.23 332.63 L1057.36 332.59 L1058.49 332.55 L1059.63 332.52 L1060.76 332.49 L1061.89 332.47 L1063.03 332.46 L1064.16 332.45 L1065.29 332.45 L1066.42 332.46 L1067.56 332.47 L1068.69 332.49 L1069.82 332.51 L1070.95 332.54 L1072.09 332.57 L1073.22 332.61 L1074.35 332.65 L1075.48 332.7 L1076.62 332.75 L1077.75 332.81 L1078.88 332.86 L1080.01 332.92 L1081.14 332.99 L1082.28 333.05 L1083.41 333.11 L1084.54 333.18 L1085.67 333.24 L1086.81 333.31 L1087.94 333.37 L1089.07 333.43 L1090.2 333.49 L1091.34 333.55 L1092.47 333.61 L1093.6 333.66 L1094.74 333.71 L1095.87 333.76 L1097 333.8" fill="none" fill-rule="evenodd" stroke="#76559b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="import-group-142" aria-label="D · 透射率">
+  <g id="optics-wheel-text-143">
+    <text text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="17.272616879174254" font-weight="700" font-style="normal" fill="#20333d">
+      <tspan x="603" y="406.2726168791743">d</tspan>
+    </text>
+  </g>
+  <text id="optics-wheel-text-144" x="626" y="406.25" text-anchor="start" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="15" font-weight="700" font-style="normal" fill="#192f41">透射率</text>
+  <g id="optics-wheel-connector-145">
+    <path d="M 639 528 L 644 528" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-146" x="635" y="532.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="optics-wheel-connector-147">
+    <path d="M 644 480.5 L 1097 480.5" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-148">
+    <path d="M 639 480.5 L 644 480.5" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-149" x="635" y="485.05" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0.5</text>
+  <g id="optics-wheel-connector-150">
+    <path d="M 644 433 L 1097 433" fill="none" stroke="#dbe3e6" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-151">
+    <path d="M 639 433 L 644 433" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-152" x="635" y="437.55" text-anchor="end" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">1</text>
+  <g id="optics-wheel-connector-153">
+    <path d="M 644 433 L 644 528" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-154">
+    <path d="M 644 528 L 1097 528" fill="none" stroke="#192f41" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="optics-wheel-connector-155">
+    <path d="M 644 528 L 644 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-156" x="644" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">0</text>
+  <g id="optics-wheel-connector-157">
+    <path d="M 757.25 528 L 757.25 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-158" x="757.25" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">45</text>
+  <g id="optics-wheel-connector-159">
+    <path d="M 870.5 528 L 870.5 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-160" x="870.5" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">90</text>
+  <g id="optics-wheel-connector-161">
+    <path d="M 983.75 528 L 983.75 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-162" x="983.75" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">135</text>
+  <g id="optics-wheel-connector-163">
+    <path d="M 1097 528 L 1097 533" fill="none" stroke="#526878" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text id="optics-wheel-text-164" x="1097" y="549.55" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="13" font-weight="400" font-style="normal" fill="#526878">180</text>
+  <text id="optics-wheel-text-165" x="870.5" y="571.9" text-anchor="middle" font-family="Arial, Helvetica, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Segoe UI Symbol&quot;, sans-serif" font-size="14" font-weight="400" font-style="normal" fill="#192f41">转角 (°)</text>
+  <path id="optics-wheel-shape-166" d="M644 433 L647.77 433.07 L651.55 433.26 L655.33 433.59 L659.1 434.04 L662.88 434.62 L666.65 435.32 L670.42 436.15 L674.2 437.11 L677.98 438.18 L681.75 439.36 L685.53 440.66 L689.3 442.07 L693.07 443.59 L696.85 445.2 L700.63 446.91 L704.4 448.72 L708.18 450.61 L711.95 452.58 L715.72 454.63 L719.5 456.75 L723.27 458.94 L727.05 461.18 L730.83 463.48 L734.6 465.82 L738.37 468.21 L742.15 470.62 L745.92 473.07 L749.7 475.54 L753.48 478.01 L757.25 480.5 L761.02 482.99 L764.8 485.46 L768.58 487.93 L772.35 490.38 L776.13 492.79 L779.9 495.18 L783.67 497.52 L787.45 499.82 L791.23 502.06 L795 504.25 L798.78 506.37 L802.55 508.42 L806.32 510.39 L810.1 512.28 L813.88 514.09 L817.65 515.8 L821.43 517.41 L825.2 518.93 L828.97 520.34 L832.75 521.64 L836.52 522.82 L840.3 523.89 L844.08 524.85 L847.85 525.68 L851.62 526.38 L855.4 526.96 L859.17 527.41 L862.95 527.74 L866.73 527.93 L870.5 528 L874.27 527.93 L878.05 527.74 L881.83 527.41 L885.6 526.96 L889.38 526.38 L893.15 525.68 L896.92 524.85 L900.7 523.89 L904.47 522.82 L908.25 521.64 L912.03 520.34 L915.8 518.93 L919.57 517.41 L923.35 515.8 L927.13 514.09 L930.9 512.28 L934.68 510.39 L938.45 508.42 L942.22 506.37 L946 504.25 L949.78 502.06 L953.55 499.82 L957.33 497.52 L961.1 495.18 L964.87 492.79 L968.65 490.38 L972.42 487.93 L976.2 485.46 L979.98 482.99 L983.75 480.5 L987.52 478.01 L991.3 475.54 L995.08 473.07 L998.85 470.62 L1002.63 468.21 L1006.4 465.82 L1010.17 463.48 L1013.95 461.18 L1017.72 458.94 L1021.5 456.75 L1025.28 454.63 L1029.05 452.58 L1032.82 450.61 L1036.6 448.72 L1040.38 446.91 L1044.15 445.2 L1047.93 443.59 L1051.7 442.07 L1055.47 440.66 L1059.25 439.36 L1063.03 438.18 L1066.8 437.11 L1070.58 436.15 L1074.35 435.32 L1078.12 434.62 L1081.9 434.04 L1085.67 433.59 L1089.45 433.26 L1093.23 433.07 L1097 433" fill="none" fill-rule="evenodd" stroke="#c34d32" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+  <g id="optics-wheel-shape-167">
+    <ellipse cx="644" cy="433" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-168">
+    <ellipse cx="681.75" cy="439.36379332023915" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-169">
+    <ellipse cx="719.5" cy="456.75" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-170">
+    <ellipse cx="757.25" cy="480.5" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-171">
+    <ellipse cx="795" cy="504.25" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-172">
+    <ellipse cx="832.75" cy="521.6362066797608" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-173">
+    <ellipse cx="870.5" cy="528" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-174">
+    <ellipse cx="908.25" cy="521.6362066797608" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-175">
+    <ellipse cx="946" cy="504.25" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-176">
+    <ellipse cx="983.75" cy="480.5" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-177">
+    <ellipse cx="1021.5" cy="456.75" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-178">
+    <ellipse cx="1059.25" cy="439.3637933202392" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  <g id="optics-wheel-shape-179">
+    <ellipse cx="1097" cy="433" rx="3" ry="3" fill="#ffffff" stroke="#c34d32" stroke-width="1.2" />
+  </g>
+  </g>
+</svg>

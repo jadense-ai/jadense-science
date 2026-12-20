@@ -1,0 +1,712 @@
+[
+  {
+    "id": "lancet",
+    "name": "The Lancet",
+    "file": "lancet.json",
+    "aliases": [
+      "柳叶刀"
+    ]
+  },
+  {
+    "id": "nejm",
+    "name": "The New England Journal of Medicine",
+    "file": "nejm.json",
+    "aliases": [
+      "新英格兰医学杂志"
+    ]
+  },
+  {
+    "id": "bmj",
+    "name": "The BMJ",
+    "file": "bmj.json"
+  },
+  {
+    "id": "jama",
+    "name": "JAMA",
+    "file": "jama.json"
+  },
+  {
+    "id": "nature",
+    "name": "Nature",
+    "file": "nature.json",
+    "aliases": [
+      "自然"
+    ]
+  },
+  {
+    "id": "nature-communications",
+    "name": "Nature Communications",
+    "file": "nature-communications.json",
+    "aliases": [
+      "Nat Commun",
+      "自然通讯"
+    ]
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "file": "science.json",
+    "aliases": [
+      "科学"
+    ]
+  },
+  {
+    "id": "science-advances",
+    "name": "Science Advances",
+    "file": "science-advances.json"
+  },
+  {
+    "id": "ieee-transactions",
+    "name": "IEEE Transactions",
+    "file": "ieee-transactions.json",
+    "aliases": [
+      "IEEE 通用"
+    ]
+  },
+  {
+    "id": "acs-nano",
+    "name": "ACS Nano",
+    "file": "acs-nano.json"
+  },
+  {
+    "id": "advanced-materials",
+    "name": "Advanced Materials",
+    "file": "advanced-materials.json"
+  },
+  {
+    "id": "applied-physics-letters",
+    "name": "Applied Physics Letters",
+    "file": "applied-physics-letters.json"
+  },
+  {
+    "id": "cell",
+    "name": "Cell",
+    "file": "cell.json",
+    "aliases": [
+      "细胞"
+    ]
+  },
+  {
+    "id": "pnas",
+    "name": "PNAS",
+    "file": "pnas.json",
+    "aliases": [
+      "美国国家科学院院刊"
+    ]
+  },
+  {
+    "id": "plos-one",
+    "name": "PLOS ONE",
+    "file": "plos-one.json"
+  },
+  {
+    "id": "elife",
+    "name": "eLife",
+    "file": "elife.json"
+  },
+  {
+    "id": "nature-medicine",
+    "name": "Nature Medicine",
+    "file": "nature-medicine.json",
+    "aliases": [
+      "自然医学"
+    ]
+  },
+  {
+    "id": "nature-biotechnology",
+    "name": "Nature Biotechnology",
+    "file": "nature-biotechnology.json"
+  },
+  {
+    "id": "nature-methods",
+    "name": "Nature Methods",
+    "file": "nature-methods.json",
+    "aliases": [
+      "自然方法"
+    ]
+  },
+  {
+    "id": "nature-genetics",
+    "name": "Nature Genetics",
+    "file": "nature-genetics.json"
+  },
+  {
+    "id": "nature-neuroscience",
+    "name": "Nature Neuroscience",
+    "file": "nature-neuroscience.json"
+  },
+  {
+    "id": "nature-immunology",
+    "name": "Nature Immunology",
+    "file": "nature-immunology.json"
+  },
+  {
+    "id": "nature-cell-biology",
+    "name": "Nature Cell Biology",
+    "file": "nature-cell-biology.json"
+  },
+  {
+    "id": "nature-chemistry",
+    "name": "Nature Chemistry",
+    "file": "nature-chemistry.json"
+  },
+  {
+    "id": "nature-materials",
+    "name": "Nature Materials",
+    "file": "nature-materials.json",
+    "aliases": [
+      "自然材料"
+    ]
+  },
+  {
+    "id": "nature-nanotechnology",
+    "name": "Nature Nanotechnology",
+    "file": "nature-nanotechnology.json"
+  },
+  {
+    "id": "nature-energy",
+    "name": "Nature Energy",
+    "file": "nature-energy.json"
+  },
+  {
+    "id": "nature-photonics",
+    "name": "Nature Photonics",
+    "file": "nature-photonics.json"
+  },
+  {
+    "id": "nature-physics",
+    "name": "Nature Physics",
+    "file": "nature-physics.json",
+    "aliases": [
+      "自然物理"
+    ]
+  },
+  {
+    "id": "nature-climate-change",
+    "name": "Nature Climate Change",
+    "file": "nature-climate-change.json"
+  },
+  {
+    "id": "nature-geoscience",
+    "name": "Nature Geoscience",
+    "file": "nature-geoscience.json"
+  },
+  {
+    "id": "scientific-reports",
+    "name": "Scientific Reports",
+    "file": "scientific-reports.json",
+    "aliases": [
+      "Sci Rep",
+      "科学报告"
+    ]
+  },
+  {
+    "id": "jacs",
+    "name": "Journal of the American Chemical Society",
+    "file": "jacs.json",
+    "aliases": [
+      "美国化学会志"
+    ]
+  },
+  {
+    "id": "jacs-au",
+    "name": "JACS Au",
+    "file": "jacs-au.json"
+  },
+  {
+    "id": "chemical-reviews",
+    "name": "Chemical Reviews",
+    "file": "chemical-reviews.json",
+    "aliases": [
+      "Chem Rev"
+    ]
+  },
+  {
+    "id": "accounts-of-chemical-research",
+    "name": "Accounts of Chemical Research",
+    "file": "accounts-of-chemical-research.json"
+  },
+  {
+    "id": "acs-applied-materials-interfaces",
+    "name": "ACS Applied Materials & Interfaces",
+    "file": "acs-applied-materials-interfaces.json",
+    "aliases": [
+      "ACS AMI"
+    ]
+  },
+  {
+    "id": "nano-letters",
+    "name": "Nano Letters",
+    "file": "nano-letters.json"
+  },
+  {
+    "id": "environmental-science-technology",
+    "name": "Environmental Science & Technology",
+    "file": "environmental-science-technology.json",
+    "aliases": [
+      "ES&T"
+    ]
+  },
+  {
+    "id": "analytical-chemistry",
+    "name": "Analytical Chemistry",
+    "file": "analytical-chemistry.json"
+  },
+  {
+    "id": "acs-catalysis",
+    "name": "ACS Catalysis",
+    "file": "acs-catalysis.json"
+  },
+  {
+    "id": "journal-of-physical-chemistry-letters",
+    "name": "The Journal of Physical Chemistry Letters",
+    "file": "journal-of-physical-chemistry-letters.json",
+    "aliases": [
+      "JPCL"
+    ]
+  },
+  {
+    "id": "acs-energy-letters",
+    "name": "ACS Energy Letters",
+    "file": "acs-energy-letters.json",
+    "aliases": [
+      "ACS Energy Lett"
+    ]
+  },
+  {
+    "id": "macromolecules",
+    "name": "Macromolecules",
+    "file": "macromolecules.json"
+  },
+  {
+    "id": "chemical-science",
+    "name": "Chemical Science",
+    "file": "chemical-science.json"
+  },
+  {
+    "id": "chemcomm",
+    "name": "Chemical Communications",
+    "file": "chemcomm.json"
+  },
+  {
+    "id": "energy-environmental-science",
+    "name": "Energy & Environmental Science",
+    "file": "energy-environmental-science.json"
+  },
+  {
+    "id": "journal-of-materials-chemistry-a",
+    "name": "Journal of Materials Chemistry A",
+    "file": "journal-of-materials-chemistry-a.json",
+    "aliases": [
+      "JMCA"
+    ]
+  },
+  {
+    "id": "plos-biology",
+    "name": "PLOS Biology",
+    "file": "plos-biology.json"
+  },
+  {
+    "id": "plos-medicine",
+    "name": "PLOS Medicine",
+    "file": "plos-medicine.json"
+  },
+  {
+    "id": "plos-genetics",
+    "name": "PLOS Genetics",
+    "file": "plos-genetics.json"
+  },
+  {
+    "id": "plos-pathogens",
+    "name": "PLOS Pathogens",
+    "file": "plos-pathogens.json"
+  },
+  {
+    "id": "plos-computational-biology",
+    "name": "PLOS Computational Biology",
+    "file": "plos-computational-biology.json",
+    "aliases": [
+      "PLOS Comp Biol"
+    ]
+  },
+  {
+    "id": "plos-neglected-tropical-diseases",
+    "name": "PLOS Neglected Tropical Diseases",
+    "file": "plos-neglected-tropical-diseases.json"
+  },
+  {
+    "id": "plos-global-public-health",
+    "name": "PLOS Global Public Health",
+    "file": "plos-global-public-health.json"
+  },
+  {
+    "id": "plos-digital-health",
+    "name": "PLOS Digital Health",
+    "file": "plos-digital-health.json"
+  },
+  {
+    "id": "bmc-biology",
+    "name": "BMC Biology",
+    "file": "bmc-biology.json"
+  },
+  {
+    "id": "bmc-medicine",
+    "name": "BMC Medicine",
+    "file": "bmc-medicine.json"
+  },
+  {
+    "id": "bmc-genomics",
+    "name": "BMC Genomics",
+    "file": "bmc-genomics.json"
+  },
+  {
+    "id": "bmc-bioinformatics",
+    "name": "BMC Bioinformatics",
+    "file": "bmc-bioinformatics.json",
+    "aliases": [
+      "BMC生物信息学"
+    ]
+  },
+  {
+    "id": "genome-biology",
+    "name": "Genome Biology",
+    "file": "genome-biology.json"
+  },
+  {
+    "id": "genome-medicine",
+    "name": "Genome Medicine",
+    "file": "genome-medicine.json"
+  },
+  {
+    "id": "jama-network-open",
+    "name": "JAMA Network Open",
+    "file": "jama-network-open.json",
+    "aliases": [
+      "JNO"
+    ]
+  },
+  {
+    "id": "jama-internal-medicine",
+    "name": "JAMA Internal Medicine",
+    "file": "jama-internal-medicine.json"
+  },
+  {
+    "id": "jama-oncology",
+    "name": "JAMA Oncology",
+    "file": "jama-oncology.json"
+  },
+  {
+    "id": "jama-neurology",
+    "name": "JAMA Neurology",
+    "file": "jama-neurology.json"
+  },
+  {
+    "id": "jama-cardiology",
+    "name": "JAMA Cardiology",
+    "file": "jama-cardiology.json"
+  },
+  {
+    "id": "jama-pediatrics",
+    "name": "JAMA Pediatrics",
+    "file": "jama-pediatrics.json"
+  },
+  {
+    "id": "jama-psychiatry",
+    "name": "JAMA Psychiatry",
+    "file": "jama-psychiatry.json"
+  },
+  {
+    "id": "jama-surgery",
+    "name": "JAMA Surgery",
+    "file": "jama-surgery.json"
+  },
+  {
+    "id": "bmj-open",
+    "name": "BMJ Open",
+    "file": "bmj-open.json"
+  },
+  {
+    "id": "heart",
+    "name": "Heart",
+    "file": "heart.json"
+  },
+  {
+    "id": "gut",
+    "name": "Gut",
+    "file": "gut.json"
+  },
+  {
+    "id": "thorax",
+    "name": "Thorax",
+    "file": "thorax.json"
+  },
+  {
+    "id": "bjsm",
+    "name": "British Journal of Sports Medicine",
+    "file": "bjsm.json"
+  },
+  {
+    "id": "jnnp",
+    "name": "Journal of Neurology, Neurosurgery & Psychiatry",
+    "file": "jnnp.json"
+  },
+  {
+    "id": "prl",
+    "name": "Physical Review Letters",
+    "file": "prl.json",
+    "aliases": [
+      "物理评论快报"
+    ]
+  },
+  {
+    "id": "prx",
+    "name": "Physical Review X",
+    "file": "prx.json"
+  },
+  {
+    "id": "pra",
+    "name": "Physical Review A",
+    "file": "pra.json"
+  },
+  {
+    "id": "prb",
+    "name": "Physical Review B",
+    "file": "prb.json"
+  },
+  {
+    "id": "prd",
+    "name": "Physical Review D",
+    "file": "prd.json"
+  },
+  {
+    "id": "pre",
+    "name": "Physical Review E",
+    "file": "pre.json"
+  },
+  {
+    "id": "pr-applied",
+    "name": "Physical Review Applied",
+    "file": "pr-applied.json"
+  },
+  {
+    "id": "pr-research",
+    "name": "Physical Review Research",
+    "file": "pr-research.json"
+  },
+  {
+    "id": "optica",
+    "name": "Optica",
+    "file": "optica.json"
+  },
+  {
+    "id": "optics-letters",
+    "name": "Optics Letters",
+    "file": "optics-letters.json",
+    "aliases": [
+      "OL"
+    ]
+  },
+  {
+    "id": "optics-express",
+    "name": "Optics Express",
+    "file": "optics-express.json",
+    "aliases": [
+      "OE"
+    ]
+  },
+  {
+    "id": "acp",
+    "name": "Atmospheric Chemistry and Physics",
+    "file": "acp.json"
+  },
+  {
+    "id": "hess",
+    "name": "Hydrology and Earth System Sciences",
+    "file": "hess.json"
+  },
+  {
+    "id": "biogeosciences",
+    "name": "Biogeosciences",
+    "file": "biogeosciences.json"
+  },
+  {
+    "id": "the-cryosphere",
+    "name": "The Cryosphere",
+    "file": "the-cryosphere.json"
+  },
+  {
+    "id": "esd",
+    "name": "Earth System Dynamics",
+    "file": "esd.json"
+  },
+  {
+    "id": "essd",
+    "name": "Earth System Science Data",
+    "file": "essd.json"
+  },
+  {
+    "id": "grl",
+    "name": "Geophysical Research Letters",
+    "file": "grl.json"
+  },
+  {
+    "id": "wrr",
+    "name": "Water Resources Research",
+    "file": "wrr.json"
+  },
+  {
+    "id": "jgr-atmospheres",
+    "name": "Journal of Geophysical Research: Atmospheres",
+    "file": "jgr-atmospheres.json"
+  },
+  {
+    "id": "earth-and-space-science",
+    "name": "Earth and Space Science",
+    "file": "earth-and-space-science.json"
+  },
+  {
+    "id": "jmlr",
+    "name": "Journal of Machine Learning Research",
+    "file": "jmlr.json"
+  },
+  {
+    "id": "tmlr",
+    "name": "Transactions on Machine Learning Research",
+    "file": "tmlr.json"
+  },
+  {
+    "id": "jair",
+    "name": "Journal of Artificial Intelligence Research",
+    "file": "jair.json"
+  },
+  {
+    "id": "computational-linguistics",
+    "name": "Computational Linguistics",
+    "file": "computational-linguistics.json",
+    "aliases": [
+      "CL"
+    ]
+  },
+  {
+    "id": "ieee-tpami",
+    "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "file": "ieee-tpami.json",
+    "aliases": [
+      "TPAMI",
+      "PAMI"
+    ]
+  },
+  {
+    "id": "ieee-tmi",
+    "name": "IEEE Transactions on Medical Imaging",
+    "file": "ieee-tmi.json",
+    "aliases": [
+      "TMI"
+    ]
+  },
+  {
+    "id": "ieee-tip",
+    "name": "IEEE Transactions on Image Processing",
+    "file": "ieee-tip.json",
+    "aliases": [
+      "TIP"
+    ]
+  },
+  {
+    "id": "psychological-review",
+    "name": "Psychological Review",
+    "file": "psychological-review.json"
+  },
+  {
+    "id": "jpsp",
+    "name": "Journal of Personality and Social Psychology",
+    "file": "jpsp.json"
+  },
+  {
+    "id": "jep-general",
+    "name": "Journal of Experimental Psychology: General",
+    "file": "jep-general.json",
+    "aliases": [
+      "JEP General"
+    ]
+  },
+  {
+    "id": "psychological-science",
+    "name": "Psychological Science",
+    "file": "psychological-science.json"
+  },
+  {
+    "id": "aer",
+    "name": "American Economic Review",
+    "file": "aer.json"
+  },
+  {
+    "id": "qje",
+    "name": "The Quarterly Journal of Economics",
+    "file": "qje.json"
+  },
+  {
+    "id": "social-forces",
+    "name": "Social Forces",
+    "file": "social-forces.json"
+  },
+  {
+    "id": "european-sociological-review",
+    "name": "European Sociological Review",
+    "file": "european-sociological-review.json"
+  },
+  {
+    "id": "acta-physica-sinica",
+    "name": "物理学报",
+    "file": "acta-physica-sinica.json",
+    "aliases": [
+      "物理学报",
+      "Acta Phys Sin"
+    ]
+  },
+  {
+    "id": "chinese-journal-of-computers",
+    "name": "计算机学报",
+    "file": "chinese-journal-of-computers.json",
+    "aliases": [
+      "CJC"
+    ]
+  },
+  {
+    "id": "journal-of-software-cn",
+    "name": "软件学报",
+    "file": "journal-of-software-cn.json",
+    "aliases": [
+      "JOS"
+    ]
+  },
+  {
+    "id": "acta-automatica-sinica",
+    "name": "自动化学报",
+    "file": "acta-automatica-sinica.json",
+    "aliases": [
+      "自动化学报",
+      "AAS"
+    ]
+  },
+  {
+    "id": "cjig",
+    "name": "中国图象图形学报",
+    "file": "cjig.json"
+  },
+  {
+    "id": "acta-psychologica-sinica",
+    "name": "心理学报",
+    "file": "acta-psychologica-sinica.json"
+  },
+  {
+    "id": "acta-geographica-sinica",
+    "name": "地理学报",
+    "file": "acta-geographica-sinica.json"
+  },
+  {
+    "id": "acta-ecologica-sinica",
+    "name": "生态学报",
+    "file": "acta-ecologica-sinica.json"
+  }
+]

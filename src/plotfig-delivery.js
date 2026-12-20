@@ -1,6 +1,4 @@
-// 仅解析最终回复中真实的 Markdown 图片和文件链接。宿主与历史回合 UI 均按相同路径登记成品。
 import { marked } from 'marked'
-import { isFigureScriptPath } from './plotfig-link.js'
 
 function localPath(href, sessionId) {
   try {
@@ -28,7 +26,6 @@ function localPath(href, sessionId) {
 export function extractFigureDelivery(text, sessionId) {
   const sources = new Map()
   const previews = new Map()
-  const scripts = new Set()
   const linkedFigures = new Set()
   if (text && (text.includes(']') || text.includes('<'))) {
     marked.walkTokens(marked.lexer(text), token => {
@@ -39,10 +36,6 @@ export function extractFigureDelivery(text, sessionId) {
       }
       const path = localPath(token.href, sessionId)?.replaceAll('\\', '/').replace(/^(?:\.\/)+/, '')
       if (!path || /[\u0000-\u001f]/.test(path)) return
-      if (token.type === 'link' && isFigureScriptPath(path)) {
-        scripts.add(path)
-        return
-      }
       const suffix = /\.(svg|png|jpe?g|webp)$/i.exec(path)
       if (!suffix) return
       const stem = path.slice(0, suffix.index)
@@ -52,18 +45,5 @@ export function extractFigureDelivery(text, sessionId) {
   }
   const files = [...sources.values()]
   for (const [stem, preview] of previews) if (!sources.has(stem)) files.push(preview)
-  const byStem = new Map()
-  for (const script of scripts) {
-    const stem = script.slice(0, script.lastIndexOf('.'))
-    byStem.set(stem, byStem.has(stem) ? null : script)
-  }
-  const soleScript = sources.size === 1 && scripts.size === 1 ? scripts.values().next().value : null
-  const matchesPreview = soleScript && previews.has(soleScript.slice(0, soleScript.lastIndexOf('.')))
-  for (const file of files) {
-    const path = file.filePath || file.previewPath
-    const match = byStem.get(path.slice(0, path.lastIndexOf('.')))
-    if (match) file.scriptPath = match
-    else if (file.filePath && soleScript && !matchesPreview) file.scriptPath = soleScript
-  }
   return { files, linkedFigures: [...linkedFigures] }
 }

@@ -1,0 +1,379 @@
+{
+  "id": "jama",
+  "name": "JAMA",
+  "stage": [
+    "initial_submission",
+    "revision",
+    "publication"
+  ],
+  "scope": "JAMA主刊正文科研配图，线上补充材料另列",
+  "columnWidthsMm": {
+    "single": null,
+    "double": null
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": null,
+      "max": null,
+      "default": null
+    },
+    "panelLabelPt": null
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 350,
+    "photograph": {
+      "min": 350,
+      "level": "required",
+      "stage": "publication"
+    },
+    "clinicalImage": {
+      "min": 350,
+      "level": "required",
+      "stage": "publication"
+    },
+    "illustration": {
+      "min": 350,
+      "level": "required",
+      "stage": "publication"
+    },
+    "lineDrawing": {
+      "min": 600,
+      "level": "required",
+      "stage": "publication"
+    },
+    "statisticalGraph": null,
+    "combination": null
+  },
+  "formats": {
+    "statisticalGraph": {
+      "initial": [
+        "AI",
+        "BMP",
+        "DOCX",
+        "EMF",
+        "EPS",
+        "JPG",
+        "PDF",
+        "PPT",
+        "PSD",
+        "TIF",
+        "WMF",
+        "XLS"
+      ],
+      "revisionAndPublication": [
+        "AI",
+        "EMF",
+        "EPS",
+        "PDF",
+        "WMF",
+        "XLS"
+      ]
+    },
+    "flowDiagram": {
+      "initial": [
+        "AI",
+        "DOCX",
+        "EMF",
+        "EPS",
+        "JPG",
+        "PDF",
+        "PPT"
+      ],
+      "revisionAndPublication": [
+        "AI",
+        "DOCX",
+        "EMF",
+        "EPS",
+        "PDF"
+      ]
+    },
+    "illustration": {
+      "initial": [
+        "AI",
+        "DOCX",
+        "EPS",
+        "JPG",
+        "PDF",
+        "PPT",
+        "PSD",
+        "TIF"
+      ],
+      "revisionAndPublication": [
+        "AI",
+        "EPS",
+        "JPG",
+        "PDF",
+        "PSD",
+        "TIF"
+      ]
+    },
+    "photographAndClinicalImage": {
+      "initial": [
+        "EPS",
+        "JPG",
+        "PDF",
+        "PPT",
+        "PSD",
+        "TIF"
+      ],
+      "revisionAndPublication": [
+        "EPS",
+        "JPG",
+        "PSD",
+        "TIF"
+      ]
+    },
+    "lineDrawing": {
+      "initial": [
+        "DOCX",
+        "JPG",
+        "PDF",
+        "PPT",
+        "PSD",
+        "TIF"
+      ],
+      "revisionAndPublication": [
+        "JPG",
+        "PSD",
+        "TIF"
+      ]
+    }
+  },
+  "panelLabels": {
+    "style": null,
+    "maxPanels": 4,
+    "level": "required_unless_justified",
+    "conditions": [
+      "组合图各组成图分别上传并各自达到分辨率要求",
+      "拼接区域须以分隔线、边框或分图标签明确区分",
+      "带标记的照片、临床图等须交标注和无标注两个版本"
+    ]
+  },
+  "aiImagePolicy": {
+    "journal": "禁止提交AI生成或处理的临床图像及临床插图，正式研究设计或方法的一部分且充分披露时例外。",
+    "disclosure": "内容创作、修改或格式处理使用AI须在致谢中披露。研究用途在Methods说明，AI生成内容的发表权利或授权在Methods或相应图注说明。"
+  },
+  "notes": [
+    "官方分辨率单位为ppi。原图创建时即须满足要求，禁止通过数字升采样补足。",
+    "初投稿允许图置于稿末，修回及接收前要求正文图独立上传。统计图等由期刊重新制作。",
+    "禁止饼图、三维图和堆叠柱状图。统计图坐标轴必须有标签及适用单位。",
+    "仅线上补充图建议图内Arial 10 pt、图标题Arial 12 pt粗体、图注8 pt。补充照片300 dpi，宽76.2–127 mm，最高质量JPG或未压缩TIF。",
+    "JAMA Network旧技术PDF与现行主刊图种表存在差异，正文采用现行主刊表，未沿用旧版1200 ppi线稿要求。"
+  ],
+  "sources": [
+    {
+      "scope": "journal",
+      "url": "https://jamanetwork.com/journals/jama/pages/instructions-for-authors"
+    },
+    {
+      "scope": "publisher_technical_legacy",
+      "url": "https://jamanetwork.com/DocumentLibrary/InstructionsForAuthors/TechnicalRequirementsforFigures.pdf"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "resolution",
+      "stage": [
+        "initial_submission",
+        "revision",
+        "publication"
+      ],
+      "appliesTo": "JAMA主刊正文科研配图，线上补充材料另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "photograph": {
+          "min": 350,
+          "level": "required",
+          "stage": "publication"
+        },
+        "clinicalImage": {
+          "min": 350,
+          "level": "required",
+          "stage": "publication"
+        },
+        "illustration": {
+          "min": 350,
+          "level": "required",
+          "stage": "publication"
+        },
+        "lineDrawing": {
+          "min": 600,
+          "level": "required",
+          "stage": "publication"
+        },
+        "statisticalGraph": null,
+        "combination": null
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": [
+        "initial_submission",
+        "revision",
+        "publication"
+      ],
+      "appliesTo": "JAMA主刊正文科研配图，线上补充材料另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "statisticalGraph": {
+          "initial": [
+            "AI",
+            "BMP",
+            "DOCX",
+            "EMF",
+            "EPS",
+            "JPG",
+            "PDF",
+            "PPT",
+            "PSD",
+            "TIF",
+            "WMF",
+            "XLS"
+          ],
+          "revisionAndPublication": [
+            "AI",
+            "EMF",
+            "EPS",
+            "PDF",
+            "WMF",
+            "XLS"
+          ]
+        },
+        "flowDiagram": {
+          "initial": [
+            "AI",
+            "DOCX",
+            "EMF",
+            "EPS",
+            "JPG",
+            "PDF",
+            "PPT"
+          ],
+          "revisionAndPublication": [
+            "AI",
+            "DOCX",
+            "EMF",
+            "EPS",
+            "PDF"
+          ]
+        },
+        "illustration": {
+          "initial": [
+            "AI",
+            "DOCX",
+            "EPS",
+            "JPG",
+            "PDF",
+            "PPT",
+            "PSD",
+            "TIF"
+          ],
+          "revisionAndPublication": [
+            "AI",
+            "EPS",
+            "JPG",
+            "PDF",
+            "PSD",
+            "TIF"
+          ]
+        },
+        "photographAndClinicalImage": {
+          "initial": [
+            "EPS",
+            "JPG",
+            "PDF",
+            "PPT",
+            "PSD",
+            "TIF"
+          ],
+          "revisionAndPublication": [
+            "EPS",
+            "JPG",
+            "PSD",
+            "TIF"
+          ]
+        },
+        "lineDrawing": {
+          "initial": [
+            "DOCX",
+            "JPG",
+            "PDF",
+            "PPT",
+            "PSD",
+            "TIF"
+          ],
+          "revisionAndPublication": [
+            "JPG",
+            "PSD",
+            "TIF"
+          ]
+        }
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": [
+        "initial_submission",
+        "revision",
+        "publication"
+      ],
+      "appliesTo": "JAMA主刊正文科研配图，线上补充材料另列",
+      "level": "required_unless_justified",
+      "condition": [
+        "组合图各组成图分别上传并各自达到分辨率要求",
+        "拼接区域须以分隔线、边框或分图标签明确区分",
+        "带标记的照片、临床图等须交标注和无标注两个版本"
+      ],
+      "details": {
+        "style": null,
+        "maxPanels": 4,
+        "level": "required_unless_justified",
+        "conditions": [
+          "组合图各组成图分别上传并各自达到分辨率要求",
+          "拼接区域须以分隔线、边框或分图标签明确区分",
+          "带标记的照片、临床图等须交标注和无标注两个版本"
+        ]
+      },
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": [
+        "initial_submission",
+        "revision",
+        "publication"
+      ],
+      "appliesTo": "JAMA主刊正文科研配图，线上补充材料另列",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "journal": "禁止提交AI生成或处理的临床图像及临床插图，正式研究设计或方法的一部分且充分披露时例外。",
+        "disclosure": "内容创作、修改或格式处理使用AI须在致谢中披露。研究用途在Methods说明，AI生成内容的发表权利或授权在Methods或相应图注说明。"
+      },
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ]
+}

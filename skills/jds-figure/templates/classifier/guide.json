@@ -1,0 +1,72 @@
+{
+  "id": "classifier",
+  "discipline": {
+    "id": "computing",
+    "en": "Computer Science",
+    "zh": "计算机科学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "三分类模型评估",
+  "question": "总体表现如何拆解到类别和阈值",
+  "composition": "a 混淆矩阵。b 真阳性率。c 精确率。d 观测频率。四图使用同一批 360 个模拟样本。矩阵行表示真实类别，曲线为一对其余分类，校准点按十分位宽分箱。 教学示意与模拟数据。",
+  "slots": "真实标签、类别概率、阈值和验证集",
+  "avoid": "使用独立验证数据，类别配色在各面板保持一致",
+  "code": "../atlas/computing.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "三分类模型评估，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 真实标签、类别概率、阈值和验证集 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Confusion matrix. b, True positive rate. c, Precision. d, Observed frequency. All panels use the same 360 examples. Rows are true classes. Curves use one class against the other two. Dots show empirical calibration in ten bins. Synthetic data and schematic illustrations.",
+    "zh": "a 混淆矩阵。b 真阳性率。c 精确率。d 观测频率。四图使用同一批 360 个模拟样本。矩阵行表示真实类别，曲线为一对其余分类，校准点按十分位宽分箱。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.97
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.438,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.725,
+      "y": 0.005
+    },
+    {
+      "letter": "d",
+      "x": 0.438,
+      "y": 0.512
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Performance of a three-class classifier"
+}

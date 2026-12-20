@@ -1,0 +1,319 @@
+{
+  "id": "advanced-materials",
+  "name": "Advanced Materials",
+  "stage": "初投Free Format，修回及出版制图执行详细规范",
+  "scope": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+  "columnWidthsMm": {
+    "single": 85,
+    "double": 178
+  },
+  "maxHeightMm": null,
+  "typography": {
+    "fontFamilies": null,
+    "fontPt": {
+      "min": 10,
+      "max": 12,
+      "default": null
+    },
+    "panelLabelPt": 12
+  },
+  "linePt": {
+    "min": null,
+    "max": null
+  },
+  "resolution": {
+    "photographMinDpi": 300,
+    "bitmap": {
+      "min": 300,
+      "level": "required",
+      "condition": "每个子图，含照片及电子显微图"
+    },
+    "lineArtBW": null,
+    "grayscale": null,
+    "color": null,
+    "combination": null,
+    "rasterizedVector": {
+      "min": 1200,
+      "level": "required",
+      "condition": "无法保留矢量时转为TIFF"
+    },
+    "vector": null
+  },
+  "formats": {
+    "bitmapRecommended": [
+      "TIFF",
+      "PNG"
+    ],
+    "vectorRecommended": [
+      "PDF",
+      "PS",
+      "EPS",
+      "Word-embedded"
+    ],
+    "nativeAcceptedExamples": [
+      "AI",
+      "PPTX",
+      "CDR"
+    ],
+    "checklistAccepted": [
+      "TIFF",
+      "JPG",
+      "EPS",
+      "DOCX",
+      "WMF",
+      "PDF",
+      "XLSX",
+      "PPTX",
+      "CDX",
+      "PNG",
+      "AI"
+    ]
+  },
+  "panelLabels": {
+    "pattern": "a, b, c",
+    "case": "lowercase",
+    "fontPt": 12,
+    "fontFamily": "sans-serif",
+    "position": "top-left",
+    "level": "recommended",
+    "contrast": "required"
+  },
+  "aiImagePolicy": {
+    "scope": "期刊作者指南及Wiley研究者AI通则",
+    "status": "restricted",
+    "allowed": [
+      "基于真实数据的可视化",
+      "概念示意图和流程图"
+    ],
+    "prohibited": [
+      "AI编辑或增强研究照片",
+      "AI生成、修改或增强证据性图像"
+    ],
+    "cover": "期刊指南明确不应使用生成式AI制作封面。",
+    "required": "披露工具及版本、使用时间、用途和人工审核过程，核验准确性与授权。研究方法中的AI图像分析须在方法部分说明。"
+  },
+  "notes": [
+    "常规位图单栏约1000 px，双栏约2100 px。",
+    "矢量转TIFF时单栏约4000 px，双栏约8400 px。",
+    "仪器原始输出不足时不得人为提升分辨率，应说明限制。",
+    "结构式线宽要求仅适用于化学结构，不能推广至普通折线图。",
+    "期刊FAQ未给出统一高度上限。"
+  ],
+  "sources": [
+    {
+      "scope": "期刊作者指南及Graphics FAQ",
+      "url": "https://advanced.onlinelibrary.wiley.com/hub/journal/15214095/author-guidelines"
+    },
+    {
+      "scope": "Wiley-VCH修回检查表",
+      "url": "https://advanced.onlinelibrary.wiley.com/pb-assets/assets/vch/msp/Manuscript-Preparation-Checklist-1749710740523.pdf"
+    },
+    {
+      "scope": "Wiley AI研究者指南",
+      "url": "https://www.wiley.com/publishing/article/ai-guidelines"
+    }
+  ],
+  "checkedAt": "2026-12-15",
+  "rules": [
+    {
+      "field": "columnWidthsMm",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "single": 85,
+        "double": 178,
+        "level": "recommended",
+        "absoluteMax": 178
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "fontPt",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "recommended",
+      "condition": "最终尺寸的坐标轴标签、符号、显微图比例尺文字及插图标签",
+      "details": {
+        "min": 10,
+        "max": 12,
+        "level": "recommended",
+        "condition": "最终尺寸的坐标轴标签、符号、显微图比例尺文字及插图标签"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "fontFamilies",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "general": null,
+        "panelLabels": [
+          "Arial",
+          "Helvetica"
+        ],
+        "chemicalStructures": [
+          "Arial"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "linePt",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "general": null,
+        "structuralFormula": {
+          "min": 0.2,
+          "level": "recommended"
+        },
+        "chemDraw": {
+          "value": 0.75,
+          "bold": 2.6,
+          "level": "recommended"
+        }
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "resolution",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "bitmap": {
+          "min": 300,
+          "level": "required",
+          "condition": "每个子图，含照片及电子显微图"
+        },
+        "lineArtBW": null,
+        "grayscale": null,
+        "color": null,
+        "combination": null,
+        "rasterizedVector": {
+          "min": 1200,
+          "level": "required",
+          "condition": "无法保留矢量时转为TIFF"
+        },
+        "vector": null
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "formats",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "see_details",
+      "condition": null,
+      "details": {
+        "bitmapRecommended": [
+          "TIFF",
+          "PNG"
+        ],
+        "vectorRecommended": [
+          "PDF",
+          "PS",
+          "EPS",
+          "Word-embedded"
+        ],
+        "nativeAcceptedExamples": [
+          "AI",
+          "PPTX",
+          "CDR"
+        ],
+        "checklistAccepted": [
+          "TIFF",
+          "JPG",
+          "EPS",
+          "DOCX",
+          "WMF",
+          "PDF",
+          "XLSX",
+          "PPTX",
+          "CDX",
+          "PNG",
+          "AI"
+        ]
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "panelLabels",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "recommended",
+      "condition": null,
+      "details": {
+        "pattern": "a, b, c",
+        "case": "lowercase",
+        "fontPt": 12,
+        "fontFamily": "sans-serif",
+        "position": "top-left",
+        "level": "recommended",
+        "contrast": "required"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "aiImagePolicy",
+      "stage": "初投Free Format，修回及出版制图执行详细规范",
+      "appliesTo": "Advanced Materials期刊作者指南及Graphics FAQ，辅以Wiley-VCH检查表",
+      "level": "required",
+      "condition": null,
+      "details": {
+        "scope": "期刊作者指南及Wiley研究者AI通则",
+        "status": "restricted",
+        "allowed": [
+          "基于真实数据的可视化",
+          "概念示意图和流程图"
+        ],
+        "prohibited": [
+          "AI编辑或增强研究照片",
+          "AI生成、修改或增强证据性图像"
+        ],
+        "cover": "期刊指南明确不应使用生成式AI制作封面。",
+        "required": "披露工具及版本、使用时间、用途和人工审核过程，核验准确性与授权。研究方法中的AI图像分析须在方法部分说明。"
+      },
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

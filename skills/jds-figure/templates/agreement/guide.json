@@ -1,0 +1,72 @@
+{
+  "id": "agreement",
+  "discipline": {
+    "id": "medicine",
+    "en": "Medicine",
+    "zh": "医学"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "两次测量的一致性分析",
+  "question": "两种读数之间是否存在系统偏差",
+  "composition": "a B (a.u.)。b B − A (a.u.)。c 读数 (a.u.)。d 频数。配对图展示 80 条记录中前 15 条。虚线为平均差值上下 1.96 倍样本标准差。虚构研究，不含真实患者数据或疗效结论。 教学示意与模拟数据。",
+  "slots": "配对读数、单位与测量对象编号",
+  "avoid": "相关性不代表一致性，差值方向须注明",
+  "code": "../atlas/medicine.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "两次测量的一致性分析，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 配对读数、单位与测量对象编号 提取新对象，保留标注和轴为 SVG。按 ID 找到对应 study，替换参数、数据和图注，并核对每一组坐标与标尺。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, B (a.u.). b, B − A (a.u.). c, Reading (a.u.). d, Frequency. The paired plot shows the first 15 of 80 records. Dotted limits are the mean difference ±1.96 sample standard deviations. Fictional study, no patient data or treatment claims. Synthetic data and schematic illustrations.",
+    "zh": "a B (a.u.)。b B − A (a.u.)。c 读数 (a.u.)。d 频数。配对图展示 80 条记录中前 15 条。虚线为平均差值上下 1.96 倍样本标准差。虚构研究，不含真实患者数据或疗效结论。 教学示意与模拟数据。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 94.77,
+    "textPt": [
+      6.02,
+      6.95
+    ],
+    "linePt": [
+      0.33,
+      0.83
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.006,
+      "y": 0.005
+    },
+    {
+      "letter": "b",
+      "x": 0.396,
+      "y": 0.005
+    },
+    {
+      "letter": "c",
+      "x": 0.006,
+      "y": 0.524
+    },
+    {
+      "letter": "d",
+      "x": 0.396,
+      "y": 0.524
+    }
+  ],
+  "media": [
+    "text",
+    "connector",
+    "shape"
+  ],
+  "resources": [
+    "../atlas/pen.js"
+  ],
+  "title": "Agreement between two readings"
+}

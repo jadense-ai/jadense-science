@@ -35,24 +35,8 @@ test('代码示例、远程资源、其他会话的地址以及未引用的中�
   assert.deepEqual(extractFigureDelivery('<dsh-resource://file/session/this/file.svg>', 'this').files, [{ filePath: 'file.svg' }])
 })
 
-test('只将有明确对应关系的工作区脚本与其 SVG 配对', () => {
-  const parse = text => extractFigureDelivery(text, 'this').files
-  assert.deepEqual(parse('[图](figures/mean.svg) [重绘](scripts/draw.R)'), [
-    { filePath: 'figures/mean.svg', scriptPath: 'scripts/draw.R' },
-  ])
-  assert.deepEqual(parse('[a](one/plot.svg) [b](two/plot.svg) [a脚本](one/plot.py) [其他](draw.mjs)'), [
-    { filePath: 'one/plot.svg', scriptPath: 'one/plot.py' }, { filePath: 'two/plot.svg' },
-  ])
-  assert.deepEqual(parse('[图](plot.svg) [旧](plot.js) [新](plot.py) [重复](./plot.py)'), [{ filePath: 'plot.svg' }])
-  assert.deepEqual(parse('![图](plot.png) [重绘](plot.mjs) [外链](https://example.org/plot.py)'), [
-    { previewPath: 'plot.png', scriptPath: 'plot.mjs' },
-  ])
-  assert.deepEqual(parse('![图](plot.png) [不明确](draw.py)'), [{ previewPath: 'plot.png' }])
-  assert.deepEqual(parse('[成图](mean.svg) ![样片](sample.png) [重绘](draw.py)'), [
-    { filePath: 'mean.svg', scriptPath: 'draw.py' }, { previewPath: 'sample.png' },
-  ])
-  assert.deepEqual(parse('[文档](notes.md) [重绘](plot.py)'), [])
-  assert.deepEqual(parse('[图](figures/mean.svg) [HTML 源稿](figures/mean.html)'), [
-    { filePath: 'figures/mean.svg', scriptPath: 'figures/mean.html' },
+test('工作区脚本不会触发旧版登记或重绘', () => {
+  assert.deepEqual(extractFigureDelivery('[图](figures/mean.svg) [脚本](draw.R)', 'this').files, [
+    { filePath: 'figures/mean.svg' },
   ])
 })

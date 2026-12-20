@@ -1,0 +1,73 @@
+{
+  "id": "strategy-atlas",
+  "discipline": {
+    "id": "energy",
+    "en": "Energy & Engineering",
+    "zh": "能源工程"
+  },
+  "license": "AGPL-3.0-only",
+  "name": "三种屋面被动降温策略",
+  "question": "三种策略的边界条件如何不同",
+  "composition": "整体建筑定位，三列同尺度截面，下方比较矩阵",
+  "slots": "构造、边界条件与日内序列",
+  "avoid": "不同天气的温度不可直接并列",
+  "code": "../plotfig-review-figures.js",
+  "design": "对照同一序列的线型、符号、颜色和单位，保持跨面板一致。按最终印刷宽度换算 pt，依据目标刊 JSON 调整面板字母、字号和描边。",
+  "prompt": "三种屋面被动降温策略，仅生成独立的概念示意局部，白底、柔和漫射光，避免刻度、文字、标尺及水印。",
+  "strategy": "从 构造、边界条件与日内序列 提取新对象，保留标注和轴为 SVG。对照源代码中的绘图函数及 sample-captions，替换原始参数和数据。",
+  "provenance": "教学图例，数据与场景由所列源码计算或模拟。",
+  "exampleOnly": true,
+  "preview": "preview.png",
+  "editable": [
+    "zh.svg",
+    "en.svg"
+  ],
+  "captions": {
+    "en": "a, Axonometric building and roof plan. Numerals locate three roof assemblies. b, Sections showing solar shading, sensible heat removal by airflow and evaporative cooling. c, Simulated roof temperatures over one clear day. d, Peak temperature reductions relative to the reference roof. Airflow and water-supply factors are 0.30 and 0.25 in the respective limiting cases.",
+    "zh": "a 建筑轴测图与屋顶平面中的数字定位三种构造。b 对应截面的短波遮蔽、通风显热交换和蒸发散热。c 晴天边界条件下的模拟表面温度。d 相对基准屋面的峰值温降。弱通风、供水受限时的模型系数分别为 0.30、0.25。"
+  },
+  "print": {
+    "widthMm": 183,
+    "heightMm": 88.56,
+    "textPt": [
+      5,
+      7
+    ],
+    "linePt": [
+      0.25,
+      2.89
+    ]
+  },
+  "panels": [
+    {
+      "letter": "a",
+      "x": 0.005,
+      "y": 0.006
+    },
+    {
+      "letter": "b",
+      "x": 0.519,
+      "y": 0.006
+    },
+    {
+      "letter": "c",
+      "x": 0.005,
+      "y": 0.638
+    },
+    {
+      "letter": "d",
+      "x": 0.519,
+      "y": 0.638
+    }
+  ],
+  "media": [
+    "text",
+    "shape",
+    "connector"
+  ],
+  "resources": [
+    "../plotfig-samples.js",
+    "../plotfig-sample-captions.js"
+  ],
+  "title": "Passive roof cooling under common boundary conditions"
+}

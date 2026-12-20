@@ -80,19 +80,19 @@ export function renderWorkbenchMap(lang) {
 
   const spots = zh
     ? [
-        { id: 'left-nav', num: '1', label: '左侧全局主视图', place: '文献库 · 绘图库', detail: '跨课题管理全局与项目文献（6 级树形收藏夹、20+ 项目导航）以及全部跨会话科研插图资产。', href: '#library', link: '查看文献库与绘图库' },
+        { id: 'left-nav', num: '1', label: '左侧全局主视图', place: '文献库 · 绘图库', detail: '跨课题管理全局与项目文献（6 级树形收藏夹、20+ 项目导航），查看项目画板和只读旧图。', href: '#library', link: '查看文献库与绘图库' },
         { id: 'header-icons', num: '2', label: '会话顶栏 4 枚入口', place: '科研工坊 · 文献库 · 科研绘图 · 帮助文档', detail: '右下带三鲸角标的 4 枚纯图标按钮，随时在当前对话右侧打开对应保活或辅助面板。', href: '#workshop', link: '查看右侧面板分工' },
         { id: 'mode-toggle', num: '3', label: '输入栏科研模式开关', place: '自动感知 / 开启 / 关闭', detail: '单枚纯图标按钮控制当前会话科研 Harness：自动感知在有论文的课题中激活，普通代码目录保持 0 B 静默。', href: '#modes', link: '了解三态图标与预设' },
         { id: 'slash-cite', num: '4', label: '对话指令与证据胶囊', place: '17 项 /jds-* · jadense-cite://', detail: '键入 /jds- 唤出覆盖检索、精读、写作、核查、导出、绘图与演示的 17 项指令；文献回答附带可点击原页出处。', href: '#modes', link: '查阅 17 项指令速查' },
-        { id: 'right-panes', num: '5', label: '右侧保活工作区', place: '学术阅读器 · 科研绘图 · 科研工坊', detail: '在对话旁保持阅读进度、四色高亮批注、多图页签隔离画布与技能云存储，无需来回切窗。', href: '#reader', link: '查看阅读器与绘图台' },
+        { id: 'right-panes', num: '5', label: '右侧保活工作区', place: '学术阅读器 · 科研绘图 · 科研工坊', detail: '在对话旁保持阅读进度、四色高亮批注、单页绘图工作台与技能云存储，无需来回切窗。', href: '#reader', link: '查看阅读器与绘图台' },
         { id: 'settings-4', num: '6', label: '原生设置 4 大分区', place: '常规 · 连接攻玉 · 图像模型 · 工具管理', detail: '配置默认科研模式与个人库目录、可选连接攻玉账号、管理 BYOK 生图协议，以及调整 16 项工具与三档核查预设。', href: '#modes', link: '查看设置与工具管理' },
       ]
     : [
-        { id: 'left-nav', num: '1', label: 'Left main views', place: 'Paper Library · Figure Library', detail: 'Full-width views for personal and project libraries (6-level folder trees, 20+ project browser) and all cross-session scientific figures.', href: '#library', link: 'Explore library & figures' },
+        { id: 'left-nav', num: '1', label: 'Left main views', place: 'Paper Library · Figure Library', detail: 'Full-width views for personal and project libraries (6-level folder trees, 20+ project browser) as well as project boards and read-only legacy figures.', href: '#library', link: 'Explore library & figures' },
         { id: 'header-icons', num: '2', label: 'Session header icons', place: 'Workshop · Library · Figure · Help', detail: 'Four icon-only buttons marked with the triple-whale corner badge open the corresponding side panes beside your chat.', href: '#workshop', link: 'See right-pane tools' },
         { id: 'mode-toggle', num: '3', label: 'Research mode toggle', place: 'Auto-detect / On / Off', detail: 'One icon-only button in the composer controls the research Harness—active in paper workspaces, 0 B idle in coding folders.', href: '#modes', link: 'Read mode icons & presets' },
         { id: 'slash-cite', num: '4', label: 'Commands & citations', place: '17 /jds-* commands · jadense-cite://', detail: 'Type /jds- to access 17 commands from search to Word export and figures; answers link directly to original PDF passages.', href: '#modes', link: 'Browse all 17 commands' },
-        { id: 'right-panes', num: '5', label: 'Keep-alive right panes', place: 'Reader · Figure Editor · Workshop', detail: 'Keep reflowed reading, 4-color highlights, multi-tab figure editing, and skill catalogs open beside the conversation.', href: '#reader', link: 'Explore reader & editor' },
+        { id: 'right-panes', num: '5', label: 'Keep-alive right panes', place: 'Reader · Figure Editor · Workshop', detail: 'Keep reflowed reading, 4-color highlights, single-page figure editing, and skill catalogs open beside the conversation.', href: '#reader', link: 'Explore reader & editor' },
         { id: 'settings-4', num: '6', label: '4 native settings pages', place: 'General · Connect Jadense · Image Models · Tool Management', detail: 'Configure default mode and library folder, optional Jadense account, BYOK image providers, and 16 tools with 3 check presets.', href: '#modes', link: 'Check settings & presets' },
       ]
 
@@ -133,7 +133,7 @@ export function renderWorkbenchMap(lang) {
           <span class="gv-pin">5</span>
           <span class="gv-wf-tabs"><b>${zh ? '学术阅读器' : 'Reader'}</b><span>${zh ? '科研绘图' : 'Figure'}</span><span>${zh ? '科研工坊' : 'Workshop'}</span></span>
           <span class="gv-wf-lines"><i></i><i></i><i></i></span>
-          <span class="gv-wf-caption">${zh ? '原文 / 阅读模式 · 多图页签 · 技能与云盘' : 'PDF / Reflow · Multi-tab canvas · Skills & cloud'}</span>
+          <span class="gv-wf-caption">${zh ? '原文 / 阅读模式 · 单页绘图 · 技能与云盘' : 'PDF / Reflow · Figure editor · Skills & cloud'}</span>
         </button>
       </div>
       <ol class="gv-spot-list" aria-label="${h(legendLabel)}">${spots.map((s, idx) => `<li id="gv-spot-${s.id}" data-spot-panel="${s.id}" class="${idx === 0 ? 'is-active' : ''}"><span class="gv-pin">${s.num}</span><div class="gv-spot-body"><div class="gv-spot-top"><strong>${h(s.label)}</strong><span class="gv-spot-place">${h(s.place)}</span></div><p>${h(s.detail)}</p><a href="${s.href}">${h(s.link)}${svgIcon('arrow', 14)}</a></div></li>`).join('')}</ol>
@@ -192,14 +192,14 @@ const EN_SKILL_COPY = {
   'paper-review': { title: 'Simulated peer review', summary: 'Review-only (never edits the draft): multi-reviewer critique covering novelty, rigor, and readability with numbered Major/Minor comments.', prompt: '/jds-review Review this manuscript as a journal referee and list Major and Minor issues with exact section and line locations.' },
   'paper-check': { title: 'Submission & blind-review check', summary: 'Detect double-blind leaks (names, affiliations, grant IDs, local paths), word/figure limits, data/ethics statements, and unresolved TODOs.', prompt: '/jds-check Run a double-blind pre-submission check on manuscript.md for identity leaks, missing statements, and broken cross-references.' },
   'paper-rebuttal': { title: 'Rebuttal & revision ledger', summary: 'Break down reviewer comments into one revision ledger (locking missing experiments as AUTHOR_INPUT_NEEDED) and cross-check the response letter against the revised draft.', prompt: '/jds-rebuttal Parse these reviewer comments into a point-by-point revision tracker and response outline without fabricating new data.' },
-  'plotfig-sci': { title: 'Editable scientific figures', summary: 'Choose a guide for the figure type, plan typography and panels, then generate a layered workspace SVG. Open the editable asset from the final reply.', prompt: '/jds-figure Plot measurements.csv as a mean curve with an uncertainty band in panel B, typeset for a 183 mm double-column figure at 7 pt.' },
+  'plotfig-sci': { title: 'Editable scientific figures', summary: 'Choose a guide for the figure type, plan typography and panels, then export a layered SVG from a project board. Open the editable asset from the final reply.', prompt: '/jds-figure Plot measurements.csv as a mean curve with an uncertainty band in panel B, typeset for a 183 mm double-column figure at 7 pt.' },
   'slides-sci': { title: 'Research presentation planning', summary: 'Plan audience narrative, per-slide claims, figure choices, and template checks; coordinates with DSH’s built-in office-pptx skill and enabled local tools.', prompt: '/jds-slides Plan a 10-minute thesis defense from manuscript.md and our university template, listing each slide’s core claim and figure.' },
 }
 
 const ZH_EXTRA_COMMANDS = {
   'scholar-search': { title: '多源学术文献检索', mention: '', summary: '本机直连 25 个学术来源（含知网与 Web of Science 本机浏览器检索），支持多词去重与一键入库。', prompt: '/jds-search 请检索近三年关于钠离子电池正极材料的代表性综述，按材料体系分类整理核心结论。' },
   'literature-manage': { title: '全局文献库管理', mention: '@文献管理', summary: '组织 6 级树形收藏夹、多格式导入文献、为已有条目补充 PDF 原件，并将文献或收藏夹复制到当前项目。', prompt: '/jds-library 请把全局库「固态电解质」收藏夹复制到当前项目，并导出 references.bib。' },
-  'plotfig-sci': { title: '可编辑科研插图', mention: '', summary: '按图型读取指南，先定字体与面板，再用工作区脚本输出分层 SVG。从最终回复打开图层进行微调。', prompt: '/jds-figure 请用当前工作区的 measurements.csv 画出带误差带的均值曲线放到 B 面板，按 183 mm 双栏、7 pt 字号排版。' },
+  'plotfig-sci': { title: '可编辑科研插图', mention: '', summary: '按图型读取指南，先定字体与面板，再在项目画板中绘图并导出分层 SVG。从最终回复打开图层进行微调。', prompt: '/jds-figure 请用当前工作区的 measurements.csv 画出带误差带的均值曲线放到 B 面板，按 183 mm 双栏、7 pt 字号排版。' },
   'slides-sci': { title: '答辩与竞赛演示规划', mention: '', summary: '围绕听众、时长、逐页论据与学校模板要求规划科研汇报，并协同宿主内置 office-pptx 与会话本地工具制作演示文件。', prompt: '/jds-slides 请根据 manuscript.md 和学院答辩模板规划 10 分钟学位答辩结构，列出每页结论与对应图表。' },
 }
 
@@ -398,7 +398,7 @@ export function renderManuscriptPipeline(lang) {
     ? [
         ['零 Python / 零 Pandoc', '纯 Node.js 本机离线编译 Markdown 与 .bib，支持中文学术（zh-academic）与英文期刊（en-journal）双预设。'],
         ['双击可编辑原生公式', '行内与行间 LaTeX / 化学式转为 Word 原生 OMML 对象，自动右对齐编号。'],
-        ['三线表与 4 套引文', '自动生成标准三线表并嵌入绘图库插图；内置 GB/T 7714、Nature、IEEE、APA 引文样式。'],
+        ['三线表与 4 套引文', '自动生成标准三线表并嵌入工作区插图。内置 GB/T 7714、Nature、IEEE、APA 引文样式。'],
         ['保留高校封面模板', '传入学校 .docx 母版路径，无损保留封面与前置声明并注入编译后的正文，附导出前门禁检查。'],
       ]
     : [
@@ -423,13 +423,13 @@ export function renderFigureWorkflowVisual(lang) {
   const flow = zh
     ? [
         ['确定图型和版面', '说明结论与数据来源，先定栏宽、字体、字号、配色和面板编号'],
-        ['在工作区绘图', '用 Python、R、JavaScript 或 SVG 绘制曲线和图形，保留文字及命名分组'],
+        ['在工作区绘图', '用 jds-figure 创建项目画板，按面板和数据系列组织图层'],
         ['打开回复中的插图', '最终回复链接到成品 SVG。点「打开插图」进入编辑器，选中标签或数据系列'],
         ['检查与导出', '按成品栏宽检查字号，在本机导出 PNG、分层 SVG 或 PDF'],
       ]
     : [
         ['Choose figure type and size', 'Describe the claim and data. Choose the column width, font, type sizes, colors and panel labels.'],
-        ['Draw in the workspace', 'Use Python, R, JavaScript or SVG. Keep text as text and give grouped elements meaningful names.'],
+        ['Draw in the workspace', 'Create a jds-figure board and organize its layers by panel and data series.'],
         ['Open the figure from the reply', 'The final answer links the finished SVG. Click Open figure to select a label or data series in the editor.'],
         ['Check and export', 'Check type at the intended print width and export PNG, layered SVG or PDF locally.'],
       ]
@@ -440,8 +440,8 @@ export function renderFigureWorkflowVisual(lang) {
       <div class="gv-dual-col">
         <div class="gv-dual-head">${svgIcon('layers', 16)}<strong>${zh ? '两个绘图入口的分工' : 'Two figure surfaces'}</strong></div>
         <ul class="gv-bullet">
-          <li>${zh ? '<strong>左侧「绘图库」</strong>：跨会话管理全部插图资产、版本链与 8 套图例，支持「＋新建画板」与跨对话「继续编辑」。' : '<strong>Left Figure Library</strong>: Browse all figures, version chains, and 8 samples; create blank boards or continue editing in any chat.'}</li>
-          <li>${zh ? '<strong>右侧「科研绘图」编辑台</strong>为每幅图打开独立页签，可修改文字、移动图层或导出成品。' : '<strong>The right Figure Editor</strong> opens a tab for each figure so you can change labels, move layers and export the result.'}</li>
+          <li>${zh ? '<strong>左侧「绘图库」</strong>可打开当前项目的画板。旧版插图仅可查看历史版本和下载 PNG、SVG、PDF。' : 'The <strong>Figure Library</strong> opens boards in the current project. Legacy figures are available only for preview and download as PNG, SVG or PDF.'}</li>
+          <li>${zh ? '<strong>右侧「科研绘图」工作台</strong>可新建画板、选择模板、修改图层或导出成品。通过顶部列表切换图件。' : 'In <strong>jds-figure Studio</strong>, create a board, choose a template, edit layers or export a figure. Switch boards from the list at the top.'}</li>
         </ul>
       </div>
       <div class="gv-dual-col">
