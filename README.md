@@ -77,7 +77,9 @@
 
 如果装过旧包 `@jadense/dsh-science`，请先按[升级步骤](https://jadense-ai.github.io/jadense-science/install.html#upgrade)移除旧包，再安装 `@jadense/science`。
 
-从 GitHub [下载 jadense-science-1.1.0.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz)，保留原文件名，按下方步骤安装。通过 npm 安装前，请在 [npm 版本列表](https://www.npmjs.com/package/@jadense/science?activeTab=versions)中确认所需版本已上线。
+通过 npm 安装公开发行版时，在 Windows 桌面端的「插件 → 添加插件」中输入 `@jadense/science@1.1.0`，安装后点「立即启用」。使用终端时，退出宿主后运行 `dsh plugin --profile desktop add @jadense/science@1.1.0`，完成后重新打开宿主。
+
+也可下载安装包，保留原文件名，直接按下方步骤安装。[下载 jadense-science-1.1.0.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz)
 
 **Windows 桌面端**
 

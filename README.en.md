@@ -77,7 +77,9 @@ Use `/jds-slides` in chat with your audience, time limit, and main findings. The
 
 If you installed `@jadense/dsh-science`, follow the [upgrade steps](https://jadense-ai.github.io/jadense-science/en/install.html#upgrade) to remove it before installing `@jadense/science`.
 
-[Download jadense-science-1.1.0.tgz from GitHub](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz). Keep the original filename and follow the steps below. For an npm install, check the [npm versions list](https://www.npmjs.com/package/@jadense/science?activeTab=versions) for the version you need.
+To install from npm on Windows Desktop, enter `@jadense/science@1.1.0` under **Plugins → Add plugin**, install it, then select **Enable now**. For a terminal installation, quit the host, run `dsh plugin --profile desktop add @jadense/science@1.1.0`, then reopen it.
+
+You can also download the archive. Keep its original filename and follow the steps below with the archive intact. [Download jadense-science-1.1.0.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz)
 
 **Windows Desktop**
 

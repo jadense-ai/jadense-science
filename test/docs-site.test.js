@@ -16,9 +16,9 @@ const repo = dirname(dirname(fileURLToPath(import.meta.url)))
 const docs = join(repo, 'docs')
 const baseUrl = 'https://jadense-ai.github.io/jadense-science/'
 const basePath = new URL(baseUrl).pathname
-const publicNpmSpec = '@jadense/science@1.0.4'
-const publicArchive = 'jadense-science-1.0.4.tgz'
-const publicDownloads = 'https://github.com/jadense-ai/jadense-science/releases/download/v1.0.4'
+const publicNpmSpec = '@jadense/science@1.1.0'
+const publicArchive = 'jadense-science-1.1.0.tgz'
+const publicDownloads = 'https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0'
 const editions = ['', 'en/']
 const pages = editions.flatMap(prefix => ['index','features','install','guide'].map(page => `${prefix}${page}.html`))
 const chapters = ['modes','search','library','reader','manuscript','figures','slides','workshop','account','migration','faq']
