@@ -1,5 +1,5 @@
 // English installation and visual user-guide copy for Jadense Science.
-import { publishedRelease, repository } from './shared.mjs'
+import { publishedRelease, repository, testedHarness } from './shared.mjs'
 
 export default {
   copy: 'Copy', copied: 'Copied', select: 'Text selected. Copy it with your keyboard.',
@@ -28,7 +28,7 @@ export default {
   addArchiveText: (href, file) => `Download <a href="${href}">${file}</a>, keep the original filename and leave the archive packed. Open a terminal in the folder containing the download and run the command below.`,
   deskRestart: 'Wait for the command to finish and the terminal prompt to return. Open DeepSeek Harness Desktop again.',
   webRestart: 'Wait for the terminal prompt to return, then restart the Web Host using your usual command.',
-  npx: 'If you normally start the host with npx, replace dsh at the start of the install command with <code>npx @deepseek-ai/dsh@0.2.2-rc.5</code>. To start the tested version, run the following command.',
+  npx: `If you normally start the host with npx, replace dsh at the start of the install command with <code>npx @deepseek-ai/dsh@${testedHarness}</code>. To start the tested version, run the following command.`,
   verify: 'Verify or upgrade', hash: 'Verify the archive SHA-256 checksum', hashBody: 'When installing from the .tgz archive, save SHA256SUMS from the same release alongside it. On Windows, compare the printed hash with the entry for your filename. On macOS and Linux, check the manifest directly.',
   upgradeLink: 'Upgrading from v1.0.3 or earlier?',
   upgrade: 'Switch to the new package name',

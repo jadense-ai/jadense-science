@@ -4,7 +4,10 @@ export const origin = 'https://jadense-ai.github.io/jadense-science/'
 export const routes = { home: 'index.html', features: 'features.html', install: 'install.html', guide: 'guide.html' }
 
 // Advance the website's install instructions after both release channels are live.
-const version = '1.1.0'
+const version = '1.1.1'
+export const harnessCompatibility = '^0.2.2-rc.3 || ^0.3.0-rc.4 || ^0.4.0-rc.1'
+export const testedHarness = '0.4.0-rc.1'
+
 const npmPackage = '@jadense/science'
 const archiveName = `jadense-science-${version}.tgz`
 const downloads = `${repository}/releases/download/v${version}`

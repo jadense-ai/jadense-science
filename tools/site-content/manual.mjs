@@ -2,7 +2,7 @@
 import zh from './manual-zh.mjs'
 import en from './manual-en.mjs'
 import { GUIDE_VISUALS, renderPromptBlock, renderWorkbenchMap } from './guide-visuals.mjs'
-import { publishedRelease } from './shared.mjs'
+import { harnessCompatibility, publishedRelease, testedHarness } from './shared.mjs'
 
 const translations = { zh, en }
 const methods = ['npm', 'archive']
@@ -149,7 +149,7 @@ function installVariant(method, profile, platform, t) {
   return `<section class="manual-variant" id="${id}" ${variant}><h3 class="manual-variant-label">${escapeHtml(label)}</h3>
     <ol class="manual-steps"><li><strong>${escapeHtml(t.prep)}</strong><p>${isDesktop ? t.macPrep : t.webPrep}</p></li>
     <li><strong>${escapeHtml(addTitle)}</strong><p>${addBody}</p>${command(shell, `dsh plugin --profile ${profile} add ${target}`, t)}</li>
-    <li><strong>${escapeHtml(t.restart)}</strong><p>${isDesktop ? t.deskRestart : t.webRestart}</p>${isDesktop ? '' : `<details class="manual-fold"><summary>npx · Web Host</summary><p>${t.npx}</p>${command('Web Host', 'npx @deepseek-ai/dsh@0.2.2-rc.5 web', t)}</details>`}</li></ol></section>`
+    <li><strong>${escapeHtml(t.restart)}</strong><p>${isDesktop ? t.deskRestart : t.webRestart}</p>${isDesktop ? '' : `<details class="manual-fold"><summary>npx · Web Host</summary><p>${t.npx}</p>${command('Web Host', `npx @deepseek-ai/dsh@${testedHarness} web`, t)}</details>`}</li></ol></section>`
 }
 export function renderInstall({ lang, root }) {
   const t = translations[lang]
@@ -159,7 +159,7 @@ export function renderInstall({ lang, root }) {
     <header class="manual-intro manual-install-intro"><div><h1>${escapeHtml(t.installTitle)}</h1><p>${escapeHtml(t.installIntro)} <a href="#upgrade">${escapeHtml(t.upgradeLink)}</a></p>
     <div class="manual-actions"><a class="manual-outline" href="${npmUrl}">npm · ${npmPackage} ${icon('external')}</a><a class="manual-outline" href="${archiveUrl}">${icon('down')}${escapeHtml(t.download)}</a><a class="manual-outline" href="${checksumUrl}">SHA256SUMS</a></div></div>
     <div class="manual-release"><div class="manual-release-name"><span class="manual-file-icon">${icon('file')}</span><div><strong>${escapeHtml(t.pkg)} v${version}</strong><code>${npmPackage}</code></div></div>
-    <dl><div><dt>${escapeHtml(t.compatibility)}</dt><dd><code>^0.2.2-rc.3</code></dd></div><div><dt>${escapeHtml(t.tested)}</dt><dd><code>0.2.2-rc.5</code></dd></div></dl></div></header>
+    <dl><div><dt>${escapeHtml(t.compatibility)}</dt><dd><code>${escapeHtml(harnessCompatibility)}</code></dd></div><div><dt>${escapeHtml(t.tested)}</dt><dd><code>${escapeHtml(testedHarness)}</code></dd></div></dl></div></header>
     <section class="manual-wizard" data-install-wizard><div class="manual-config"><h2>${escapeHtml(t.wizard)}</h2><p>${escapeHtml(t.wizardIntro)}</p><div data-filters hidden>${filterOptions('method', methods, t)}${filterOptions('profile', profiles, t)}${filterOptions('system', platforms, t)}</div>
     <div class="manual-host-links"><strong>${escapeHtml(t.getHost)}</strong><a href="https://www.deepseek.com/harness/">${escapeHtml(t.hostLink)} ${icon('arrow')}</a><a href="https://github.com/deepseek-ai/deepseek-harness#run">${escapeHtml(t.webLink)} ${icon('arrow')}</a></div></div>
     <div class="manual-variants">${methods.map(method => `<div class="manual-method-group" id="${method}" data-method-group="${method}"><p class="manual-method-heading">${escapeHtml(t[method])}</p>${profiles.map(profile => platforms.map(platform => installVariant(method, profile, platform, t)).join('')).join('')}</div>`).join('')}</div></section>

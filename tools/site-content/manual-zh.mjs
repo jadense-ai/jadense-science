@@ -1,5 +1,5 @@
 // 安装教程与使用指南的中文文案。界面名称、指令与存储路径跟随插件源码。
-import { publishedRelease, repository } from './shared.mjs'
+import { publishedRelease, repository, testedHarness } from './shared.mjs'
 
 export default {
   copy: '复制', copied: '已复制', select: '内容已选中，请手动复制',
@@ -28,7 +28,7 @@ export default {
   addArchiveText: (href, file) => `下载 <a href="${href}">${file}</a>，保留原文件名，无需解压。在压缩包所在目录打开终端并运行下方命令。`,
   deskRestart: '等命令结束、终端提示符重新出现后，启动 DeepSeek Harness Desktop。',
   webRestart: '等命令结束、终端提示符重新出现后，使用原来的启动方式重新运行 Web Host。',
-  npx: '若平时用 npx 启动宿主，将安装命令开头的 dsh 替换为 <code>npx @deepseek-ai/dsh@0.2.2-rc.5</code>。验证版本的启动命令如下。',
+  npx: `若平时用 npx 启动宿主，将安装命令开头的 dsh 替换为 <code>npx @deepseek-ai/dsh@${testedHarness}</code>。验证版本的启动命令如下。`,
   verify: '校验与升级', hash: '校验压缩包的 SHA-256', hashBody: '通过压缩包安装时，将同一发行版的 SHA256SUMS 放在压缩包旁。Windows 上将输出与校验文件里对应文件名的摘要逐位比对；macOS 和 Linux 可直接校验清单。',
   upgradeLink: '从 v1.0.3 或更早版本升级',
   upgrade: '切换到新包名',

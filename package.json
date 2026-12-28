@@ -1,6 +1,6 @@
 {
   "name": "@jadense/science",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "icon": "./assets/logo.svg",
   "description": "Jadense Science（攻玉科研）为 DeepSeek Harness 提供文献库、学术阅读器、jds-figure 科研绘图工作台和攻玉账号模型接入。",
   "license": "AGPL-3.0-only",
@@ -64,7 +64,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.2.2-rc.3 || ^0.3.0-rc.4"
+    "dsh": "^0.2.2-rc.3 || ^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

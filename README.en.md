@@ -7,7 +7,7 @@
 <p align="center"><strong>Read papers, verify sources, and edit publication figures locally in DeepSeek Harness</strong></p>
 
 <p align="center">
-  <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/DeepSeek_Harness-0.2.2--rc.3%20%7C%200.3.0--rc.4-0fa76e" alt="DeepSeek Harness ^0.2.2-rc.3 || ^0.3.0-rc.4"></a>
+  <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/DeepSeek_Harness-0.2.2--rc.3%20%7C%200.3.0--rc.4%20%7C%200.4.0--rc.1-0fa76e" alt="DeepSeek Harness ^0.2.2-rc.3 || ^0.3.0-rc.4 || ^0.4.0-rc.1"></a>
   <a href="https://github.com/jadense-ai/jadense-science/releases/latest"><img src="https://img.shields.io/github/v/release/jadense-ai/jadense-science?color=0fa76e" alt="GitHub Release"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-475569" alt="AGPL-3.0-only"></a>
 </p>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz"><strong>⬇️ Download v1.1.0 Plugin (.tgz)</strong></a> ·
+  <a href="https://github.com/jadense-ai/jadense-science/releases/download/v1.1.1/jadense-science-1.1.1.tgz"><strong>⬇️ Download v1.1.1 Plugin (.tgz)</strong></a> ·
   <a href="https://jadense-ai.github.io/jadense-science/en/">🌐 Live Demo</a> ·
   <a href="#quick-start">⚡ 3-Minute Start</a> ·
   <a href="#editable-paper-figures">🎨 8 Editable Paper Figures</a> ·
@@ -69,7 +69,7 @@ Use `/jds-slides` in chat with your audience, time limit, and main findings. The
 
 ### Before You Begin
 
-1. Install [DeepSeek Harness](https://www.deepseek.com/harness/). Jadense Science 1.1.0 supports `^0.2.2-rc.3 || ^0.3.0-rc.4`.
+1. Install [DeepSeek Harness](https://www.deepseek.com/harness/). Jadense Science 1.1.1 supports `^0.2.2-rc.3 || ^0.3.0-rc.4 || ^0.4.0-rc.1`.
 2. Run DSH and the browser on the same computer. The plugin bundles jds-figure and its dependencies. CLI commands require Node.js 22.12 or newer on PATH. Rendering uses local Edge, Chrome or Chromium. Set `JDS_BROWSER` to specify an executable. Remote Web Hosts do not automatically forward the Studio port.
 3. **Chat model**: Paper Q&A and script plotting use whichever chat model you already set up in DSH; optional AI bitmap generation supports your own API keys (BYOK) or a Jadense account.
 
@@ -77,9 +77,9 @@ Use `/jds-slides` in chat with your audience, time limit, and main findings. The
 
 If you installed `@jadense/dsh-science`, follow the [upgrade steps](https://jadense-ai.github.io/jadense-science/en/install.html#upgrade) to remove it before installing `@jadense/science`.
 
-To install from npm on Windows Desktop, enter `@jadense/science@1.1.0` under **Plugins → Add plugin**, install it, then select **Enable now**. For a terminal installation, quit the host, run `dsh plugin --profile desktop add @jadense/science@1.1.0`, then reopen it.
+To install from npm on Windows Desktop, enter `@jadense/science@1.1.1` under **Plugins → Add plugin**, install it, then select **Enable now**. For a terminal installation, quit the host, run `dsh plugin --profile desktop add @jadense/science@1.1.1`, then reopen it.
 
-You can also download the archive. Keep its original filename and follow the steps below with the archive intact. [Download jadense-science-1.1.0.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz)
+You can also download the archive. Keep its original filename and follow the steps below with the archive intact. [Download jadense-science-1.1.1.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.1/jadense-science-1.1.1.tgz)
 
 **Windows Desktop**
 
@@ -92,23 +92,23 @@ For a terminal installation, open DeepSeek Harness Desktop once and let the main
 **Windows PowerShell**
 
 ```powershell
-dsh plugin --profile desktop add (Resolve-Path .\jadense-science-1.1.0.tgz).Path
+dsh plugin --profile desktop add (Resolve-Path .\jadense-science-1.1.1.tgz).Path
 ```
 
 **macOS Terminal**
 
 ```sh
-dsh plugin --profile desktop add "$PWD/jadense-science-1.1.0.tgz"
+dsh plugin --profile desktop add "$PWD/jadense-science-1.1.1.tgz"
 ```
 
 <details>
 <summary><strong>Local Web Host · <code>dsh</code> not found in PowerShell · Upgrading from an earlier release · Checksum verification</strong></summary>
 
-- **Install on a local Web Host (Windows / macOS / Linux)**: Download the same `.tgz`, stop your running Web Host, replace `--profile desktop` with `--profile web` in the command above, wait for the command to finish, and restart Web Host. If you run DSH via `npx`, replace the leading `dsh` with `npx @deepseek-ai/dsh@0.2.2-rc.5`.
+- **Install on a local Web Host (Windows / macOS / Linux)**: Download the same `.tgz`, stop your running Web Host, replace `--profile desktop` with `--profile web` in the command above, wait for the command to finish, and restart Web Host. If you run DSH via `npx`, replace the leading `dsh` with `npx @deepseek-ai/dsh@0.4.0-rc.1`.
 - **`dsh` not found in Windows PowerShell?**: Use the bundled CLI at `resources\runtime\cli\bin\dsh.cmd` inside your DSH Desktop install folder: `& "C:\path\to\resources\runtime\cli\bin\dsh.cmd" plugin --profile desktop add ...` with the same arguments.
 - **Upgrade from `@jadense/dsh-science`**. Quit the host and run `dsh plugin --profile desktop remove @jadense/dsh-science` (use `--profile web` for Web Host). Install and enable the new release in the same profile. Keep your existing `DSH_HOME`, personal library and workspace directories.
 - **Upgrade from early preview `jadense-in-dsh`**: If you previously installed `jadense-in-dsh`, run `dsh plugin --profile desktop remove jadense-in-dsh` first (`web` for Web Host), then add the new `.tgz`. All existing libraries, highlights, figures, and chats are preserved intact.
-- **Verify SHA-256 checksum**: Save [SHA256SUMS](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/SHA256SUMS) in the same folder. Run `(Get-FileHash -Algorithm SHA256 .\jadense-science-1.1.0.tgz).Hash` in PowerShell, `shasum -a 256 -c SHA256SUMS` on macOS, or `sha256sum -c SHA256SUMS` on Linux. You can also copy commands by OS in the **[Online Install Guide](https://jadense-ai.github.io/jadense-science/en/install.html)**.
+- **Verify SHA-256 checksum**: Save [SHA256SUMS](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.1/SHA256SUMS) in the same folder. Run `(Get-FileHash -Algorithm SHA256 .\jadense-science-1.1.1.tgz).Hash` in PowerShell, `shasum -a 256 -c SHA256SUMS` on macOS, or `sha256sum -c SHA256SUMS` on Linux. You can also copy commands by OS in the **[Online Install Guide](https://jadense-ai.github.io/jadense-science/en/install.html)**.
 
 </details>
 
@@ -213,10 +213,10 @@ npm test
 npm pack
 ```
 
-- `npm pack` produces `jadense-science-1.1.0.tgz` in the root folder, ready for `dsh plugin add`.
+- `npm pack` produces `jadense-science-1.1.1.tgz` in the root folder, ready for `dsh plugin add`.
 - Once the new npm package and GitHub Release assets are available, update the [site release metadata](./tools/site-content/shared.mjs) and run `npm run docs:build` to refresh the install links.
 - Run `npm run docs:build` to rebuild the bilingual GitHub Pages site (`/docs`), or `node tools/build-readme-assets.mjs` to regenerate the README illustrations.
-- Run `npm run test:figure` to verify the bundled engine. On Windows with Edge, point `DSH_CLI_PATH` to the DSH `lib/bin.js` entry point or set `DSH_DESKTOP_EXE`. Run `node test/smoke.mjs --package ./jadense-science-1.1.0.tgz --plotfig-studio-only --oauth-only` to test installation, board persistence and a simulated account connection in an isolated profile.
+- Run `npm run test:figure` to verify the bundled engine. On Windows with Edge, point `DSH_CLI_PATH` to the DSH `lib/bin.js` entry point or set `DSH_DESKTOP_EXE`. Run `node test/smoke.mjs --package ./jadense-science-1.1.1.tgz --plotfig-studio-only --oauth-only` to test installation, board persistence and a simulated account connection in an isolated profile.
 
 <details>
 <summary><strong>Architecture &amp; 10 controlled Agent tools for plugin developers (click to expand)</strong></summary>

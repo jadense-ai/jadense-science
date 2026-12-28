@@ -7,7 +7,7 @@
 <p align="center"><strong>在 DeepSeek Harness 里读论文、查原文出处、做可编辑科研配图</strong></p>
 
 <p align="center">
-  <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/DeepSeek_Harness-0.2.2--rc.3%20%7C%200.3.0--rc.4-0fa76e" alt="DeepSeek Harness ^0.2.2-rc.3 || ^0.3.0-rc.4"></a>
+  <a href="https://www.deepseek.com/harness/"><img src="https://img.shields.io/badge/DeepSeek_Harness-0.2.2--rc.3%20%7C%200.3.0--rc.4%20%7C%200.4.0--rc.1-0fa76e" alt="DeepSeek Harness ^0.2.2-rc.3 || ^0.3.0-rc.4 || ^0.4.0-rc.1"></a>
   <a href="https://github.com/jadense-ai/jadense-science/releases/latest"><img src="https://img.shields.io/github/v/release/jadense-ai/jadense-science?color=0fa76e" alt="GitHub Release"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-475569" alt="AGPL-3.0-only"></a>
 </p>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz"><strong>⬇️ 下载 v1.1.0 插件包 (.tgz)</strong></a> ·
+  <a href="https://github.com/jadense-ai/jadense-science/releases/download/v1.1.1/jadense-science-1.1.1.tgz"><strong>⬇️ 下载 v1.1.1 插件包 (.tgz)</strong></a> ·
   <a href="https://jadense-ai.github.io/jadense-science/">🌐 在线演示</a> ·
   <a href="#quick-start">⚡ 3 分钟上手</a> ·
   <a href="#可编辑论文图例">🎨 8 幅可编辑论文图例</a> ·
@@ -69,7 +69,7 @@
 
 ### 安装前准备
 
-1. 安装 [DeepSeek Harness](https://www.deepseek.com/harness/)。攻玉科研 1.1.0 支持 `^0.2.2-rc.3 || ^0.3.0-rc.4`。
+1. 安装 [DeepSeek Harness](https://www.deepseek.com/harness/)。攻玉科研 1.1.1 支持 `^0.2.2-rc.3 || ^0.3.0-rc.4 || ^0.4.0-rc.1`。
 2. 绘图工作台使用同一台电脑上的 DSH 和浏览器。插件已包含 jds-figure 和依赖。命令行绘图需要 PATH 中可用的 Node.js 22.12 或更高版本，渲染需要本机 Edge、Chrome 或 Chromium，也可通过 `JDS_BROWSER` 指定浏览器。远程 Web Host 没有自动转发工作台端口。
 3. **对话模型**：论文问答与脚本画图直接沿用你在 DSH 里已经配好的对话模型；如需 AI 生成位图插画，可在设置中填入你自己的 API 密钥（BYOK）或连接攻玉账号。
 
@@ -77,9 +77,9 @@
 
 如果装过旧包 `@jadense/dsh-science`，请先按[升级步骤](https://jadense-ai.github.io/jadense-science/install.html#upgrade)移除旧包，再安装 `@jadense/science`。
 
-通过 npm 安装公开发行版时，在 Windows 桌面端的「插件 → 添加插件」中输入 `@jadense/science@1.1.0`，安装后点「立即启用」。使用终端时，退出宿主后运行 `dsh plugin --profile desktop add @jadense/science@1.1.0`，完成后重新打开宿主。
+通过 npm 安装公开发行版时，在 Windows 桌面端的「插件 → 添加插件」中输入 `@jadense/science@1.1.1`，安装后点「立即启用」。使用终端时，退出宿主后运行 `dsh plugin --profile desktop add @jadense/science@1.1.1`，完成后重新打开宿主。
 
-也可下载安装包，保留原文件名，直接按下方步骤安装。[下载 jadense-science-1.1.0.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/jadense-science-1.1.0.tgz)
+也可下载安装包，保留原文件名，直接按下方步骤安装。[下载 jadense-science-1.1.1.tgz](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.1/jadense-science-1.1.1.tgz)
 
 **Windows 桌面端**
 
@@ -92,23 +92,23 @@
 **Windows PowerShell**
 
 ```powershell
-dsh plugin --profile desktop add (Resolve-Path .\jadense-science-1.1.0.tgz).Path
+dsh plugin --profile desktop add (Resolve-Path .\jadense-science-1.1.1.tgz).Path
 ```
 
 **macOS 终端**
 
 ```sh
-dsh plugin --profile desktop add "$PWD/jadense-science-1.1.0.tgz"
+dsh plugin --profile desktop add "$PWD/jadense-science-1.1.1.tgz"
 ```
 
 <details>
 <summary><strong>使用本机 Web 版 · PowerShell 提示找不到 dsh · 从旧版升级 · 文件校验（点击展开）</strong></summary>
 
-- **安装到本机 Web Host（Windows / macOS / Linux）**：下载同一个 `.tgz` 包，先停止正在运行的 Web Host，把上面命令里的 `--profile desktop` 改成 `--profile web` 执行，等命令结束后再重启 Web Host。如果平时用 `npx` 启动，请把命令开头的 `dsh` 换成 `npx @deepseek-ai/dsh@0.2.2-rc.5`。
+- **安装到本机 Web Host（Windows / macOS / Linux）**：下载同一个 `.tgz` 包，先停止正在运行的 Web Host，把上面命令里的 `--profile desktop` 改成 `--profile web` 执行，等命令结束后再重启 Web Host。如果平时用 `npx` 启动，请把命令开头的 `dsh` 换成 `npx @deepseek-ai/dsh@0.4.0-rc.1`。
 - **Windows PowerShell 提示找不到 `dsh`？**：桌面版的命令行工具位于软件安装目录下的 `resources\runtime\cli\bin\dsh.cmd`。把命令开头的 `dsh` 换成 `& "C:\你的安装路径\resources\runtime\cli\bin\dsh.cmd"`，后面的参数保持不变即可。
 - **从 `@jadense/dsh-science` 升级**：退出宿主，运行 `dsh plugin --profile desktop remove @jadense/dsh-science`（Web Host 改用 `--profile web`）。在原来的配置中安装并启用新版，继续使用原来的 `DSH_HOME`、个人文献库和工作区目录。
 - **从早期内测版 `jadense-in-dsh` 升级**：如果之前装过旧版内测包，先运行 `dsh plugin --profile desktop remove jadense-in-dsh`（Web 版把 `desktop` 改为 `web`），再安装新版 `.tgz`。原有的文献库、高亮批注、画板和对话记录都会完整保留。
-- **校验安装包完整性（SHA-256）**：把 [SHA256SUMS](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.0/SHA256SUMS) 下载到同一目录。Windows PowerShell 运行 `(Get-FileHash -Algorithm SHA256 .\jadense-science-1.1.0.tgz).Hash` 比对结果；macOS 运行 `shasum -a 256 -c SHA256SUMS`；Linux 运行 `sha256sum -c SHA256SUMS`。也可打开 **[在线安装向导](https://jadense-ai.github.io/jadense-science/install.html)** 按系统一键复制命令。
+- **校验安装包完整性（SHA-256）**：把 [SHA256SUMS](https://github.com/jadense-ai/jadense-science/releases/download/v1.1.1/SHA256SUMS) 下载到同一目录。Windows PowerShell 运行 `(Get-FileHash -Algorithm SHA256 .\jadense-science-1.1.1.tgz).Hash` 比对结果；macOS 运行 `shasum -a 256 -c SHA256SUMS`；Linux 运行 `sha256sum -c SHA256SUMS`。也可打开 **[在线安装向导](https://jadense-ai.github.io/jadense-science/install.html)** 按系统一键复制命令。
 
 </details>
 
@@ -213,10 +213,10 @@ npm test
 npm pack
 ```
 
-- `npm pack` 会在根目录生成可直接用 `dsh plugin add` 安装的 `jadense-science-1.1.0.tgz`。
+- `npm pack` 会在根目录生成可直接用 `dsh plugin add` 安装的 `jadense-science-1.1.1.tgz`。
 - 新版 npm 包和 GitHub Release 附件都可下载后，更新 [官网公开发行配置](./tools/site-content/shared.mjs) 并运行 `npm run docs:build`，同步安装入口。
 - 生成双语图文指南站（GitHub Pages `/docs`）可运行 `npm run docs:build`；更新 README 插图可运行 `node tools/build-readme-assets.mjs`。
-- `npm run test:figure` 验证随包引擎。在有 Edge 的 Windows 上设置 `DSH_CLI_PATH` 指向 DSH 的 `lib/bin.js` 或设置 `DSH_DESKTOP_EXE`，运行 `node test/smoke.mjs --package ./jadense-science-1.1.0.tgz --plotfig-studio-only --oauth-only`，可隔离验证安装、画板重开和模拟账号连接。
+- `npm run test:figure` 验证随包引擎。在有 Edge 的 Windows 上设置 `DSH_CLI_PATH` 指向 DSH 的 `lib/bin.js` 或设置 `DSH_DESKTOP_EXE`，运行 `node test/smoke.mjs --package ./jadense-science-1.1.1.tgz --plotfig-studio-only --oauth-only`，可隔离验证安装、画板重开和模拟账号连接。
 
 <details>
 <summary><strong>面向插件开发者的架构设计与 10 项受控 Agent 工具边界（点击展开）</strong></summary>
